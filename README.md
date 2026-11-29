@@ -1,3 +1,19 @@
+## RootPrep Admin Quick-Links
+
+- **Custom Domain:** https://rootprep.space/
+- **Manual Pro Approval (Supabase Table Editor):** https://supabase.com/dashboard/project/zodwllmkjvddkuvxtasu/editor
+- **Supabase Auth Users:** https://supabase.com/dashboard/project/zodwllmkjvddkuvxtasu/auth/users
+- **Netlify Dashboard:** https://app.netlify.com/projects/junejas-neetpg/overview
+- **Localhost:** http://localhost:3000/
+
+### Quick 1-Line SQL Pro Approval
+```sql
+UPDATE profiles SET is_subscribed = true WHERE email = 'student@gmail.com';
+```
+
+### Email Alert Setup (`/api/notify-payment`)
+Add `RESEND_API_KEY` to `.env.local` (and Netlify Environment Variables) to send instant UTR alerts to `gurmehar.juneja@yahoo.com`. You can also add a Supabase Database Webhook on `INSERT` into `payment_requests` pointing to `https://rootprep.space/api/notify-payment` as a backup.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

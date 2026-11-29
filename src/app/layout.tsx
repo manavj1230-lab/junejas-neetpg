@@ -9,13 +9,20 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Juneja's Anki cards | NEET PG Flashcards",
-  description: 'Official Anki FSRS Spaced Repetition Flashcards for NEET PG, INI-CET, and MBBS Professional Exams.',
+  title: 'RootPrep — NEET PG Flashcards',
+  description: 'High-yield Anki FSRS Spaced Repetition Flashcards for NEET PG, INI-CET, and MBBS Professional Exams on RootPrep.',
   manifest: '/manifest.json',
+  openGraph: {
+    title: 'RootPrep — NEET PG Flashcards',
+    description: 'High-yield Anki FSRS Spaced Repetition Flashcards for NEET PG, INI-CET, and MBBS Professional Exams.',
+    url: 'https://rootprep.space',
+    siteName: 'RootPrep',
+    type: 'website',
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
-    title: "Juneja's Anki cards",
+    title: 'RootPrep',
   },
   icons: {
     icon: [
@@ -44,7 +51,7 @@ export default function RootLayout({
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('juneja_theme');if(t==='dark'){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`,
+            __html: `(function(){try{var t=localStorage.getItem('rootprep_theme');if(t==='dark'){document.documentElement.classList.add('dark');}else{document.documentElement.classList.remove('dark');}}catch(e){}})();`,
           }}
         />
       </head>

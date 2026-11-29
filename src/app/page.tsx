@@ -92,7 +92,7 @@ export default function Home() {
       document.documentElement.classList.remove('dark');
     }
     try {
-      localStorage.setItem('juneja_theme', mode);
+      localStorage.setItem('rootprep_theme', mode);
     } catch {
       // ignore storage errors
     }
@@ -140,7 +140,7 @@ export default function Home() {
 
   useEffect(() => {
     // Auto-revert any temporary Days 2-4 simulation on next visit/reload
-    const simSnapRaw = localStorage.getItem('junejas_sim_snapshot');
+    const simSnapRaw = localStorage.getItem('rootprep_sim_snapshot');
     if (simSnapRaw) {
       try {
         const snap = JSON.parse(simSnapRaw);
@@ -153,7 +153,7 @@ export default function Home() {
       } catch {
         // ignore corrupt snapshot
       }
-      localStorage.removeItem('junejas_sim_snapshot');
+      localStorage.removeItem('rootprep_sim_snapshot');
     }
 
     // Always start signed-out visitors on the Onboarding Carousel before Login
@@ -242,7 +242,7 @@ export default function Home() {
       (window.navigator as { standalone?: boolean }).standalone === true;
     setIsStandaloneMode(standalone);
 
-    const installDismissed = localStorage.getItem('junejas_install_prompt_dismissed') === 'true';
+    const installDismissed = localStorage.getItem('rootprep_install_prompt_dismissed') === 'true';
     if (user && !standalone && !installDismissed && welcomeShown) {
       setShowInstallModal(true);
     }
@@ -259,7 +259,7 @@ export default function Home() {
 
   const handleDismissInstallModal = (rememberChoice: boolean) => {
     if (rememberChoice) {
-      localStorage.setItem('junejas_install_prompt_dismissed', 'true');
+      localStorage.setItem('rootprep_install_prompt_dismissed', 'true');
     }
     setShowInstallModal(false);
   };
@@ -270,7 +270,7 @@ export default function Home() {
 
   const resetDemoUser = async () => {
     Object.keys(localStorage).forEach((key) => {
-      if (key.startsWith('neetpg_') || key.startsWith('junejas_')) {
+      if (key.startsWith('neetpg_') || key.startsWith('rootprep_') || key.startsWith('junejas_')) {
         localStorage.removeItem(key);
       }
     });
@@ -417,9 +417,9 @@ export default function Home() {
   // Simulate Days 2, 3, and 4 on top of existing Day 1 progress (30 new cards/subject/day)
   const simulateDays2To4 = () => {
     if (!user) return;
-    if (!localStorage.getItem('junejas_sim_snapshot')) {
+    if (!localStorage.getItem('rootprep_sim_snapshot')) {
       localStorage.setItem(
-        'junejas_sim_snapshot',
+        'rootprep_sim_snapshot',
         JSON.stringify({
           cardProgress: localStorage.getItem('neetpg_card_progress') ?? JSON.stringify(cardProgressMap),
           selectedDecks: localStorage.getItem('neetpg_selected_decks') ?? JSON.stringify(selectedDeckIds),
@@ -587,7 +587,7 @@ export default function Home() {
 
   // Revert Days 2-4 simulation back to the user's real progress
   const revertSimulation = () => {
-    const simSnapRaw = localStorage.getItem('junejas_sim_snapshot');
+    const simSnapRaw = localStorage.getItem('rootprep_sim_snapshot');
     if (simSnapRaw) {
       try {
         const snap = JSON.parse(simSnapRaw);
@@ -608,7 +608,7 @@ export default function Home() {
       } catch {
         // ignore parse error
       }
-      localStorage.removeItem('junejas_sim_snapshot');
+      localStorage.removeItem('rootprep_sim_snapshot');
     }
     setIsSimulated(false);
   };
@@ -791,7 +791,7 @@ export default function Home() {
     return (
       <div className="flex-1 flex flex-col items-center justify-center min-h-screen bg-[#f4f5f7] dark:bg-[#0f131a] text-[#111827] dark:text-[#eef2f6]">
         <div className="w-12 h-12 rounded-2xl bg-white dark:bg-[#181e28] border border-slate-200/80 dark:border-[#2a3241] shadow-sm dark:shadow-none flex items-center justify-center animate-pulse mb-3 overflow-hidden">
-          <img src="/icons/anki-logo.png" alt="Juneja's Anki cards" className="w-8 h-8 object-contain" />
+          <img src="/icons/anki-logo.png" alt="RootPrep" className="w-8 h-8 object-contain" />
         </div>
         <p className="text-xs text-slate-500 dark:text-slate-400 font-medium">Loading NEET PG Spaced Repetition...</p>
       </div>
@@ -1097,14 +1097,14 @@ export default function Home() {
             setShowWelcomeModal(false);
             if (
               !isStandaloneMode &&
-              localStorage.getItem('junejas_install_prompt_dismissed') !== 'true'
+              localStorage.getItem('rootprep_install_prompt_dismissed') !== 'true'
             ) {
               setShowInstallModal(true);
             }
           }}
         />
 
-        {/* First Browser Login: Install Juneja's PWA Modal */}
+        {/* First Browser Login: Install RootPrep PWA Modal */}
         <InstallAppModal
           isOpen={showInstallModal}
           onDismiss={handleDismissInstallModal}

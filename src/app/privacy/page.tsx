@@ -10,7 +10,7 @@ export default function PrivacyPage() {
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-400 hover:text-sky-300 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          Back to Juneja&apos;s
+          Back to RootPrep
         </Link>
 
         <div className="flex items-center gap-3 border-b border-slate-800 pb-4">
@@ -19,7 +19,7 @@ export default function PrivacyPage() {
           </div>
           <div>
             <h1 className="text-xl font-bold text-white">Privacy Policy</h1>
-            <p className="text-xs text-slate-400">Effective Date: November 2026 • Juneja&apos;s</p>
+            <p className="text-xs text-slate-400">Effective Date: November 2026 • RootPrep</p>
           </div>
         </div>
 
@@ -27,7 +27,7 @@ export default function PrivacyPage() {
           <section className="space-y-1.5">
             <h2 className="text-base font-bold text-white">1. Information We Collect</h2>
             <p>
-              When you sign in to <strong>Juneja&apos;s</strong> using Google OAuth or email authentication, we collect only your email address and unique user ID solely to authenticate your account, track your 15-day free trial, and sync your spaced-repetition study progress.
+              When you sign in to <strong>RootPrep</strong> using Google OAuth or email authentication, we collect only your email address and unique user ID solely to authenticate your account, track your 7-day free trial, and sync your spaced-repetition study progress.
             </p>
           </section>
 

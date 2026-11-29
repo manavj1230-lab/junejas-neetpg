@@ -438,7 +438,7 @@ export function StudyPlayer({ queue, onReviewCard, onUndoCard, onExit }: StudyPl
             <div className="absolute inset-0 select-none pointer-events-none opacity-[0.04] flex flex-wrap content-center justify-around rotate-[-25deg] scale-125 font-black text-[11px] text-slate-200 z-10">
               {Array.from({ length: 12 }).map((_, i) => (
                 <span key={i} className="m-3 tracking-widest uppercase">
-                  {user?.email || user?.id || 'JUNEJAS PRO'}
+                  {user?.email || user?.id || 'ROOTPREP PRO'}
                 </span>
               ))}
             </div>

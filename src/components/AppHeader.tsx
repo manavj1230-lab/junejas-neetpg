@@ -23,11 +23,11 @@ export function AppHeader({
     <header className="sticky top-0 z-30 flex items-center justify-between px-4 py-3.5 bg-white/95 dark:bg-[#181e28]/95 backdrop-blur-md border-b border-slate-200/80 dark:border-[#2a3241] text-[#111827] dark:text-[#eef2f6]">
       <div className="flex items-center gap-2.5">
         <div className="w-9 h-9 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200 dark:border-[#2a3241] flex items-center justify-center overflow-hidden">
-          <img src="/icons/anki-logo.png" alt="Juneja's Anki cards" className="w-5 h-5 object-contain" />
+          <img src="/icons/anki-logo.png" alt="RootPrep" className="w-5 h-5 object-contain" />
         </div>
         <div>
           <div className="text-sm font-bold tracking-tight text-[#111827] dark:text-[#eef2f6] flex items-center gap-1.5">
-            <span>Juneja&apos;s Anki cards</span>
+            <span>RootPrep</span>
             <Badge className="bg-[#111827] dark:bg-[#eef2f6] text-white dark:text-[#111827] border-transparent text-[10px] px-1.5 py-0 font-semibold rounded-full">
               Pro
             </Badge>
@@ -40,7 +40,7 @@ export function AppHeader({
         {showInstallButton && onOpenInstallModal && (
           <button
             onClick={onOpenInstallModal}
-            title="Install Juneja's on your device"
+            title="Install RootPrep on your device"
             className="flex items-center gap-1 text-[11px] font-medium px-2.5 py-1.5 rounded-full bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200 dark:border-[#2a3241] text-slate-700 dark:text-slate-200 hover:bg-slate-200/70 dark:hover:bg-[#2a3241] transition-colors"
           >
             <Download className="w-3.5 h-3.5 text-[#111827] dark:text-[#eef2f6]" />

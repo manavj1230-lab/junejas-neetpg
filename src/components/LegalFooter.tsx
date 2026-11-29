@@ -24,7 +24,7 @@ export function LegalFooter() {
         </Link>
       </div>
       <p className="text-[10px] text-slate-400 dark:text-slate-500 mt-1.5">
-        © {new Date().getFullYear()} Juneja&apos;s — NEET PG Flashcards. All rights reserved.
+        © {new Date().getFullYear()} RootPrep — NEET PG Flashcards. All rights reserved.
       </p>
     </footer>
   );

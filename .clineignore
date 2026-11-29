@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+build/
+decks/
+public/deck-media/
+public/deck_media/
+src/data/decks/
+*.apkg
+*.sqlite
+*.db
+package-lock.json
+yarn.lock
+.git/

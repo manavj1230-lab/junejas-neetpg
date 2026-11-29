@@ -47,7 +47,7 @@ export function InstallAppModal({
             <Download className="w-7 h-7" />
           </div>
           <DialogTitle className="text-xl font-bold tracking-tight text-white">
-            Install Juneja&apos;s on Your Device
+            Install RootPrep on Your Device
           </DialogTitle>
           <DialogDescription className="text-xs text-slate-400 mt-1 text-center leading-relaxed">
             Get full-screen, one-tap access without browser clutter.

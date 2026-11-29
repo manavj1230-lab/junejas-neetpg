@@ -6,7 +6,6 @@ import { Progress } from '@/components/ui/progress';
 import { Badge } from '@/components/ui/badge';
 import {
   TOTAL_EXAM_MARKS,
-  IMPORTED_SUBJECTS_MAX_MARKS,
   calculateSubjectMarks,
   isMatureForMarks,
   SubjectProgressMarks,
@@ -36,10 +35,15 @@ export function NeetPgMarksCard({ cardProgressMap, onStudySubject }: NeetPgMarks
     });
   }, [cardProgressMap]);
 
-  // Total projected marks earned across all 5 decks
+  // Total projected marks earned across all imported decks
   const totalMarksEarned = React.useMemo(() => {
     const sum = subjectStats.reduce((acc, s) => acc + s.marksEarned, 0);
     return Math.round(sum * 10) / 10;
+  }, [subjectStats]);
+
+  // Max marks achievable from currently available decks
+  const availableMaxMarks = React.useMemo(() => {
+    return subjectStats.reduce((acc, s) => acc + s.maxMarks, 0);
   }, [subjectStats]);
 
   const examProgressPercent = Math.min(
@@ -48,7 +52,7 @@ export function NeetPgMarksCard({ cardProgressMap, onStudySubject }: NeetPgMarks
   );
   const poolProgressPercent = Math.min(
     100,
-    Math.round((totalMarksEarned / IMPORTED_SUBJECTS_MAX_MARKS) * 1000) / 10
+    Math.round((totalMarksEarned / availableMaxMarks) * 1000) / 10
   );
 
   return (
@@ -85,11 +89,11 @@ export function NeetPgMarksCard({ cardProgressMap, onStudySubject }: NeetPgMarks
               +{totalMarksEarned}
             </span>
             <span className="text-sm font-semibold text-slate-500 dark:text-slate-400">
-              / {TOTAL_EXAM_MARKS} Total
+              / {availableMaxMarks} M (from {subjectStats.length} decks)
             </span>
           </div>
           <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
-            Active 8-Deck Pool: <span className="text-emerald-700 dark:text-emerald-400 font-semibold">{totalMarksEarned} / {IMPORTED_SUBJECTS_MAX_MARKS} Marks</span> ({poolProgressPercent}%)
+            Of 720 total exam marks · <span className="text-emerald-700 dark:text-emerald-400 font-semibold">{examProgressPercent}% exam readiness</span>
           </p>
         </div>
 

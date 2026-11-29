@@ -10,7 +10,7 @@ export default function ContactPage() {
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-400 hover:text-sky-300 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          Back to Juneja&apos;s
+          Back to RootPrep
         </Link>
 
         <div className="flex items-center gap-3 border-b border-slate-800 pb-4">
@@ -19,7 +19,7 @@ export default function ContactPage() {
           </div>
           <div>
             <h1 className="text-xl font-bold text-white">Contact Us</h1>
-            <p className="text-xs text-slate-400">Juneja&apos;s — NEET PG Flashcards Support</p>
+            <p className="text-xs text-slate-400">RootPrep — NEET PG Flashcards Support</p>
           </div>
         </div>
 

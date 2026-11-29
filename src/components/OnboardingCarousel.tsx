@@ -14,7 +14,7 @@ const slides = [
     secondaryEmoji: '⚡',
     title: 'Stop Staring at 500-Page PDFs 😭',
     subtitle:
-      "Other apps bury you in bloated notes until your brain melts 💀. Juneja's keeps it crispy—open the app, smash active recall, and save your sanity.",
+      "Other apps bury you in bloated notes until your brain melts 💀. RootPrep keeps it crispy—open the app, smash active recall, and save your sanity.",
     tag: 'Zero Clutter • Pure Recall 🔥',
     chips: ['💀 500-page PDF', '⚡ 10s Flashcard'],
   },
@@ -79,7 +79,7 @@ export function OnboardingCarousel({ onComplete }: OnboardingProps) {
       {/* Top Header / Skip */}
       <div className="flex justify-between items-center pt-2">
         <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-          Juneja&apos;s Anki cards
+          RootPrep
         </span>
         <button
           onClick={onComplete}

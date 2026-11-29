@@ -10,7 +10,7 @@ export default function TermsPage() {
           className="inline-flex items-center gap-1.5 text-xs font-semibold text-sky-400 hover:text-sky-300 transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          Back to Juneja&apos;s
+          Back to RootPrep
         </Link>
 
         <div className="flex items-center gap-3 border-b border-slate-800 pb-4">
@@ -19,7 +19,7 @@ export default function TermsPage() {
           </div>
           <div>
             <h1 className="text-xl font-bold text-white">Terms &amp; Conditions</h1>
-            <p className="text-xs text-slate-400">Effective Date: November 2026 • Juneja&apos;s</p>
+            <p className="text-xs text-slate-400">Effective Date: November 2026 • RootPrep</p>
           </div>
         </div>
 
@@ -27,7 +27,7 @@ export default function TermsPage() {
           <section className="space-y-1.5">
             <h2 className="text-base font-bold text-white">1. Educational Purpose Only</h2>
             <p>
-              <strong>Juneja&apos;s</strong> is an independent educational active-recall and spaced-repetition study tool built for MBBS students and NEET PG / INI-CET aspirants. Flashcard content is intended solely for exam preparation and must not be used as clinical or diagnostic medical advice.
+              <strong>RootPrep</strong> is an independent educational active-recall and spaced-repetition study tool built for MBBS students and NEET PG / INI-CET aspirants. Flashcard content is intended solely for exam preparation and must not be used as clinical or diagnostic medical advice.
             </p>
           </section>
 

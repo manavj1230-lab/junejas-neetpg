@@ -48,10 +48,10 @@ export function LoginModal({ onSuccess }: LoginModalProps) {
       <Card className="w-full max-w-sm border-slate-200/80 dark:border-[#2a3241] bg-white dark:bg-[#181e28] text-[#111827] dark:text-[#eef2f6] rounded-3xl shadow-[0_8px_30px_rgba(15,23,42,0.06)] dark:shadow-none">
         <CardHeader className="text-center pb-4">
           <div className="mx-auto w-14 h-14 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200 dark:border-[#2a3241] flex items-center justify-center mb-3 overflow-hidden">
-            <img src="/icons/anki-logo.png" alt="Juneja's Anki cards" className="w-9 h-9 object-contain" />
+            <img src="/icons/anki-logo.png" alt="RootPrep" className="w-9 h-9 object-contain" />
           </div>
           <CardTitle className="text-xl font-bold tracking-tight text-[#111827] dark:text-[#eef2f6]">
-            Welcome to Juneja&apos;s Anki cards
+            Welcome to RootPrep
           </CardTitle>
           <CardDescription className="text-xs text-slate-500 dark:text-slate-400">
             Sign in to sync your spaced repetition queue and track your NEET PG 720-mark readiness.

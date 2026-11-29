@@ -15,7 +15,10 @@ import {
   ArrowLeft,
   CheckCircle2,
   QrCode,
+  MessageCircle,
 } from 'lucide-react';
+
+const WHATSAPP_NUMBER = '919915799043'; // Dr. Juneja's WhatsApp (91 country code)
 
 interface SubscriptionModalProps {
   isOpen: boolean;
@@ -26,12 +29,12 @@ interface SubscriptionModalProps {
 type PlanType = 'lifetime' | 'annual' | 'monthly';
 
 const UPI_ID = 'junejaneetanki@ptyes';
-const PAYEE_NAME = "Juneja's NEET PG";
+const PAYEE_NAME = 'RootPrep';
 
-const PLAN_DETAILS: Record<PlanType, { label: string; amount: number; subtitle: string }> = {
-  lifetime: { label: 'Lifetime Access', amount: 1500, subtitle: 'One-time payment' },
-  annual: { label: 'Yearly Plan', amount: 500, subtitle: 'per year' },
-  monthly: { label: 'Monthly Plan', amount: 50, subtitle: 'per month' },
+const PLAN_DETAILS: Record<PlanType, { label: string; shortLabel: string; amount: number; subtitle: string }> = {
+  lifetime: { label: 'Lifetime Access', shortLabel: '₹1,500 Lifetime', amount: 1500, subtitle: 'One-time payment' },
+  annual: { label: 'Yearly Plan', shortLabel: '₹500/yr', amount: 500, subtitle: 'per year' },
+  monthly: { label: 'Monthly Plan', shortLabel: '₹50/mo', amount: 50, subtitle: 'per month' },
 };
 
 export function SubscriptionUpgradeModal({
@@ -101,10 +104,10 @@ export function SubscriptionUpgradeModal({
       } else {
         // Store locally in demo mode
         localStorage.setItem(
-          'junejas_pending_payment',
+          'rootprep_pending_payment',
           JSON.stringify({
             user_id: user?.id || 'demo',
-            user_email: user?.email || 'student@junejas.in',
+            user_email: user?.email || 'student@rootprep.space',
             plan_type: billingPlan,
             amount: selectedPlan.amount,
             utr_number: cleanedUtr,
@@ -113,6 +116,19 @@ export function SubscriptionUpgradeModal({
           })
         );
       }
+
+      // Notify admin email (gurmehar.juneja@yahoo.com) in background; never block confirmation screen
+      fetch('/api/notify-payment', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          user_id: user?.id || 'demo',
+          user_email: user?.email || 'student@rootprep.space',
+          plan_type: billingPlan,
+          amount: selectedPlan.amount,
+          utr_number: cleanedUtr,
+        }),
+      }).catch(() => {});
 
       setStep('submitted');
     } catch (err: unknown) {
@@ -160,6 +176,18 @@ export function SubscriptionUpgradeModal({
               </div>
             </div>
 
+            <a
+              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                `Hi! I just paid for RootPrep.\nEmail: ${user?.email || 'N/A'}\nUser ID: ${user?.id || 'N/A'}\nPlan: ${selectedPlan.shortLabel}\nUTR: ${utrInput}\nPlease activate my Pro access.`
+              )}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 w-full h-11 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-sm font-bold transition-colors"
+            >
+              <MessageCircle className="w-4 h-4" />
+              Send Confirmation on WhatsApp
+            </a>
+
             <Button
               onClick={handleClose}
               className="w-full h-11 bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm rounded-xl"
@@ -195,7 +223,7 @@ export function SubscriptionUpgradeModal({
               <div className="mx-auto w-52 bg-white rounded-2xl p-2 shadow-xl border border-slate-700 overflow-hidden">
                 <img
                   src="/upi-qr.png"
-                  alt="Juneja's UPI QR Code"
+                  alt="RootPrep UPI QR Code"
                   className="w-full h-auto rounded-xl object-contain"
                 />
               </div>
@@ -256,6 +284,25 @@ export function SubscriptionUpgradeModal({
               />
               {utrError && <p className="text-[11px] text-rose-400">{utrError}</p>}
 
+              {/* WhatsApp instruction */}
+              <div className="flex items-start gap-2 p-3 rounded-xl bg-emerald-500/8 border border-emerald-500/25 text-[11px] text-emerald-300 leading-relaxed">
+                <MessageCircle className="w-3.5 h-3.5 mt-0.5 shrink-0" />
+                <span>
+                  After paying, also{' '}
+                  <a
+                    href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                      `Hi! I just paid for RootPrep.\nEmail: ${user?.email || 'N/A'}\nUser ID: ${user?.id || 'N/A'}\nPlan: ${selectedPlan.shortLabel}\nUTR: ${utrInput || '<12-digit UTR>'}`
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold underline underline-offset-2"
+                  >
+                    WhatsApp your UTR
+                  </a>{' '}
+                  to +91 99157 99043 for faster activation.
+                </span>
+              </div>
+
               <Button
                 type="submit"
                 disabled={isSubmitting}
@@ -281,7 +328,7 @@ export function SubscriptionUpgradeModal({
                 7-Day Free Trial Ended
               </Badge>
               <DialogTitle className="text-2xl font-bold tracking-tight text-white">
-                Upgrade to Juneja&apos;s Pro
+                Upgrade to RootPrep Pro
               </DialogTitle>
               <DialogDescription className="text-xs text-slate-400 mt-1 max-w-xs text-center leading-relaxed">
                 Continue your daily active recall with all NEET PG subjects, high-yield cards, and SM-2/FSRS progress sync.
