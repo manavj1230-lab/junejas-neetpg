@@ -45,7 +45,13 @@ export async function POST(req: NextRequest) {
 
     const planLabel = PLAN_LABELS[planType] || `${planType} (₹${amount})`;
     const safeSqlEmail = userEmail.replace(/'/g, "''");
-    const sqlProfileSnippet = `UPDATE profiles SET is_subscribed = true WHERE email = '${safeSqlEmail}';`;
+    const expiryExpr =
+      planType === 'monthly'
+        ? "now() + INTERVAL '1 month'"
+        : planType === 'annual'
+          ? "now() + INTERVAL '1 year'"
+          : 'NULL';
+    const sqlProfileSnippet = `UPDATE profiles SET is_subscribed = true, subscription_plan = '${planType}', subscription_expires_at = ${expiryExpr} WHERE email = '${safeSqlEmail}';`;
     const sqlPaymentSnippet = `UPDATE public.payment_requests SET status = 'approved' WHERE utr_number = '${utrNumber}';`;
 
     const resendApiKey = process.env.RESEND_API_KEY;

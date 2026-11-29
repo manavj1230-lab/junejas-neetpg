@@ -96,8 +96,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     const msDiff = trialEnd - now;
     daysRemaining = Math.max(0, Math.ceil(msDiff / (1000 * 60 * 60 * 24)));
     isTrialActive = msDiff > 0;
-    isLocked = !isTrialActive && !profile.is_subscribed;
-    isOrthopedicsUnlocked = profile.is_subscribed || now < orthoEnd;
+    const hasActiveSubscription = Boolean(
+      profile.is_subscribed &&
+      (!profile.subscription_expires_at || new Date(profile.subscription_expires_at).getTime() > now)
+    );
+    isLocked = !isTrialActive && !hasActiveSubscription;
+    isOrthopedicsUnlocked = hasActiveSubscription || now < orthoEnd;
   }
 
   const signInWithGoogle = async (): Promise<{ error?: string }> => {

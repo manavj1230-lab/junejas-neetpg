@@ -1,10 +1,13 @@
 export type MBBSYear = '1st Prof' | '2nd Prof' | '3rd Prof Part 1' | 'Final Prof';
+export type SubscriptionPlan = 'monthly' | 'annual' | 'lifetime';
 
 export interface Profile {
   id: string;
   email: string;
   trial_start_date: string;
   is_subscribed: boolean;
+  subscription_plan?: SubscriptionPlan | null;
+  subscription_expires_at?: string | null;
   daily_new_limit: number;
   created_at?: string;
 }
