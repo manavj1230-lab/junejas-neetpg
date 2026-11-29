@@ -117,7 +117,7 @@ export function SubscriptionUpgradeModal({
         );
       }
 
-      // Notify admin email (gurmehar.juneja@yahoo.com) in background; never block confirmation screen
+      // Notify admin email (gurmeharjuneja@yahoo.com) in background; never block confirmation screen
       fetch('/api/notify-payment', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

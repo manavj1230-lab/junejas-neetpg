@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 
-const ADMIN_EMAIL = 'gurmehar.juneja@yahoo.com';
+const ADMIN_EMAIL = 'gurmeharjuneja@yahoo.com';
 const SUPABASE_EDITOR_URL = 'https://supabase.com/dashboard/project/zodwllmkjvddkuvxtasu/editor';
 
 const PLAN_LABELS: Record<string, string> = {
