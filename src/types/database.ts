@@ -29,6 +29,8 @@ export interface MnemonicBreakdown {
 export interface Flashcard {
   id: string;
   deck_id: string;
+  note_id?: string;
+  cloze_index?: number;
   question: string;
   answer: string;
   explanation: string;

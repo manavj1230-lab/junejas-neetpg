@@ -1,4 +1,9 @@
 import { MBBSYear, Flashcard, MnemonicBreakdown } from '@/types/database';
+import {
+  extractClozeIndices,
+  buildClozeGroups,
+  specializeClozeForTargets,
+} from '@/lib/clozeUtils';
 
 import anatomyCardsRaw from '@/data/decks/anatomy.json';
 import physiologyCardsRaw from '@/data/decks/physiology.json';
@@ -41,18 +46,49 @@ interface RawCardWithTags {
 }
 
 function formatRawCards(rawList: RawCardWithTags[], deckId: string): Flashcard[] {
-  return rawList.map((c, idx) => ({
-    id: c.id || `${deckId}_${idx + 1}`,
-    deck_id: deckId,
-    question: c.question,
-    answer: c.answer,
-    explanation: c.explanation || '',
-    clinical_pearl: c.clinical_pearl || '',
-    image_path: null,
-    is_io: Boolean(c.is_io),
-    extracted_ocr_notes: c.extracted_ocr_notes || undefined,
-    mnemonic_breakdown: c.mnemonic_breakdown || undefined,
-  }));
+  const result: Flashcard[] = [];
+  rawList.forEach((c, idx) => {
+    const baseId = c.id || `${deckId}_${idx + 1}`;
+    const indices = extractClozeIndices(`${c.question || ''} ${c.answer || ''}`);
+    const groups = buildClozeGroups(indices);
+
+    if (groups.length <= 1) {
+      result.push({
+        id: baseId,
+        deck_id: deckId,
+        note_id: baseId,
+        cloze_index: indices[0] ?? 1,
+        question: c.question,
+        answer: c.answer,
+        explanation: c.explanation || '',
+        clinical_pearl: c.clinical_pearl || '',
+        image_path: null,
+        is_io: Boolean(c.is_io),
+        extracted_ocr_notes: c.extracted_ocr_notes || undefined,
+        mnemonic_breakdown: c.mnemonic_breakdown || undefined,
+      });
+      return;
+    }
+
+    groups.forEach((group, groupIdx) => {
+      const siblingId = groupIdx === 0 ? baseId : `${baseId}::c${group.join('_')}`;
+      result.push({
+        id: siblingId,
+        deck_id: deckId,
+        note_id: baseId,
+        cloze_index: groupIdx + 1,
+        question: specializeClozeForTargets(c.question, group),
+        answer: specializeClozeForTargets(c.answer, group),
+        explanation: c.explanation || '',
+        clinical_pearl: c.clinical_pearl || '',
+        image_path: null,
+        is_io: Boolean(c.is_io),
+        extracted_ocr_notes: c.extracted_ocr_notes || undefined,
+        mnemonic_breakdown: c.mnemonic_breakdown || undefined,
+      });
+    });
+  });
+  return result;
 }
 
 interface TopicRule {
@@ -152,8 +188,17 @@ function buildSubDecks(
   });
   buckets.set('misc', { name: 'General & Miscellaneous', cards: [] });
 
+  const cardsByNoteId = new Map<string, Flashcard[]>();
+  typedCards.forEach((card) => {
+    const key = card.note_id || card.id;
+    const list = cardsByNoteId.get(key) || [];
+    list.push(card);
+    cardsByNoteId.set(key, list);
+  });
+
   rawList.forEach((raw, idx) => {
-    const card = typedCards[idx];
+    const baseId = raw.id || `${deckId}_${idx + 1}`;
+    const siblingCards = cardsByNoteId.get(baseId) || [];
     const tagStr = (raw.tags || []).join(' ').toLowerCase();
     const textStr = `${raw.question || ''} ${raw.answer || ''}`.toLowerCase();
 
@@ -165,7 +210,7 @@ function buildSubDecks(
       }
     }
 
-    buckets.get(matchedSlug)!.cards.push(card);
+    buckets.get(matchedSlug)!.cards.push(...siblingCards);
   });
 
   const result: SubDeckInfo[] = [];

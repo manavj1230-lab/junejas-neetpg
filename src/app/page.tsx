@@ -354,8 +354,26 @@ export default function Home() {
         }
       }
 
-      // Anki order: Learn cards first, then Due reviews, then New cards
-      queue.push(...learnItems, ...dueItems, ...newItems);
+      // Space out sibling cards from the same note so they don't appear back-to-back
+      const spaceSiblings = (items: StudyItem[], minGap = 4): StudyItem[] => {
+        if (items.length <= 1) return items;
+        const remaining = [...items];
+        const spaced: StudyItem[] = [];
+        while (remaining.length > 0) {
+          const recentNotes = new Set(
+            spaced.slice(-minGap).map((it) => it.card.note_id || it.card.id)
+          );
+          const pickIdx = remaining.findIndex(
+            (it) => !recentNotes.has(it.card.note_id || it.card.id)
+          );
+          const chosenIdx = pickIdx !== -1 ? pickIdx : 0;
+          spaced.push(remaining.splice(chosenIdx, 1)[0]);
+        }
+        return spaced;
+      };
+
+      // Anki order: Learn cards first, then Due reviews, then New cards (siblings spaced apart)
+      queue.push(...learnItems, ...spaceSiblings(dueItems), ...spaceSiblings(newItems));
     };
 
     if (studyFilterDeckId) {
