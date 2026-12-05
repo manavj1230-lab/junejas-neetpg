@@ -20,8 +20,8 @@ interface AppHeaderProps {
 }
 
 const PLAN_NAMES: Record<string, string> = {
-  monthly: 'Monthly Plan (₹50/mo)',
-  annual: 'Yearly Plan (₹500/yr)',
+  monthly: 'Monthly Plan (₹99/mo)',
+  annual: 'Yearly Plan (₹799/yr)',
   lifetime: 'Lifetime Access (Permanent)',
 };
 

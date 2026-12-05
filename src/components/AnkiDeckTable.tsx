@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { REAL_DECKS, RealDeckInfo } from '@/lib/realDecks';
-import { UserCardProgress } from '@/types/database';
+import { UserCardProgress, Flashcard } from '@/types/database';
 import {
   DeckDailyLimit,
   DailyActivityStore,
@@ -12,7 +12,7 @@ import {
   DEFAULT_DECK_LIMIT,
 } from '@/lib/deckOptions';
 import { DeckOptionsModal } from '@/components/DeckOptionsModal';
-import { Settings } from 'lucide-react';
+import { Settings, Star } from 'lucide-react';
 
 interface SubDeckRowData {
   id: string;
@@ -34,6 +34,7 @@ interface DeckRowData {
 
 interface AnkiDeckTableProps {
   selectedDeckIds: string[];
+  starredCards?: Flashcard[];
   onSelectDeck: (deckOrSubId: string) => void;
   onBrowseDecks?: () => void;
   cardProgressMap: Record<string, UserCardProgress>;
@@ -46,6 +47,7 @@ interface AnkiDeckTableProps {
 
 export function AnkiDeckTable({
   selectedDeckIds,
+  starredCards = [],
   onSelectDeck,
   onBrowseDecks,
   cardProgressMap,
@@ -142,6 +144,22 @@ export function AnkiDeckTable({
       });
   }, [selectedDeckIds, cardProgressMap, deckLimits, dailyActivity]);
 
+  // Separate FSRS stats for the Starred Questions deck (using 'starred::' progress prefix)
+  const starredCounts = React.useMemo(() => {
+    const { remainingNew, remainingReviews } = getRemainingDailyQuota(
+      'deck-starred',
+      deckLimits,
+      dailyActivity
+    );
+    return getCappedDeckCounts(
+      starredCards,
+      cardProgressMap,
+      remainingNew,
+      remainingReviews,
+      'starred::'
+    );
+  }, [starredCards, cardProgressMap, deckLimits, dailyActivity]);
+
   // Format "Studied X cards in Y minutes today (Zs/card)"
   const minutes = (studiedTodaySeconds / 60).toFixed(2);
   const secondsPerCard =
@@ -171,8 +189,8 @@ export function AnkiDeckTable({
           </div>
         </div>
 
-        {/* Deck Rows (Only Active / Selected Decks) */}
-        {deckRows.length === 0 ? (
+        {/* Deck Rows (Only Active / Selected Decks + Starred Questions) */}
+        {deckRows.length === 0 && starredCards.length === 0 ? (
           <div className="py-10 px-4 text-center space-y-4">
             <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed max-w-xs mx-auto">
               No active decks yet. Go to <span className="text-[#111827] dark:text-[#eef2f6] font-semibold">Browse Decks</span> to add subjects to your daily study list
@@ -189,6 +207,67 @@ export function AnkiDeckTable({
           </div>
         ) : (
           <div className="divide-y divide-slate-100 dark:divide-[#2a3241] pt-1">
+            {/* Dedicated Starred Questions Deck (Separate FSRS System) */}
+            {starredCards.length > 0 && (
+              <div className="select-none">
+                <div className="flex items-center justify-between py-3 px-1.5 -mx-1.5 rounded-xl hover:bg-[#f4f5f7] dark:hover:bg-[#202734] transition-colors group">
+                  <div className="flex items-center flex-1 pr-2 text-left min-w-0">
+                    <span className="w-6 h-6 mr-1.5 flex items-center justify-center rounded-lg bg-black border border-yellow-400/50 shrink-0">
+                      <Star className="w-3.5 h-3.5 text-yellow-400 fill-yellow-400" />
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => onSelectDeck('deck-starred')}
+                      className="text-sm font-bold text-[#111827] dark:text-[#eef2f6] group-hover:text-slate-700 dark:group-hover:text-white transition-colors truncate text-left"
+                    >
+                      Starred Questions
+                    </button>
+                  </div>
+
+                  <div className="flex items-center gap-4 sm:gap-6 font-mono text-sm font-semibold text-right shrink-0">
+                    <span
+                      onClick={() => onSelectDeck('deck-starred')}
+                      className={`w-10 text-right cursor-pointer tabular-nums ${
+                        starredCounts.newCount > 0 ? 'text-blue-600 dark:text-sky-400' : 'text-slate-400 dark:text-slate-500 font-normal'
+                      }`}
+                    >
+                      {starredCounts.newCount}
+                    </span>
+
+                    <span
+                      onClick={() => onSelectDeck('deck-starred')}
+                      className={`w-10 text-right cursor-pointer tabular-nums ${
+                        starredCounts.learnCount > 0 ? 'text-rose-600 dark:text-rose-400' : 'text-slate-400 dark:text-slate-500 font-normal'
+                      }`}
+                    >
+                      {starredCounts.learnCount}
+                    </span>
+
+                    <span
+                      onClick={() => onSelectDeck('deck-starred')}
+                      className={`w-10 text-right cursor-pointer tabular-nums ${
+                        starredCounts.dueCount > 0 ? 'text-emerald-600 dark:text-emerald-400' : 'text-slate-400 dark:text-slate-500 font-normal'
+                      }`}
+                    >
+                      {starredCounts.dueCount}
+                    </span>
+
+                    <button
+                      type="button"
+                      title="Deck Options for Starred Questions"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setOptionsModalTarget({ id: 'deck-starred', name: 'Starred Questions' });
+                      }}
+                      className="w-6 flex items-center justify-end text-slate-400 hover:text-[#111827] dark:hover:text-[#eef2f6] transition-colors"
+                    >
+                      <Settings className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                </div>
+              </div>
+            )}
+
             {deckRows.map((deck) => {
               const isExpanded = !!expandedDeckIds[deck.id];
 

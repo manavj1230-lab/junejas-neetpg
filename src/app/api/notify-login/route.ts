@@ -16,7 +16,11 @@ interface LoginWebhookPayload {
 
 export async function POST(req: NextRequest) {
   try {
-    const body = (await req.json()) as LoginWebhookPayload;
+    const body = (await req.json()) as LoginWebhookPayload & { type?: string };
+    // Ignore noisy auth.users UPDATE events (token refreshes / metadata updates)
+    if (body.type === 'UPDATE') {
+      return NextResponse.json({ ok: true, emailed: false, skipped: 'UPDATE ignored' });
+    }
     const rec = body.record;
 
     const email = String(rec?.email || body.email || '').trim();

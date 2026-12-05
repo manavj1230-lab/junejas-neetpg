@@ -4,9 +4,9 @@ const ADMIN_EMAIL = 'gurmeharjuneja@yahoo.com';
 const SUPABASE_EDITOR_URL = 'https://supabase.com/dashboard/project/zodwllmkjvddkuvxtasu/editor';
 
 const PLAN_LABELS: Record<string, string> = {
-  monthly: '₹50/mo (Monthly Plan)',
-  annual: '₹500/yr (Yearly Plan)',
-  lifetime: '₹1,500 Lifetime (Lifetime Access)',
+  monthly: '₹99/mo (Monthly Plan)',
+  annual: '₹799/yr (Yearly Plan)',
+  lifetime: '₹1,499 Lifetime (Lifetime Access)',
 };
 
 interface PaymentPayload {

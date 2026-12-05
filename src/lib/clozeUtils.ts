@@ -3,8 +3,9 @@
  * and rendering only the target cloze blank(s) per sibling card.
  */
 
-const DOUBLE_CLOZE_RE = /\{\{c(\d+)::([\s\S]*?)(?:::[^}]*)?\}\}/gi;
-const SINGLE_CLOZE_RE = /\{c(\d+)::([\s\S]*?)(?:::[^}]*)?\}/gi;
+// Single-pass regex matching {{cN::ans(::hint)?}} OR {cN::ans(::hint)?}}? without re-scanning replacements
+const UNIFIED_CLOZE_RE =
+  /\{\{c(\d+)::([\s\S]*?)(?:::[^}]*)?\}\}|\{c(\d+)::([\s\S]*?)(?:::[^}]*)?\}\}?/gi;
 
 /**
  * Extracts sorted unique cloze indices (e.g. [1, 2, 3, 4, 5]) from note text.
@@ -12,14 +13,13 @@ const SINGLE_CLOZE_RE = /\{c(\d+)::([\s\S]*?)(?:::[^}]*)?\}/gi;
 export function extractClozeIndices(text: string): number[] {
   if (!text) return [];
   const indices = new Set<number>();
-  for (const re of [DOUBLE_CLOZE_RE, SINGLE_CLOZE_RE]) {
-    re.lastIndex = 0;
-    let m: RegExpExecArray | null;
-    while ((m = re.exec(text)) !== null) {
-      const idx = parseInt(m[1], 10);
-      if (!Number.isNaN(idx) && idx > 0) {
-        indices.add(idx);
-      }
+  const re = new RegExp(UNIFIED_CLOZE_RE.source, 'gi');
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text)) !== null) {
+    const numStr = m[1] ?? m[3];
+    const idx = parseInt(numStr, 10);
+    if (!Number.isNaN(idx) && idx > 0) {
+      indices.add(idx);
     }
   }
   return Array.from(indices).sort((a, b) => a - b);
@@ -36,7 +36,6 @@ export function buildClozeGroups(indices: number[]): number[][] {
     return indices.map((n) => [n]);
   }
 
-  // Pair just enough tokens (max 2 per card) to cap at 6 sibling cards for 7..12 tokens
   const pairsNeeded = Math.min(Math.floor(indices.length / 2), indices.length - 6);
   const groups: number[][] = [];
   let i = 0;
@@ -60,7 +59,7 @@ export function buildClozeGroups(indices: number[]): number[][] {
 }
 
 /**
- * Rewrites note text for a specific sibling card:
+ * Rewrites note text for a specific sibling card in a single pass:
  * - Cloze indices in `targetIndices` remain as {{c1::answer}} (rendered as [...] on front, blue highlight on back)
  * - All other cloze indices are unwrapped to plain readable context text.
  */
@@ -68,15 +67,15 @@ export function specializeClozeForTargets(text: string, targetIndices: number[])
   if (!text) return text;
   const targetSet = new Set(targetIndices);
 
-  const replacer = (match: string, numStr: string, ans: string) => {
-    const num = parseInt(numStr, 10);
-    if (targetSet.has(num)) {
-      return `{{c1::${ans}}}`;
+  return text.replace(
+    new RegExp(UNIFIED_CLOZE_RE.source, 'gi'),
+    (_match, dNum: string | undefined, dAns: string | undefined, sNum: string | undefined, sAns: string | undefined) => {
+      const num = parseInt((dNum ?? sNum)!, 10);
+      const ans = (dAns ?? sAns ?? '');
+      if (targetSet.has(num)) {
+        return `{{c1::${ans}}}`;
+      }
+      return ans;
     }
-    return ans;
-  };
-
-  return text
-    .replace(DOUBLE_CLOZE_RE, replacer)
-    .replace(SINGLE_CLOZE_RE, replacer);
+  );
 }

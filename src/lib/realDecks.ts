@@ -148,6 +148,7 @@ const SUBJECT_TOPIC_RULES: Record<string, TopicRule[]> = {
     { slug: 'vitamins-genetics', name: 'Vitamins & Molecular Biology', match: (t, txt) => t.includes('vitamin') || t.includes('dna') || t.includes('rna') || txt.includes('vitamin') || txt.includes('dna') },
   ],
   'deck-orthopedics': [
+    { slug: 'fractures', name: 'Fractures', match: (t) => t.includes('xray_fracture') },
     { slug: 'trauma-fractures', name: 'Trauma & Fractures', match: (t) => t.includes('fracture') || t.includes('trauma') || t.includes('dislocation') },
     { slug: 'spine', name: 'Spine', match: (t) => t.includes('spine') },
     { slug: 'bone-tumors', name: 'Bone Tumors', match: (t) => t.includes('tumour') || t.includes('tumor') },

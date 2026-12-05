@@ -62,7 +62,8 @@ export function getCappedDeckCounts(
   cards: Flashcard[],
   cardProgressMap: Record<string, UserCardProgress>,
   remainingNew: number,
-  remainingReviews: number
+  remainingReviews: number,
+  progressKeyPrefix = ''
 ): {
   newCount: number;
   learnCount: number;
@@ -78,7 +79,7 @@ export function getCappedDeckCounts(
   const learnAheadMs = nowMs + 20 * 60 * 1000;
 
   for (const c of cards) {
-    const prog = cardProgressMap[c.id];
+    const prog = cardProgressMap[`${progressKeyPrefix}${c.id}`];
     if (!prog || prog.state === 0) {
       rawNew++;
     } else if (prog.state === 1 || prog.state === 3) {

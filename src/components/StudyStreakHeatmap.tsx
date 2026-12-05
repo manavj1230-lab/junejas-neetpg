@@ -591,12 +591,12 @@ export function StudyStreakHeatmap({
                     {week.map((day, dIdx) => {
                       const isSelected = day.dateDisplay === selectedDateStr;
 
-                      // Level colors (light & dark emerald scale)
+                      // Level colors: 0=empty, 1=red (less cards), 2=amber, 3=yellow, 4=green (all daily goal cards done)
                       let bgClass = 'bg-[#eceef2] dark:bg-[#202734]';
-                      if (day.level === 1) bgClass = 'bg-emerald-200 dark:bg-emerald-900/70';
-                      else if (day.level === 2) bgClass = 'bg-emerald-400 dark:bg-emerald-700';
-                      else if (day.level === 3) bgClass = 'bg-emerald-500 dark:bg-emerald-500';
-                      else if (day.level === 4) bgClass = 'bg-emerald-700 dark:bg-emerald-400';
+                      if (day.level === 1) bgClass = 'bg-rose-500 dark:bg-rose-500';
+                      else if (day.level === 2) bgClass = 'bg-amber-500 dark:bg-amber-500';
+                      else if (day.level === 3) bgClass = 'bg-yellow-400 dark:bg-yellow-400';
+                      else if (day.level === 4) bgClass = 'bg-emerald-500 dark:bg-emerald-400';
 
                       return (
                         <div
@@ -626,11 +626,11 @@ export function StudyStreakHeatmap({
           <div className="flex items-center gap-1.5">
             <span className="text-[9px] text-slate-400 dark:text-slate-500">Less</span>
             <span className="w-2.5 h-2.5 rounded-[2px] bg-[#eceef2] dark:bg-[#202734]" />
-            <span className="w-2.5 h-2.5 rounded-[2px] bg-emerald-200 dark:bg-emerald-900/70" />
-            <span className="w-2.5 h-2.5 rounded-[2px] bg-emerald-400 dark:bg-emerald-700" />
-            <span className="w-2.5 h-2.5 rounded-[2px] bg-emerald-500" />
-            <span className="w-2.5 h-2.5 rounded-[2px] bg-emerald-700 dark:bg-emerald-400" />
-            <span className="text-[9px] text-slate-400 dark:text-slate-500">More</span>
+            <span className="w-2.5 h-2.5 rounded-[2px] bg-rose-500" />
+            <span className="w-2.5 h-2.5 rounded-[2px] bg-amber-500" />
+            <span className="w-2.5 h-2.5 rounded-[2px] bg-yellow-400" />
+            <span className="w-2.5 h-2.5 rounded-[2px] bg-emerald-500 dark:bg-emerald-400" />
+            <span className="text-[9px] text-slate-400 dark:text-slate-500">All Done</span>
           </div>
 
           <div className="flex items-center gap-3 text-[10px] text-slate-500 dark:text-slate-400">

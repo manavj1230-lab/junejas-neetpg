@@ -65,7 +65,7 @@ export function LoginModal({ onSuccess }: LoginModalProps) {
             <div className="text-xs">
               <span className="font-semibold text-[#111827] dark:text-[#eef2f6]">7-day full free trial</span>
               <p className="text-slate-500 dark:text-slate-400 mt-0.5 leading-relaxed">
-                Full access to all curated clinical cards for 7 days (then ₹50/mo, ₹500/yr, or ₹1,500 lifetime).
+                Full access to all curated clinical cards for 7 days (then ₹99/mo, ₹799/yr, or ₹1,499 lifetime).
               </p>
             </div>
           </div>

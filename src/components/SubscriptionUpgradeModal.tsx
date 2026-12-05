@@ -32,9 +32,9 @@ const UPI_ID = 'junejaneetanki@ptyes';
 const PAYEE_NAME = 'RootPrep';
 
 const PLAN_DETAILS: Record<PlanType, { label: string; shortLabel: string; amount: number; subtitle: string }> = {
-  lifetime: { label: 'Lifetime Access', shortLabel: '₹1,500 Lifetime', amount: 1500, subtitle: 'One-time payment' },
-  annual: { label: 'Yearly Plan', shortLabel: '₹500/yr', amount: 500, subtitle: 'per year' },
-  monthly: { label: 'Monthly Plan', shortLabel: '₹50/mo', amount: 50, subtitle: 'per month' },
+  lifetime: { label: 'Lifetime Access', shortLabel: '₹1,499 Lifetime', amount: 1499, subtitle: 'One-time payment' },
+  annual: { label: 'Yearly Plan', shortLabel: '₹799/yr', amount: 799, subtitle: 'per year' },
+  monthly: { label: 'Monthly Plan', shortLabel: '₹99/mo', amount: 99, subtitle: 'per month' },
 };
 
 export function SubscriptionUpgradeModal({
@@ -335,7 +335,7 @@ export function SubscriptionUpgradeModal({
               </DialogDescription>
             </DialogHeader>
 
-            {/* 3-Tier Plan Selector: Monthly (₹50), Yearly (₹500), Lifetime (₹1,500) */}
+            {/* 3-Tier Plan Selector: Monthly (₹99), Yearly (₹799), Lifetime (₹1,499) */}
             <div className="space-y-2.5 my-4">
               {/* Lifetime Access (Best Value) */}
               <div
@@ -354,7 +354,7 @@ export function SubscriptionUpgradeModal({
                   <div className="text-[11px] text-slate-400">One-time payment • Forever unlocked</div>
                 </div>
                 <div className="text-right">
-                  <div className="text-xl font-black text-emerald-400">₹1,500</div>
+                  <div className="text-xl font-black text-emerald-400">₹1,499</div>
                   <div className="text-[10px] text-slate-400">one-time</div>
                 </div>
               </div>
@@ -370,8 +370,8 @@ export function SubscriptionUpgradeModal({
                   }`}
                 >
                   <div className="text-xs font-semibold text-slate-300">Yearly Plan</div>
-                  <div className="text-2xl font-black text-white mt-1">₹500</div>
-                  <div className="text-[11px] text-slate-400">per year (save ₹100)</div>
+                  <div className="text-2xl font-black text-white mt-1">₹799</div>
+                  <div className="text-[11px] text-slate-400">per year (save ₹389)</div>
                 </div>
 
                 {/* Monthly Plan */}
@@ -384,7 +384,7 @@ export function SubscriptionUpgradeModal({
                   }`}
                 >
                   <div className="text-xs font-semibold text-slate-300">Monthly Plan</div>
-                  <div className="text-2xl font-black text-white mt-1">₹50</div>
+                  <div className="text-2xl font-black text-white mt-1">₹99</div>
                   <div className="text-[11px] text-slate-400">per month</div>
                 </div>
               </div>

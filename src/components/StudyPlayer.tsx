@@ -18,6 +18,7 @@ import {
   CheckCircle2,
   Trophy,
   Undo2,
+  Star,
 } from 'lucide-react';
 import {
   FormattedCardContent,
@@ -44,17 +45,27 @@ interface StudyPlayerProps {
   onReviewCard: (updatedProgress: UserCardProgress, durationSeconds: number) => void;
   onUndoCard: (entry: UndoEntry) => void;
   onExit: () => void;
+  starredCardIds?: string[];
+  onToggleStar?: (cardId: string) => void;
 }
 
 const ZOOM_STEPS = [90, 100, 115, 130, 150];
 
-export function StudyPlayer({ queue, onReviewCard, onUndoCard, onExit }: StudyPlayerProps) {
+export function StudyPlayer({
+  queue,
+  onReviewCard,
+  onUndoCard,
+  onExit,
+  starredCardIds = [],
+  onToggleStar,
+}: StudyPlayerProps) {
   const { user } = useAuth();
   // Mutable session queue: Learning cards (<1m, 6m, 10m) stay in red Learn & re-appear today;
   // graduated Review cards (1d, 4d, 8d) leave the session into future Review.
   const [sessionQueue, setSessionQueue] = useState<StudyItem[]>(() => queue);
   const initialQueueLenRef = React.useRef<number>(queue.length);
   const [isAnswerRevealed, setIsAnswerRevealed] = useState(false);
+  const [showFullQuestion, setShowFullQuestion] = useState(false);
   const [stats, setStats] = useState({ again: 0, hard: 0, good: 0, easy: 0 });
   const [undoStack, setUndoStack] = useState<(UndoEntry & { prevQueue: StudyItem[] })[]>([]);
   const [cardZoom, setCardZoom] = useState<number>(100);
@@ -87,6 +98,10 @@ export function StudyPlayer({ queue, onReviewCard, onUndoCard, onExit }: StudyPl
 
   const currentItem = sessionQueue[0];
   const isFinished = sessionQueue.length === 0;
+
+  useEffect(() => {
+    setShowFullQuestion(false);
+  }, [currentItem?.card.id]);
 
   // Calculate current card's SM-2 intervals dynamically for the 4 buttons
   const intervals = useMemo(() => {
@@ -395,6 +410,29 @@ export function StudyPlayer({ queue, onReviewCard, onUndoCard, onExit }: StudyPl
             </button>
           </div>
 
+          {onToggleStar && currentItem && (() => {
+            const isStarred = starredCardIds.includes(currentItem.card.id);
+            return (
+              <button
+                type="button"
+                onClick={() => onToggleStar(currentItem.card.id)}
+                title={isStarred ? 'Remove from Starred deck' : 'Star question for Starred deck'}
+                aria-pressed={isStarred}
+                className={`h-7 px-2 rounded-lg bg-black border flex items-center justify-center transition-all mr-1 ${
+                  isStarred
+                    ? 'border-yellow-400 shadow-[0_0_10px_rgba(250,204,21,0.35)]'
+                    : 'border-yellow-400/50 hover:border-yellow-400'
+                }`}
+              >
+                <Star
+                  className={`w-4 h-4 text-yellow-400 transition-transform ${
+                    isStarred ? 'fill-yellow-400 scale-110' : ''
+                  }`}
+                />
+              </button>
+            );
+          })()}
+
           <Button
             variant="ghost"
             size="sm"
@@ -470,10 +508,28 @@ export function StudyPlayer({ queue, onReviewCard, onUndoCard, onExit }: StudyPl
               <>
                 {/* Standard / Cloze: Front shows [...] blanks | Back reveals inline in exact same sentence */}
                 <FormattedCardContent
-                  content={card.question}
+                  content={
+                    isAnswerRevealed && card.id.startsWith('ortho_xray_fx_')
+                      ? card.question.replace(/<div class="card-img-wrapper">[\s\S]*?<\/div>/gi, '')
+                      : card.question
+                  }
                   isQuestion={!isAnswerRevealed}
+                  highlightKeywords
+                  concise={!showFullQuestion}
                   className="text-base font-medium text-slate-100"
                 />
+                {stripHtmlAndCloze(card.question).length > 185 && (
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setShowFullQuestion((prev) => !prev);
+                    }}
+                    className="mt-1.5 text-[11px] font-medium text-slate-400 hover:text-sky-300 transition-colors"
+                  >
+                    {showFullQuestion ? 'Show less (3 lines)' : 'Show full note'}
+                  </button>
+                )}
 
                 {/* Back Side Extra Notes / Labeled Diagrams below a clean horizontal divider */}
                 {isAnswerRevealed && (() => {

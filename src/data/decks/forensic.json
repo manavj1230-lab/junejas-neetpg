@@ -1,7 +1,7 @@
 [
   {
     "id": "forensic_1795765967484",
-    "question": "Mechanical injuries are classified by force: {{c1::Blunt force}} produces abrasion, contusion, laceration, and fractures; {{c2::Sharp force}} produces incision (light cutting) and chop wound (heavy cutting); {{c3::Pointed weapon}} produces stab wound.",
+    "question": "Mechanical injuries are classified by force:<br>1. {{c1::Blunt force}} produces abrasion, contusion, laceration, and fractures<br>2. {{c2::Sharp force}} produces incision (light cutting) and chop wound (heavy cutting)<br>3. {{c3::Pointed weapon}} produces stab wound",
     "answer": "<b>Maximum Dimension:</b> Incised wound = Length; Stab wound = Depth.",
     "explanation": "",
     "clinical_pearl": "",
@@ -15,7 +15,7 @@
   },
   {
     "id": "forensic_1795765967485",
-    "question": "A {{c1::scratch abrasion}} is caused by tangential friction of a sharp/pointed object without breaching the dermis, whereas a {{c2::grazed abrasion (gravel rash / brush burn)}} results from friction between skin and a broad rough surface.",
+    "question": "• A {{c1::scratch abrasion}} is caused by <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">tangential friction</mark> of a sharp/pointed object <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">without breaching the dermis</mark><br>• <b>Whereas</b> a {{c2::grazed abrasion (gravel rash / brush burn)}} results from friction between skin and a <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">broad rough surface</mark>.",
     "answer": "<b>Medicolegal Pearl:</b> Grazed abrasion is the <b>most common</b> type of abrasion and is classically associated with Road Traffic Accidents (RTA). Abrasions heal in ~7 days without scarring.<div class=\"card-img-wrapper\"><br><img src=\"fmt_grazed_abrasion.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -29,7 +29,7 @@
   },
   {
     "id": "forensic_1795765967486",
-    "question": "A linear {{c1::scratch abrasion}} is produced by a tangential force from a pointed object such as fingernails, thorns, or pins, and heals in {{c2::1 week}} without bleeding or scarring.",
+    "question": "A linear {{c1::scratch abrasion}} is produced by a <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">tangential force</mark> from a pointed object such as fingernails, thorns, or pins, and heals in {{c2::1 week}} without bleeding or scarring.",
     "answer": "<b>Note:</b> Superficial injury involving only the epidermis; however, it carries high medicolegal significance as it points to struggle or assault.<div class=\"card-img-wrapper\"><br><img src=\"fmt_scratch_abrasion.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -42,7 +42,7 @@
   },
   {
     "id": "forensic_1795765967487",
-    "question": "A {{c1::pressure abrasion}} is caused by sustained perpendicular force (e.g., {{c2::ligature mark}} in hanging or strangulation), turning pale, dark brown, and parchment-like after drying.",
+    "question": "A {{c1::pressure abrasion}} is caused by <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">sustained perpendicular force</mark> (e.g., {{c2::ligature mark}} in hanging or strangulation), turning pale, dark brown, and <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">parchment-like</mark> after drying.",
     "answer": "<b>Mechanism:</b> Crushing of the superficial epidermis due to prolonged compression.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pressure_abrasion.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -56,7 +56,7 @@
   },
   {
     "id": "forensic_1795765967488",
-    "question": "An {{c1::imprint / impact abrasion}} is caused by momentary perpendicular impact of a weapon (e.g., {{c2::whip mark, recoil abrasion, or radiator grille mark}}), reproducing the pattern of the striking object.",
+    "question": "An {{c1::imprint / impact abrasion}} is caused by <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">momentary perpendicular impact</mark> of a weapon (e.g., {{c2::whip mark, recoil abrasion, or radiator grille mark}}), reproducing the pattern of the striking object.",
     "answer": "<b>Patterned Abrasion:</b> Either a pressure abrasion or an imprint abrasion that displays the exact pattern of the offending weapon/surface.<div class=\"card-img-wrapper\"><br><img src=\"fmt_imprint_abrasion.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -111,7 +111,7 @@
   },
   {
     "id": "forensic_1795765967492",
-    "question": "What is the medicolegal significance of an abrasion? It indicates {{c1::site of impact}}, {{c2::direction of force}} (via epithelial tag), {{c3::type of weapon}} (if patterned), and {{c4::time since injury}} (via scab color).",
+    "question": "What is the medicolegal significance of an abrasion? It indicates:<br>1. {{c1::site of impact}}<br>2. {{c2::direction of force}} (via <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">epithelial tag</mark>)<br>3. {{c3::type of weapon}} (if patterned)<br>4. {{c4::time since injury}} (via <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">scab color</mark>)",
     "answer": "<b>Postmortem Abrasion:</b> Yellowish, translucent, parchment-like with no vital reaction or bleeding.<div class=\"card-img-wrapper\"><br><img src=\"fmt_abrasion_aging.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -138,7 +138,7 @@
   },
   {
     "id": "forensic_1795765967494",
-    "question": "In an antemortem wound, the {{c1::zone of positive vital reaction}} lies peripheral to the necrotic zone and is characterized by {{c2::cellular regeneration and increased enzyme levels}} (e.g., esterases, ATPase, aminopeptidase).",
+    "question": "In an <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> wound, the {{c1::zone of positive vital reaction}} lies peripheral to the necrotic zone and is characterized by {{c2::cellular regeneration and increased enzyme levels}} (e.g., esterases, ATPase, aminopeptidase).",
     "answer": "<b>Earliest Enzyme Marker:</b> Esterases and ATPase increase within ~1 hour of antemortem injury.<div class=\"card-img-wrapper\"><br><img src=\"fmt_antemortem_vs_postmortem.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -164,7 +164,7 @@
   },
   {
     "id": "forensic_1795765967496",
-    "question": "Unlike postmortem hypostasis, a true {{c1::contusion}} does {{c2::not blanch}} on firm pressure and shows {{c3::extravasation of blood}} on incision.",
+    "question": "Unlike <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> hypostasis, a true {{c1::contusion}} does {{c2::not blanch}} on firm pressure and shows {{c3::extravasation of blood}} on incision.",
     "answer": "<b>Hypostasis:</b> Blanches (+) before fixation, no extravasation on washing, no color changes, well-defined margins, confined to dependent areas.<div class=\"card-img-wrapper\"><br><img src=\"fmt_contusion_bruise.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -178,7 +178,7 @@
   },
   {
     "id": "forensic_1795765967497",
-    "question": "How do the margins and sites of a {{c1::contusion}} differ from {{c2::postmortem hypostasis}}? Contusion has {{c3::ill-defined margins}} and occurs anywhere on the body, whereas hypostasis has {{c4::well-defined margins}} and is restricted to dependent areas.",
+    "question": "• How do the margins and sites of a {{c1::contusion}} differ from {{c2::postmortem hypostasis}}? Contusion has {{c3::ill-defined margins}} and occurs anywhere on the body<br>• <b>Whereas</b> hypostasis has {{c4::well-defined margins}} and is restricted to dependent areas.",
     "answer": "<b>Autopsy Wash Test:</b> Blood in hypostasis is intravascular and washes away with water; blood in a contusion is extravasated/clotted in tissue.<div class=\"card-img-wrapper\"><br><img src=\"fmt_contusion_bruise.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -191,7 +191,7 @@
   },
   {
     "id": "forensic_1795765967498",
-    "question": "An {{c1::intradermal bruise}} is superficial and lies immediately beneath the epidermis (often showing clear weapon pattern), whereas a {{c2::deep bruise}} lies in deeper tissues/muscles and may take {{c3::24–48 hours}} to surface.",
+    "question": "• An {{c1::intradermal bruise}} is superficial and lies immediately beneath the epidermis (often showing clear weapon pattern)<br>• <b>Whereas</b> a {{c2::deep bruise}} lies in deeper tissues/muscles and may take {{c3::24–48 hours}} to surface.",
     "answer": "<b>Autopsy Pearl:</b> Deep bruises may be invisible externally and only discovered upon muscle dissection.<div class=\"card-img-wrapper\"><br><img src=\"fmt_contusion_bruise.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -246,7 +246,7 @@
   },
   {
     "id": "forensic_1795765967502",
-    "question": "A {{c1::tramline / railway line bruise}} consists of two parallel linear bruises with an intervening pale area, produced by a blow with a {{c2::cylindrical rod, lathi, or stick}}.",
+    "question": "A {{c1::tramline / railway line bruise}} consists of two <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">parallel</mark> linear bruises with an intervening pale area, produced by a blow with a {{c2::cylindrical rod, lathi, or stick}}.",
     "answer": "<b>Mechanism:</b> Maximum vascular stretching and rupture occur at the edges of the cylindrical weapon rather than directly beneath its center.<div class=\"card-img-wrapper\"><br><img src=\"fmt_imprint_abrasion.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -301,7 +301,7 @@
   },
   {
     "id": "forensic_1795765967506",
-    "question": "Bruising is MORE prominent in areas with loose vascular tissue ({{c1::eyelids, scrotum, face}}), females, children, and elderly, whereas it is LESS prominent over {{c2::palms and soles}} (firm fibrous tone) and in muscular athletes.",
+    "question": "• Bruising is MORE prominent in areas with loose vascular tissue ({{c1::eyelids, scrotum, face}}), females, children, and elderly<br>• <b>Whereas</b> it is LESS prominent over {{c2::palms and soles}} (firm fibrous tone) and in muscular athletes.",
     "answer": "<b>Deep Bruise Caveat:</b> Deep bruises may take 24–48 hours to surface or may never appear externally.<div class=\"card-img-wrapper\"><br><img src=\"fmt_contusion_bruise.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -314,7 +314,7 @@
   },
   {
     "id": "forensic_1795765967507",
-    "question": "In aging of a bruise by color: Fresh = {{c1::Red (Oxyhemoglobin)}}; Few hours to 3 days = {{c2::Blue (Deoxyhemoglobin)}}; Day 4 = {{c3::Brown (Hemosiderin)}}; Day 5–6 = {{c4::Green (Biliverdin)}}; Day 7–12 = {{c5::Yellow (Bilirubin)}}.",
+    "question": "In aging of a bruise by color:<br>1. Fresh = {{c1::Red (Oxyhemoglobin)}}<br>2. Few hours to 3 days = {{c2::Blue (Deoxyhemoglobin)}}<br>3. Day 4 = {{c3::Brown (Hemosiderin)}}<br>4. Day 5–6 = {{c4::Green (Biliverdin)}}<br>5. Day 7–12 = {{c5::Yellow (Bilirubin)}}",
     "answer": "<b>High-Yield Pearls:</b> Color change proceeds from <b>periphery to center</b>. Subconjunctival hemorrhage remains bright red and does NOT undergo color changes due to direct atmospheric oxygen diffusion.<div class=\"card-img-wrapper\"><br><img src=\"fmt_bruise_healing_stages.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -356,7 +356,7 @@
   },
   {
     "id": "forensic_1795765967510",
-    "question": "A {{c1::laceration}} is a tear of tissues by blunt force characterized by {{c2::irregular margins}}, {{c3::intact tissue bridges}}, and a crushed floor (crushed hair bulbs, vessels, and nerves).",
+    "question": "A {{c1::laceration}} is a tear of tissues by blunt force characterized by:<br>1. {{c2::irregular margins}}<br>2. {{c3::intact tissue bridges}}<br>3. a crushed floor (crushed hair bulbs, vessels, and nerves)",
     "answer": "<b>Laceration vs Incision:</b> Lacerations have tissue bridges (+) and crushed hair bulbs; Incised wounds have clean-cut margins, NO tissue bridges (-), and cleanly cut hair bulbs.<div class=\"card-img-wrapper\"><br><img src=\"fmt_laceration_wound.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -438,7 +438,7 @@
   },
   {
     "id": "forensic_1795765967516",
-    "question": "An {{c1::avulsion laceration}} is caused by tangential shearing force separating skin from deeper subcutaneous tissues (flaying), classically seen in {{c2::degloving injuries}} and scalping.",
+    "question": "An {{c1::avulsion laceration}} is caused by <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">tangential shearing force</mark> separating skin from deeper subcutaneous tissues (flaying), classically seen in {{c2::degloving injuries}} and scalping.",
     "answer": "<b>Other Laceration Types:</b> <i>Tear laceration</i> = caused by semi-sharp objects; <i>Stretch laceration</i> = due to overstretching of skin.<div class=\"card-img-wrapper\"><br><img src=\"fmt_degloving_injury.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -451,7 +451,7 @@
   },
   {
     "id": "forensic_1795765967517",
-    "question": "{{c1::Tear laceration}} is caused by {{c2::semi-sharp objects}} (e.g., broken glass edge, metal corner), whereas {{c3::stretch laceration}} results from {{c4::overstretching of fixed skin}} (e.g., over dislocated joints or displaced fractures).",
+    "question": "• {{c1::Tear laceration}} is caused by {{c2::semi-sharp objects}} (e.g., broken glass edge, metal corner)<br>• <b>Whereas</b> {{c3::stretch laceration}} results from {{c4::overstretching of fixed skin}} (e.g., over dislocated joints or displaced fractures).",
     "answer": "<b>4 Main Lacerations:</b> Split, Avulsion, Tear, Stretch.<div class=\"card-img-wrapper\"><br><img src=\"fmt_laceration_wound.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -464,7 +464,7 @@
   },
   {
     "id": "forensic_1795765967518",
-    "question": "{{c1::Hesitation cuts (tentative cuts / feeler's strokes / trial cuts)}} are multiple, superficial, parallel linear cuts on accessible body parts (e.g., volar wrist, neck), strongly indicating {{c2::suicidal attempt}}.",
+    "question": "{{c1::Hesitation cuts (tentative cuts / feeler's strokes / trial cuts)}} are multiple, superficial, <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">parallel</mark> linear cuts on accessible body parts (e.g., volar wrist, neck), strongly indicating {{c2::suicidal attempt}}.",
     "answer": "<b>Contrast:</b> Absence of hesitation cuts + presence of defence cuts + deep fatal wound favors homicide.<div class=\"card-img-wrapper\"><br><img src=\"fmt_hesitation_cuts.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -533,7 +533,7 @@
   },
   {
     "id": "forensic_1795765967523",
-    "question": "{{c1::Langer's lines (cleavage lines)}} represent the orientation of dermal collagen fibers: a stab wound {{c2::parallel}} to Langer's lines shows minimal gaping, whereas a wound {{c3::perpendicular}} shows maximum gaping.",
+    "question": "• {{c1::Langer's lines (cleavage lines)}} represent the orientation of dermal collagen fibers: a stab wound {{c2::parallel}} to Langer's lines shows minimal gaping<br>• <b>Whereas</b> a wound {{c3::perpendicular}} shows maximum gaping.",
     "answer": "<b>Clinical/Surgical Relevance:</b> Incisions made parallel to Langer's lines heal with minimal scarring.<div class=\"card-img-wrapper\"><br><img src=\"fmt_langer_lines.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -600,7 +600,7 @@
   },
   {
     "id": "forensic_1795765967528",
-    "question": "{{c1::Defence cuts}} indicate {{c2::homicide}}: {{c3::Active defence cuts}} occur on the palm and 1st web space (trying to grasp the weapon), while {{c4::passive defence cuts}} occur on the ulnar forearm, wrist, and dorsum of hand.",
+    "question": "• {{c1::Defence cuts}} indicate {{c2::homicide}}: {{c3::Active defence cuts}} occur on the palm and 1st web space (trying to grasp the weapon)<br>• <b>While</b> {{c4::passive defence cuts}} occur on the ulnar forearm, wrist, and dorsum of hand.",
     "answer": "<b>Right-handed Victim:</b> Left forearm/palm is more commonly injured during passive/active defense.<div class=\"card-img-wrapper\"><br><img src=\"fmt_active_defence_cut.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -750,7 +750,7 @@
   },
   {
     "id": "forensic_1795765967539",
-    "question": "In {{c1::coup and contrecoup injuries}}: an {{c2::occipital impact}} produces the most common site of contrecoup injury in the {{c3::frontal lobe}}, whereas a {{c4::frontal impact}} produces little or no contrecoup injury.",
+    "question": "• In {{c1::coup and contrecoup injuries}}: an {{c2::occipital impact}} produces the most common site of contrecoup injury in the {{c3::frontal lobe}}<br>• <b>Whereas</b> a {{c4::frontal impact}} produces little or no contrecoup injury.",
     "answer": "<b>Rule:</b> Contrecoup injury is generally MORE severe than coup injury; temporal impact injures opposite temporal lobe / contralateral surface.<div class=\"card-img-wrapper\"><br><img src=\"fmt_puppes_rule.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -764,7 +764,7 @@
   },
   {
     "id": "forensic_1795765967540",
-    "question": "In {{c1::temporal impact}} head trauma, coup injury affects the {{c2::temporal lobe of the same side}}, whereas contrecoup injury affects the {{c3::temporal lobe of the opposite side}} and contralateral surface of the ipsilateral lobe.",
+    "question": "• In {{c1::temporal impact}} head trauma, coup injury affects the {{c2::temporal lobe of the same side}}<br>• <b>Whereas</b> contrecoup injury affects the {{c3::temporal lobe of the opposite side}} and contralateral surface of the ipsilateral lobe.",
     "answer": "<b>Why Frontal Impact Has Nil Contrecoup:</b> Smooth occipital fossa floor vs rough irregular orbital/anterior cranial fossa ridges.<div class=\"card-img-wrapper\"><br><img src=\"fmt_puppes_rule.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -819,7 +819,7 @@
   },
   {
     "id": "forensic_1795765967544",
-    "question": "{{c1::Subarachnoid hemorrhage (SAH)}} is the {{c2::most common}} ICH (causes mnemonic {{c3::BATS}}: Berry aneurysm, AV malformation, Trauma, Stroke), presenting with thunderclap headache and {{c4::xanthochromia}} on LP.",
+    "question": "{{c1::Subarachnoid hemorrhage (SAH)}} is the {{c2::most common}} ICH (causes:<br>1. mnemonic {{c3::BATS}}: Berry aneurysm<br>2. AV malformation<br>3. Trauma<br>4. Stroke)<br>5. presenting with thunderclap headache and {{c4::xanthochromia}} on LP",
     "answer": "<b>Autopsy Differentiation:</b> Unlike SDH (which washes away), SAH <b>remains intact after pouring water</b> because blood is trapped beneath the arachnoid mater.<div class=\"card-img-wrapper\"><br><img src=\"fmt_sah_autopsy.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -847,7 +847,7 @@
   },
   {
     "id": "forensic_1795765967546",
-    "question": "In pedestrian-vehicle collisions: First impact causes {{c1::primary impact (bumper) injuries}} on the lower limbs; second impact with the vehicle causes {{c2::secondary impact injuries}}; ground impact causes {{c3::tertiary impact / secondary injuries}}.",
+    "question": "In pedestrian-vehicle collisions:<br>1. First impact causes {{c1::primary impact (bumper) injuries}} on the lower limbs<br>2. second impact with the vehicle causes {{c2::secondary impact injuries}}<br>3. ground impact causes {{c3::tertiary impact / secondary injuries}}",
     "answer": "<b>Exam Trap:</b> Ground impact injuries are termed 'Tertiary impact' or 'Secondary injuries' (extensive abrasions/lacerations).<div class=\"card-img-wrapper\"><br><img src=\"fmt_grazed_abrasion.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -889,7 +889,7 @@
   },
   {
     "id": "forensic_1795765967549",
-    "question": "Seatbelt injuries include diagonal {{c1::seatbelt bruise}}, internal organ rupture ({{c2::mesentery &gt; small intestine}}), and {{c3::Chance fracture}} (transverse horizontal vertebral fracture from sudden hyperflexion).",
+    "question": "Seatbelt injuries include:<br>1. diagonal {{c1::seatbelt bruise}}<br>2. internal organ rupture ({{c2::mesentery &gt; small intestine}})<br>3. {{c3::Chance fracture}} (transverse horizontal vertebral fracture from sudden hyperflexion)",
     "answer": "<b>Driver-only Injuries:</b> Steering wheel patterned bruise, sternal fracture, ladder-rung aortic tears, and car pedal ankle fracture. <b>Front passenger-only:</b> Dashboard fracture (posterior hip dislocation).<div class=\"card-img-wrapper\"><br><img src=\"fmt_chance_fracture.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -903,7 +903,7 @@
   },
   {
     "id": "forensic_1795765967550",
-    "question": "In a head-on collision, {{c1::driver-only}} injuries include {{c2::steering wheel bruise, sternal fracture, ladder-rung aortic tears, and car pedal ankle fracture}}, whereas {{c3::dashboard fracture (posterior hip dislocation)}} is seen in the front-seat passenger.",
+    "question": "• In a head-on collision, {{c1::driver-only}} injuries include {{c2::steering wheel bruise, sternal fracture, ladder-rung aortic tears, and car pedal ankle fracture}}<br>• <b>Whereas</b> {{c3::dashboard fracture (posterior hip dislocation)}} is seen in the front-seat passenger.",
     "answer": "<b>Both Front Occupants:</b> Windshield sparrow-foot cuts, Whiplash, Seatbelt injuries.<div class=\"card-img-wrapper\"><br><img src=\"fmt_seatbelt_bruise.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -958,7 +958,7 @@
   },
   {
     "id": "forensic_1795765967554",
-    "question": "{{c1::Trench foot (immersion foot)}} is a local {{c2::moist non-freezing cold}} injury, whereas {{c3::frostbite}} is a {{c4::dry freezing cold}} injury affecting peripheries (treated by rapid rewarming at {{c5::37–40°C}}).",
+    "question": "• {{c1::Trench foot (immersion foot)}} is a local {{c2::moist non-freezing cold}} injury<br>• <b>Whereas</b> {{c3::frostbite}} is a {{c4::dry freezing cold}} injury affecting peripheries (treated by rapid rewarming at {{c5::37–40°C}}).",
     "answer": "<b>Differential:</b> Trench foot = prolonged exposure to cold water/dampness above freezing.<div class=\"card-img-wrapper\"><br><img src=\"fmt_frostbite_grades.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -971,7 +971,7 @@
   },
   {
     "id": "forensic_1795765967555",
-    "question": "In heat-related syndromes: {{c1::Heat cramps &amp; heat syncope}} have intact thermoregulation and normal core temperature, whereas {{c2::heat stroke}} has impaired thermoregulation, dry hot skin (&gt; 40.5°C), and {{c3::postmortem caloricity}} at autopsy.",
+    "question": "• In heat-related syndromes: {{c1::Heat cramps &amp; heat syncope}} have intact thermoregulation and normal core temperature<br>• <b>Whereas</b> {{c2::heat stroke}} has impaired thermoregulation, dry hot skin (&gt; 40.5°C), and {{c3::postmortem caloricity}} at autopsy.",
     "answer": "<b>Minimum Burn Threshold:</b> 44°C for 5–6 hours produces burns.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pugilistic_attitude.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -999,7 +999,7 @@
   },
   {
     "id": "forensic_1795765967557",
-    "question": "In Wallace's Rule of 9s for adult burns: Head &amp; neck = {{c1::9%}}, each upper limb = {{c2::9%}}, front &amp; back trunk = {{c3::36%}} (18%+18%), each lower limb = {{c4::18%}}, perineum = {{c5::1%}}. For children, {{c6::Lund &amp; Browder chart}} is best.",
+    "question": "In Wallace's Rule of 9s for adult burns:<br>1. Head &amp<br>2. neck = {{c1::9%}}, each upper limb = {{c2::9%}}, front &amp<br>3. back trunk = {{c3::36%}} (18%+18%), each lower limb = {{c4::18%}}, perineum = {{c5::1%}}. For children, {{c6::Lund &amp; Browder chart}} is best",
     "answer": "<b>Children Rule of 9s:</b> Head &amp; neck = 18%, each lower limb = 13.5%. <b>Rule of Palm:</b> Patient's palm ≈ 1% BSA.<div class=\"card-img-wrapper\"><br><img src=\"fmt_rule_of_wallace_adult.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1013,7 +1013,7 @@
   },
   {
     "id": "forensic_1795765967558",
-    "question": "{{c1::Heat stiffening (Pugilistic / Boxer's attitude)}} is a non-specific heat artefact caused by protein coagulation of muscles above {{c2::65°C}} (seen in both antemortem and postmortem burns).",
+    "question": "{{c1::Heat stiffening (Pugilistic / Boxer's attitude)}} is a non-specific heat artefact caused by protein coagulation of muscles above {{c2::65°C}} (seen in both <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> and <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> burns).",
     "answer": "<b>Other Heat Artefacts:</b> Heat rupture (irregular skin split with intact vessels/nerves), Heat hematoma (chocolate-brown honeycomb extradural clot), Heat fractures (street &amp; avenue / spiderweb fractures).<div class=\"card-img-wrapper\"><br><img src=\"fmt_pugilistic_attitude.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1040,7 +1040,7 @@
   },
   {
     "id": "forensic_1795765967560",
-    "question": "{{c1::Heat hematoma}} is a non-specific postmortem artefact in charred bodies characterized by a {{c2::chocolate-brown, honeycomb-appearing blood clot}} in the {{c3::extradural space}}.",
+    "question": "{{c1::Heat hematoma}} is a non-specific <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> artefact in charred bodies characterized by a {{c2::chocolate-brown, honeycomb-appearing blood clot}} in the {{c3::extradural space}}.",
     "answer": "<b>Heat Fractures:</b> Long bones show <i>street &amp; avenue</i> fractures; skull shows <i>spiderweb</i> fractures on sides of skull.<div class=\"card-img-wrapper\"><br><img src=\"fmt_heat_hematoma.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1054,7 +1054,7 @@
   },
   {
     "id": "forensic_1795765967561",
-    "question": "Specific signs of {{c1::antemortem burns}} (mnemonic <b>FIRE</b>): External = {{c2::Crow feet sign}} (soot sparing around lateral eyes), Fluid in blisters, Inflammation, Redline, ↑ Enzymes; Internal = {{c3::Carbon soot in airway}}, ↑ Cyanide, ↑ COHb (&gt; 10 g%), Curling ulcer.",
+    "question": "Specific signs of {{c1::antemortem burns}} (mnemonic <b>FIRE</b>):<br>1. External = {{c2::Crow feet sign}} (soot sparing around lateral eyes), Fluid in blisters, Inflammation, Redline, ↑ Enzymes<br>2. Internal = {{c3::Carbon soot in airway}}, ↑ Cyanide, ↑ COHb (&gt; 10 g%), Curling ulcer",
     "answer": "<b>Surest Sign of Breathing in Fire:</b> Carbon/soot particles embedded in the lower respiratory tract + elevated carboxyhemoglobin.<div class=\"card-img-wrapper\"><br><img src=\"fmt_crowfeet_sign.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1125,7 +1125,7 @@
   },
   {
     "id": "forensic_1795765967566",
-    "question": "Torture methods: {{c1::Telefona}} = repeated slapping over ears; {{c2::Falanga (Bastinado)}} = beating over soles of feet; {{c3::Hog tying}} = tying wrists and ankles together behind back in prone position.",
+    "question": "Torture methods:<br>1. {{c1::Telefona}} = repeated slapping over ears<br>2. {{c2::Falanga (Bastinado)}} = beating over soles of feet<br>3. {{c3::Hog tying}} = tying wrists and ankles together behind back in prone position",
     "answer": "<b>Other Torture Methods:</b> Saw horse (forced straddling), El planton (prolonged standing), Cattle's prod (electric shock to genitalia).<div class=\"card-img-wrapper\"><br><img src=\"fmt_torture_falanga.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1152,7 +1152,7 @@
   },
   {
     "id": "forensic_1795765967568",
-    "question": "Torture involving {{c1::Saw horse}} forces the victim to straddle a sharp wooden beam with weights, whereas {{c2::Cattle's prod}} delivers {{c3::electric shocks to genitalia}}.",
+    "question": "• Torture involving {{c1::Saw horse}} forces the victim to straddle a sharp wooden beam with weights<br>• <b>Whereas</b> {{c2::Cattle's prod}} delivers {{c3::electric shocks to genitalia}}.",
     "answer": "<b>El Planton:</b> Forced prolonged standing.<div class=\"card-img-wrapper\"><br><img src=\"fmt_torture_sawhorse.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1165,7 +1165,7 @@
   },
   {
     "id": "forensic_1795765967569",
-    "question": "Asphyxial torture methods: {{c1::Dry submarine}} = plastic bag over head; {{c2::Wet submarine}} = forced immersion of head in water; {{c3::Waterboarding}} = pouring water over cloth covering face.",
+    "question": "Asphyxial torture methods:<br>1. {{c1::Dry submarine}} = plastic bag over head<br>2. {{c2::Wet submarine}} = forced immersion of head in water<br>3. {{c3::Waterboarding}} = pouring water over cloth covering face",
     "answer": "<b>Dunking:</b> Forced immersion of the whole body under water.<div class=\"card-img-wrapper\"><br><img src=\"fmt_torture_waterboarding.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1178,7 +1178,7 @@
   },
   {
     "id": "forensic_1795765967570",
-    "question": "{{c1::Strappado (Palestinian hanging / La bandera)}} is suspension of a victim by the {{c2::wrists}}, whereas {{c3::Parrot's perch}} ties upper and lower limbs together over a horizontal pole.",
+    "question": "• {{c1::Strappado (Palestinian hanging / La bandera)}} is suspension of a victim by the {{c2::wrists}}<br>• <b>Whereas</b> {{c3::Parrot's perch}} ties upper and lower limbs together over a horizontal pole.",
     "answer": "<b>More Terms:</b> Murcielago (suspension by ankles), Black slave (hot metal rod into anus), Bellary (chilli powder into anus), Belana (rolling heavy stick over thighs/legs).<div class=\"card-img-wrapper\"><br><img src=\"fmt_torture_strappado.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1192,7 +1192,7 @@
   },
   {
     "id": "forensic_1795765967571",
-    "question": "Torture terms: {{c1::Murcielago}} = suspension by ankles; {{c2::Black slave}} = inserting hot metal rod into anus; {{c3::Bellary}} = putting chilli powder into anus; {{c4::Belana}} = rolling a heavy stick over thighs/legs.",
+    "question": "Torture terms:<br>1. {{c1::Murcielago}} = suspension by ankles<br>2. {{c2::Black slave}} = inserting hot metal rod into anus<br>3. {{c3::Bellary}} = putting chilli powder into anus<br>4. {{c4::Belana}} = rolling a heavy stick over thighs/legs",
     "answer": "<b>Hog Tying:</b> Tying wrists and ankles together in prone position.<div class=\"card-img-wrapper\"><br><img src=\"fmt_torture_parrots_perch.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1205,7 +1205,7 @@
   },
   {
     "id": "forensic_1795765967572",
-    "question": "In air blast injuries: {{c1::Primary}} blast injury (blast wave) affects {{c2::Ear (most common) and Lung (most fatal — blast lung)}}; {{c3::Secondary}} (most common overall) is from flying missiles causing {{c4::Marshal's triad}}.",
+    "question": "In air blast injuries:<br>1. {{c1::Primary}} blast injury (blast wave) affects {{c2::Ear (most common) and Lung (most fatal — blast lung)}}<br>2. {{c3::Secondary}} (most common overall) is from flying missiles causing {{c4::Marshal's triad}}",
     "answer": "<b>Marshal's Triad:</b> Abrasion + Contusion + Punctate laceration on the same body surface. Underwater blast = GIT injury; Solid blast = Fractures.<div class=\"card-img-wrapper\"><br><img src=\"fmt_air_blast_injuries.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1220,7 +1220,7 @@
   },
   {
     "id": "forensic_1795765967573",
-    "question": "In explosion injuries, {{c1::underwater blast}} predominantly causes {{c2::gastrointestinal tract (hollow viscus) injury}}, whereas {{c3::solid blast}} causes {{c4::skeletal fractures}} (transmitted through floors/decks).",
+    "question": "• In explosion injuries, {{c1::underwater blast}} predominantly causes {{c2::gastrointestinal tract (hollow viscus) injury}}<br>• <b>Whereas</b> {{c3::solid blast}} causes {{c4::skeletal fractures}} (transmitted through floors/decks).",
     "answer": "<b>Tertiary Air Blast:</b> Wind/victim displacement. <b>Quaternary:</b> Burns and traumatic asphyxia.<div class=\"card-img-wrapper\"><br><img src=\"fmt_air_blast_injuries.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1233,7 +1233,7 @@
   },
   {
     "id": "forensic_1795765967574",
-    "question": "Forensic ballistics is divided into {{c1::Proximal (Internal)}} ballistics (firearm structure), {{c2::Intermediate (External)}} ballistics (bullet motion in air), and {{c3::Terminal (Wound)}} ballistics (effects in target).",
+    "question": "Forensic ballistics is divided into:<br>1. {{c1::Proximal (Internal)}} ballistics (firearm structure)<br>2. {{c2::Intermediate (External)}} ballistics (bullet motion in air)<br>3. {{c3::Terminal (Wound)}} ballistics (effects in target)",
     "answer": "<b>Instrument:</b> Inner surface of a firearm barrel is visualized using a <b>Helixometer</b>.<div class=\"card-img-wrapper\"><br><img src=\"fmt_types_of_ballistics.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1258,7 +1258,7 @@
   },
   {
     "id": "forensic_1795765967576",
-    "question": "A {{c1::rifled firearm}} (military rifle, pistol, revolver) has {{c2::spiral grooves}} inside the barrel that spin the bullet to increase stability, whereas a {{c3::smooth-bored gun (shotgun)}} fires lead shots with dispersion.",
+    "question": "• A {{c1::rifled firearm}} (military rifle, pistol, revolver) has {{c2::spiral grooves}} inside the barrel that spin the bullet to increase stability<br>• <b>Whereas</b> a {{c3::smooth-bored gun (shotgun)}} fires lead shots with dispersion.",
     "answer": "<b>Paradox Gun:</b> A smooth-bored shotgun with rifling only at its terminal end.<div class=\"card-img-wrapper\"><br><img src=\"fmt_rifled_barrel.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1296,7 +1296,7 @@
   },
   {
     "id": "forensic_1795765967579",
-    "question": "Internal diameter of a rifled gun is called {{c1::Caliber}} (measured between {{c2::2 diametrically opposite lands}}), whereas for a shotgun it is called {{c3::Gauge}} (number of spherical lead balls from 1 pound of lead that fit the barrel).",
+    "question": "• Internal diameter of a rifled gun is called {{c1::Caliber}} (measured between {{c2::2 diametrically opposite lands}})<br>• <b>Whereas</b> for a shotgun it is called {{c3::Gauge}} (number of spherical lead balls from 1 pound of lead that fit the barrel).",
     "answer": "<b>Remember:</b> Smaller gauge number = Larger barrel diameter (e.g., 12-gauge is wider than 20-gauge).<div class=\"card-img-wrapper\"><br><img src=\"fmt_caliber_lands_grooves.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1336,7 +1336,7 @@
   },
   {
     "id": "forensic_1795765967582",
-    "question": "{{c1::Black gunpowder}} contains {{c2::Potassium nitrate (75%), Charcoal (15%), and Sulphur (10%)}} (produces low energy, high smoke), whereas {{c3::Smokeless gunpowder}} uses Nitrocellulose (single), + Nitroglycerine (double), + Nitroguanidine (triple).",
+    "question": "• {{c1::Black gunpowder}} contains {{c2::Potassium nitrate (75%), Charcoal (15%), and Sulphur (10%)}} (produces low energy, high smoke)<br>• <b>Whereas</b> {{c3::Smokeless gunpowder}} uses Nitrocellulose (single), + Nitroglycerine (double), + Nitroguanidine (triple).",
     "answer": "<b>Fineness of Gunpowder:</b> FG &lt; FFG &lt; FFFG &lt; FFFFG (Increasing fineness = faster ability to burn).<div class=\"card-img-wrapper\"><br><img src=\"fmt_gunpowder_fineness.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1350,7 +1350,7 @@
   },
   {
     "id": "forensic_1795765967583",
-    "question": "1 gram of {{c1::black gunpowder}} produces {{c2::3–4 litres}} of gas/energy with heavy smoke, whereas 1 gram of {{c3::smokeless gunpowder}} produces {{c4::12–13 litres}} of gas/energy with minimal smoke.",
+    "question": "• 1 gram of {{c1::black gunpowder}} produces {{c2::3–4 litres}} of gas/energy with heavy smoke<br>• <b>Whereas</b> 1 gram of {{c3::smokeless gunpowder}} produces {{c4::12–13 litres}} of gas/energy with minimal smoke.",
     "answer": "<b>Semi-smokeless Gunpowder:</b> 80% black gunpowder + 20% smokeless gunpowder.<div class=\"card-img-wrapper\"><br><img src=\"fmt_gunpowder_fineness.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1433,7 +1433,7 @@
   },
   {
     "id": "forensic_1795765967589",
-    "question": "In rifle shots: {{c1::Close shot}} (&lt;7 cm) shows burning + blackening + tattooing; {{c2::Near shot}} (7–30 cm) shows blackening + tattooing; {{c3::Intermediate shot}} (30–60 cm) shows {{c4::only tattooing}}; {{c5::Distant shot}} shows none of these.",
+    "question": "In rifle shots:<br>1. {{c1::Close shot}} (&lt;7 cm) shows burning + blackening + tattooing<br>2. {{c2::Near shot}} (7–30 cm) shows blackening + tattooing<br>3. {{c3::Intermediate shot}} (30–60 cm) shows {{c4::only tattooing}}<br>4. {{c5::Distant shot}} shows none of these",
     "answer": "<b>Distant Shot Features:</b> Only bullet entry wound + grease collar + abrasion collar.<div class=\"card-img-wrapper\"><br><img src=\"fmt_intermediate_rifle_shot.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1459,7 +1459,7 @@
   },
   {
     "id": "forensic_1795765967591",
-    "question": "Entry vs Exit gunshot wound: Entry wound has {{c1::inverted margins}}, burning/blackening/tattooing, grease &amp; abrasion collars, and {{c2::cherry-red skin}}; Exit wound has {{c3::everted margins}}, more bleeding/spattering, and tissue protrusion.",
+    "question": "Entry vs Exit gunshot wound:<br>1. Entry wound has {{c1::inverted margins}}, burning/blackening/tattooing, grease &amp<br>2. abrasion collars, and {{c2::cherry-red skin}}<br>3. Exit wound has {{c3::everted margins}}, more bleeding/spattering, and tissue protrusion",
     "answer": "<b>Exception:</b> Tight contact shot on bony prominence has an entry wound with everted margins.<div class=\"card-img-wrapper\"><br><img src=\"fmt_distant_rifle_shot.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1473,7 +1473,7 @@
   },
   {
     "id": "forensic_1795765967592",
-    "question": "In shotgun ranges: {{c1::Near shot}} (1–2 m) produces a single hole with {{c2::scalloping (rat-hole) margins}}; {{c3::Intermediate shot}} (2–4 m) shows a central hole surrounded by {{c4::satellite pellet holes}}; {{c5::Distant shot}} (&gt; 4 m) shows complete dispersion.",
+    "question": "In shotgun ranges:<br>1. {{c1::Near shot}} (1–2 m) produces a single hole with {{c2::scalloping (rat-hole) margins}}<br>2. {{c3::Intermediate shot}} (2–4 m) shows a central hole surrounded by {{c4::satellite pellet holes}}<br>3. {{c5::Distant shot}} (&gt; 4 m) shows complete dispersion",
     "answer": "<b>Mnemonic:</b> S = Scalloping (1–2 m), Satellite holes (2–4 m).<div class=\"card-img-wrapper\"><br><img src=\"fmt_shotgun_intermediate.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1501,7 +1501,7 @@
   },
   {
     "id": "forensic_1795765967594",
-    "question": "Atypical shotgun dispersion: {{c1::Balling / welding of shots}} (fused pellets make an oval large hole + small punctures) mimics {{c2::two weapons (rifle + shotgun)}}, whereas {{c3::Billiard ball ricochet}} mimics a {{c4::distant shot}} when actually fired at close range.",
+    "question": "• Atypical shotgun dispersion: {{c1::Balling / welding of shots}} (fused pellets make an oval large hole + small punctures) mimics {{c2::two weapons (rifle + shotgun)}}<br>• <b>Whereas</b> {{c3::Billiard ball ricochet}} mimics a {{c4::distant shot}} when actually fired at close range.",
     "answer": "<b>Mechanism of Billiard Ball Effect:</b> Pellets strike an intermediate object/bone and scatter widely.<div class=\"card-img-wrapper\"><br><img src=\"fmt_shotgun_distant.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1515,7 +1515,7 @@
   },
   {
     "id": "forensic_1795765967595",
-    "question": "In bullet fingerprinting, {{c1::primary markings}} are macroscopic lands/grooves indicating the {{c2::make and model}} of the gun, whereas {{c3::secondary markings}} are microscopic striations from barrel irregularities {{c4::unique to each individual gun}}.",
+    "question": "• In bullet fingerprinting, {{c1::primary markings}} are macroscopic lands/grooves indicating the {{c2::make and model}} of the gun<br>• <b>Whereas</b> {{c3::secondary markings}} are microscopic striations from barrel irregularities {{c4::unique to each individual gun}}.",
     "answer": "<b>Instrument Used:</b> Crime bullet and test bullet are compared using a <b>Comparison Microscope</b>.<div class=\"card-img-wrapper\"><br><img src=\"fmt_bullet_primary_marking.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1556,7 +1556,7 @@
   },
   {
     "id": "forensic_1795765967598",
-    "question": "Gunshot Residue (GSR) tests (Mnemonic {{c1::HANDS}}) include {{c2::Harrison-Gilroy test}}, Atomic absorption spectrometry, Neutron activation analysis, Dermal nitrate (paraffin) test, and {{c3::SEM-EDXA (most specific test)}}.",
+    "question": "Gunshot Residue (GSR) tests (Mnemonic {{c1::HANDS}}) include:<br>1. {{c2::Harrison-Gilroy test}}<br>2. Atomic absorption spectrometry<br>3. Neutron activation analysis<br>4. Dermal nitrate (paraffin) test<br>5. {{c3::SEM-EDXA (most specific test)}}",
     "answer": "<b>Swab Sites:</b> Dorsum of firing hand (web space between thumb and index finger) has maximum GSR deposition.<div class=\"card-img-wrapper\"><br><img src=\"fmt_gsr_hand_areas.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1570,7 +1570,7 @@
   },
   {
     "id": "forensic_1795765967599",
-    "question": "Atypical bullets: {{c1::Tandem (Piggy-back)}} = 2 bullets exit back-to-back; {{c2::Semi-jacketed (Dum-dum / Expanding)}} = exposed lead tip mushrooms on entry causing massive damage; {{c3::Frangible}} = fragments on impact.",
+    "question": "Atypical bullets:<br>1. {{c1::Tandem (Piggy-back)}} = 2 bullets exit back-to-back<br>2. {{c2::Semi-jacketed (Dum-dum / Expanding)}} = exposed lead tip mushrooms on entry causing massive damage<br>3. {{c3::Frangible}} = fragments on impact",
     "answer": "<b>More Atypical Bullets:</b> Yawning (irregular path), Tumbling (rotates end-to-end), Souvenir bullet (retained inside body -> fibrosis -> chronic plumbism), Tracer (phosphorous glow).<div class=\"card-img-wrapper\"><br><img src=\"fmt_dumdum_bullet.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1584,7 +1584,7 @@
   },
   {
     "id": "forensic_1795765967600",
-    "question": "{{c1::Yawning bullet}} travels along an irregular path; {{c2::Tumbling bullet}} rotates end-to-end; {{c3::Souvenir bullet}} is retained inside the body surrounded by fibrosis and causes {{c4::chronic plumbism (lead poisoning)}}.",
+    "question": "1. {{c1::Yawning bullet}} travels along an irregular path<br>2. {{c2::Tumbling bullet}} rotates end-to-end<br>3. {{c3::Souvenir bullet}} is retained inside the body surrounded by fibrosis and causes {{c4::chronic plumbism (lead poisoning)}}",
     "answer": "<b>Tracer Bullet:</b> Contains luminous phosphorus at its base so its flight path glows; <b>Poisoned Bullet:</b> Carries curare/ricin/aflatoxin.<div class=\"card-img-wrapper\"><br><img src=\"fmt_frangible_bullet.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1611,7 +1611,7 @@
   },
   {
     "id": "forensic_1795765967602",
-    "question": "On the skull, {{c1::bevelling}} differentiates entry from exit gunshot wounds: {{c2::bevelling in the inner table}} indicates an {{c3::entry wound}}, whereas {{c4::bevelling in the outer table}} indicates an {{c5::exit wound}}.",
+    "question": "• On the skull, {{c1::bevelling}} differentiates entry from exit gunshot wounds: {{c2::bevelling in the inner table}} indicates an {{c3::entry wound}}<br>• <b>Whereas</b> {{c4::bevelling in the outer table}} indicates an {{c5::exit wound}}.",
     "answer": "<b>Rule:</b> Beveling always widens in the <b>direction of bullet travel</b> (punched-out entry on outer table -> beveled inward; exit beveled outward).<div class=\"card-img-wrapper\"><br><img src=\"fmt_skull_entry_gunshot.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1639,7 +1639,7 @@
   },
   {
     "id": "forensic_1795765967604",
-    "question": "A {{c1::cognizable offence}} allows police arrest {{c2::without a warrant}}, whereas a {{c3::warrant case}} involves serious offences punishable with imprisonment {{c4::&gt; 2 years, life imprisonment, or death}}.",
+    "question": "• A {{c1::cognizable offence}} allows police arrest {{c2::without a warrant}}<br>• <b>Whereas</b> a {{c3::warrant case}} involves serious offences punishable with imprisonment {{c4::&gt; 2 years, life imprisonment, or death}}.",
     "answer": "<b>Non-cognizable:</b> Arrest only with warrant. <b>Summons case:</b> Non-warrant cases (imprisonment ≤ 2 years).",
     "explanation": "",
     "clinical_pearl": "",
@@ -1652,7 +1652,7 @@
   },
   {
     "id": "forensic_1795765967605",
-    "question": "In India, the most common inquest is the {{c1::Police inquest (Section 194 BNSS)}} (minimum IO rank: Head Constable; report: Panchanama), while the superior inquest is the {{c2::Magistrate inquest (Section 196 BNSS)}}.",
+    "question": "• In India, the most common inquest is the {{c1::Police inquest (Section 194 BNSS)}} (minimum IO rank: Head Constable; report: Panchanama)<br>• <b>While</b> the superior inquest is the {{c2::Magistrate inquest (Section 196 BNSS)}}.",
     "answer": "<b>Mandatory Magistrate Inquest (196 BNSS):</b> Custodial death/rape, Dowry death (within 7 years of marriage), and Exhumation. <b>Best system globally:</b> Medical Examiner system (USA).",
     "explanation": "",
     "clinical_pearl": "",
@@ -1694,7 +1694,7 @@
   },
   {
     "id": "forensic_1795765967608",
-    "question": "Maximum punishment powers of Trial Courts in India: 2nd Class Magistrate = {{c1::1 year / 10k fine}}; 1st Class Magistrate = {{c2::3 years / 50k fine}}; Chief Judicial Magistrate (CJM) = {{c3::7 years}}; Assistant Sessions = {{c4::10 years}}.",
+    "question": "Maximum punishment powers of Trial Courts in India:<br>1. 2nd Class Magistrate = {{c1::1 year / 10k fine}}<br>2. 1st Class Magistrate = {{c2::3 years / 50k fine}}<br>3. Chief Judicial Magistrate (CJM) = {{c3::7 years}}<br>4. Assistant Sessions = {{c4::10 years}}",
     "answer": "<b>Apex Courts (Any Sentence including Death):</b> Sessions/District Court, High Court, Supreme Court.",
     "explanation": "",
     "clinical_pearl": "",
@@ -1748,7 +1748,7 @@
   },
   {
     "id": "forensic_1795765967612",
-    "question": "Types of Summons (Subpoena): {{c1::Subpoena ad testificandum}} compels a witness to {{c2::give an oral statement}}, whereas {{c3::Subpoena duces tecum}} compels them to {{c4::produce documents}}.",
+    "question": "• Types of Summons (Subpoena): {{c1::Subpoena ad testificandum}} compels a witness to {{c2::give an oral statement}}<br>• <b>Whereas</b> {{c3::Subpoena duces tecum}} compels them to {{c4::produce documents}}.",
     "answer": "<b>Penalty:</b> Ignoring a court summons is punishable as willful disobedience.",
     "explanation": "",
     "clinical_pearl": "",
@@ -1762,7 +1762,7 @@
   },
   {
     "id": "forensic_1795765967613",
-    "question": "Order of priority when a doctor receives multiple summons on the same day: {{c1::Higher court &gt; Lower court}}; {{c2::Criminal court &gt; Civil court}}; if equal status, {{c3::the court that summoned first}}.",
+    "question": "Order of priority when a doctor receives multiple summons on the same day:<br>1. {{c1::Higher court &gt; Lower court}}<br>2. {{c2::Criminal court &gt; Civil court}}<br>3. if equal status, {{c3::the court that summoned first}}",
     "answer": "<b>Conduct / Diet Money:</b> Paid to witness for travel expenses ONLY in <b>civil cases</b> (paid by the parties, amount fixed by court).",
     "explanation": "",
     "clinical_pearl": "",
@@ -1821,7 +1821,7 @@
   },
   {
     "id": "forensic_1795765967617",
-    "question": "{{c1::Medical Ethics}} are compulsory and punishable by the {{c2::State Medical Council (SMC) / EMRB}}, whereas {{c3::Medical Etiquette}} deals with courtesy toward colleagues and is not punishable.",
+    "question": "• {{c1::Medical Ethics}} are compulsory and punishable by the {{c2::State Medical Council (SMC) / EMRB}}<br>• <b>Whereas</b> {{c3::Medical Etiquette}} deals with courtesy toward colleagues and is not punishable.",
     "answer": "<b>Appeal Hierarchy:</b> SMC → EMRB (Ethics &amp; Medical Registration Board) → NMC (National Medical Commission). Permanent removal from register = <b>Professional Death Sentence (Penal Erasure)</b>.",
     "explanation": "",
     "clinical_pearl": "",
@@ -1834,7 +1834,7 @@
   },
   {
     "id": "forensic_1795765967618",
-    "question": "Professional misconduct ('6 As' / Warning Notice) includes: {{c1::Covering}} (assisting/employing an unqualified person), {{c2::Dichotomy}} (fee splitting), {{c3::Active Euthanasia}}, issuing false certificates, and practicing under alcohol/addiction.",
+    "question": "Professional misconduct ('6 As' / Warning Notice) includes:<br>1. {{c1::Covering}} (assisting/employing an unqualified person)<br>2. {{c2::Dichotomy}} (fee splitting)<br>3. {{c3::Active Euthanasia}}<br>4. issuing false certificates<br>5. practicing under alcohol/addiction",
     "answer": "<b>Privileged Communication (Exceptions to Professional Secrecy):</b> Notifiable diseases (communicable diseases, snake bite) and mandatory police intimation of crimes (Section 33 BNSS).",
     "explanation": "",
     "clinical_pearl": "",
@@ -1862,7 +1862,7 @@
   },
   {
     "id": "forensic_1795765967620",
-    "question": "WMA Declarations: {{c1::Tokyo}} = Torture; {{c2::Helsinki}} = Human experimentation; {{c3::Geneva}} = Medical ethics (modified Hippocratic Oath); {{c4::Oslo}} = Therapeutic abortion; {{c5::Sydney}} = Death declaration.",
+    "question": "WMA Declarations:<br>1. {{c1::Tokyo}} = Torture<br>2. {{c2::Helsinki}} = Human experimentation<br>3. {{c3::Geneva}} = Medical ethics (modified Hippocratic Oath)<br>4. {{c4::Oslo}} = Therapeutic abortion<br>5. {{c5::Sydney}} = Death declaration",
     "answer": "<b>More Declarations:</b> Istanbul Protocol = Torture documentation; Venice = Terminal illness; Lisbon = Patient rights; Malta = Hunger strike; Washington = Biological weapons.",
     "explanation": "",
     "clinical_pearl": "",
@@ -1877,7 +1877,7 @@
   },
   {
     "id": "forensic_1795765967621",
-    "question": "WMA Declarations Part 2: {{c1::Venice}} = Terminal illness; {{c2::Lisbon}} = Patient rights; {{c3::Malta}} = Hunger strike; {{c4::Washington}} = Biological weapons; {{c5::Istanbul Protocol}} = Documentation &amp; investigation of torture.",
+    "question": "WMA Declarations Part 2:<br>1. {{c1::Venice}} = Terminal illness<br>2. {{c2::Lisbon}} = Patient rights<br>3. {{c3::Malta}} = Hunger strike<br>4. {{c4::Washington}} = Biological weapons<br>5. {{c5::Istanbul Protocol}} = Documentation &amp<br>6. investigation of torture",
     "answer": "<b>Tokyo vs Istanbul:</b> Tokyo = prohibition of doctors participating in torture; Istanbul = guidelines for investigating/documenting torture.",
     "explanation": "",
     "clinical_pearl": "",
@@ -1933,7 +1933,7 @@
   },
   {
     "id": "forensic_1795765967625",
-    "question": "Legal negligence doctrines: {{c1::Novus actus interveniens}} = new unrelated intervening act breaks causation; {{c2::Res indicata}} = case must be filed within {{c3::2 years}}; {{c4::Res judicata}} = already decided (cannot re-file, only appeal).",
+    "question": "Legal negligence doctrines:<br>1. {{c1::Novus actus interveniens}} = new unrelated intervening act breaks causation<br>2. {{c2::Res indicata}} = case must be filed within {{c3::2 years}}<br>3. {{c4::Res judicata}} = already decided (cannot re-file, only appeal)",
     "answer": "<b>Contributory Negligence:</b> Partial defense in civil cases only (reduces monetary compensation); <b>Calculated Risk Doctrine:</b> Doctor not liable if risk taken for patient benefit.",
     "explanation": "",
     "clinical_pearl": "",
@@ -1976,7 +1976,7 @@
   },
   {
     "id": "forensic_1795765967628",
-    "question": "A {{c1::medicolegal autopsy}} (unnatural deaths) requires authorization from the {{c2::Investigating Officer}} (no relative consent needed) and is always complete, whereas a {{c3::pathological autopsy}} (natural deaths) requires {{c4::mandatory relative consent}}.",
+    "question": "• A {{c1::medicolegal autopsy}} (unnatural deaths) requires authorization from the {{c2::Investigating Officer}} (no relative consent needed) and is always complete<br>• <b>Whereas</b> a {{c3::pathological autopsy}} (natural deaths) requires {{c4::mandatory relative consent}}.",
     "answer": "<b>Body Handover:</b> In both medicolegal (after completion) and pathological autopsies, the body is handed over to the relatives.",
     "explanation": "",
     "clinical_pearl": "",
@@ -1989,7 +1989,7 @@
   },
   {
     "id": "forensic_1795765967629",
-    "question": "Special autopsies: {{c1::Psychological autopsy}} interviews family/relatives to confirm {{c2::suicidal death}}; {{c3::Virtual autopsy (Virtopsy)}} uses {{c4::CT/MRI imaging}} without dissection.",
+    "question": "Special autopsies:<br>1. {{c1::Psychological autopsy}} interviews family/relatives to confirm {{c2::suicidal death}}<br>2. {{c3::Virtual autopsy (Virtopsy)}} uses {{c4::CT/MRI imaging}} without dissection",
     "answer": "<b>Obscure vs Negative Autopsy:</b> Obscure = minimal findings, cause found after additional tests; Negative = NO findings at all (2–5% of all autopsies).",
     "explanation": "",
     "clinical_pearl": "",
@@ -2002,7 +2002,7 @@
   },
   {
     "id": "forensic_1795765967630",
-    "question": "Autopsy cavity sequence: In {{c1::poisoning}} (to smell poison) and {{c2::asphyxial deaths}} (to avoid Prinsloo-Gordon artefacts &amp; allow bloodless neck dissection), open the {{c3::cranial cavity first}}. In {{c4::pneumothorax}}, open thorax first; in newborns, {{c5::HAT (Head → Abdomen → Thorax)}}.",
+    "question": "Autopsy cavity sequence:<br>1. In {{c1::poisoning}} (to smell poison) and {{c2::asphyxial deaths}} (to avoid Prinsloo-Gordon artefacts &amp; allow bloodless neck dissection), open the {{c3::cranial cavity first}}. In {{c4::pneumothorax}}, open thorax first<br>2. in newborns, {{c5::HAT (Head → Abdomen → Thorax)}}",
     "answer": "<b>Prinsloo-Gordon Artefact:</b> Postmortem extravasation of blood behind the esophagus/cricoid mimicking antemortem throttling — avoided by opening cranium and thorax first to drain blood.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2029,7 +2029,7 @@
   },
   {
     "id": "forensic_1795765967632",
-    "question": "Autopsy incisions: {{c1::I-shaped}} (chin to pubis — simplest/most common); {{c2::Y-shaped}} (cosmetic in females); {{c3::Modified Y-shaped}} (mastoid to suprasternal notch for detailed {{c4::neck dissection}}); {{c5::X-shaped}} (mandatory in {{c6::custodial deaths}}).",
+    "question": "Autopsy incisions:<br>1. {{c1::I-shaped}} (chin to pubis — simplest/most common)<br>2. {{c2::Y-shaped}} (cosmetic in females)<br>3. {{c3::Modified Y-shaped}} (mastoid to suprasternal notch for detailed {{c4::neck dissection}})<br>4. {{c5::X-shaped}} (mandatory in {{c6::custodial deaths}})",
     "answer": "<b>Scalp Opening:</b> Bimastoid (coronal) incision.<div class=\"card-img-wrapper\"><br><img src=\"fmt_incision_x_shaped.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2043,7 +2043,7 @@
   },
   {
     "id": "forensic_1795765967633",
-    "question": "The {{c1::I-shaped incision}} extends from chin to pubic symphysis (simplest), whereas the {{c2::Y-shaped incision}} extends from bilateral acromion processes to xiphoid and pubis for {{c3::cosmetic purposes in females}}.",
+    "question": "• The {{c1::I-shaped incision}} extends from chin to pubic symphysis (simplest)<br>• <b>Whereas</b> the {{c2::Y-shaped incision}} extends from bilateral acromion processes to xiphoid and pubis for {{c3::cosmetic purposes in females}}.",
     "answer": "<b>Modified Y-shaped:</b> Bilateral mastoid processes to suprasternal notch (for neck dissection).<div class=\"card-img-wrapper\"><br><img src=\"fmt_incision_y_shaped.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2069,7 +2069,7 @@
   },
   {
     "id": "forensic_1795765967635",
-    "question": "Organ removal techniques: {{c1::Virchow's}} = organ-by-organ (most common); {{c2::Letulle's}} = en masse (rapid, preserves inter-organ relations); {{c3::Ghon's}} = 3 blocks (cervico-thoracic, abdominal, urogenital); {{c4::Rokitansky}} = in-situ dissection (best for {{c5::HIV/infections}}).",
+    "question": "Organ removal techniques:<br>1. {{c1::Virchow's}} = organ-by-organ (most common)<br>2. {{c2::Letulle's}} = en masse (rapid, preserves inter-organ relations)<br>3. {{c3::Ghon's}} = 3 blocks (cervico-thoracic, abdominal, urogenital)<br>4. {{c4::Rokitansky}} = in-situ dissection (best for {{c5::HIV/infections}})",
     "answer": "<b>Skull Vault Opening:</b> Barr's technique (4 flaps — most common) vs Beneke's technique (2 flaps); Stryker saw for adults, scissors for fetus.<div class=\"card-img-wrapper\"><br><img src=\"fmt_scalp_bimastoid.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2111,7 +2111,7 @@
   },
   {
     "id": "forensic_1795765967638",
-    "question": "{{c1::Exhumation (disinterment)}} is authorized by a {{c2::Magistrate (Section 196 BNSS)}} with {{c3::NO time limit in India}}. Soil samples from around the coffin are preserved to rule out postmortem imbibition of {{c4::Arsenic &gt; Endrin}}.",
+    "question": "{{c1::Exhumation (disinterment)}} is authorized by a {{c2::Magistrate (Section 196 BNSS)}} with {{c3::NO time limit in India}}. Soil samples from around the coffin are preserved to rule out <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> imbibition of {{c4::Arsenic &gt; Endrin}}.",
     "answer": "<b>Thanatology vs Taphonomy:</b> Thanatology = study of death; Taphonomy = study of postmortem resorption/changes of body. Tripod of life = Circulation, Respiration, Brain function.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2139,7 +2139,7 @@
   },
   {
     "id": "forensic_1795765967640",
-    "question": "Early ocular signs of death: {{c1::Kevorkian (cattle trucking) sign}} is fragmentation of retinal vessels seen within {{c2::few minutes to 1 hour}}; {{c3::Tache noire sclerotica}} are triangular scleral opacities seen at {{c4::3–6 hours}} when eyes remain open.",
+    "question": "Early ocular signs of death:<br>1. {{c1::Kevorkian (cattle trucking) sign}} is fragmentation of retinal vessels seen within {{c2::few minutes to 1 hour}}<br>2. {{c3::Tache noire sclerotica}} are triangular scleral opacities seen at {{c4::3–6 hours}} when eyes remain open",
     "answer": "<b>Immediate Signs of Death:</b> Loss of voluntary movement + irreversible stoppage of circulation &amp; respiration.<div class=\"card-img-wrapper\"><br><img src=\"fmt_kevorkian_sign.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2167,7 +2167,7 @@
   },
   {
     "id": "forensic_1795765967642",
-    "question": "{{c1::Algor mortis}} (postmortem cooling) follows a {{c2::sigmoid / inverted S curve}} (3 phases: slow plateau, rapid fall, slow equilibration) measured by a {{c3::thanatometer}} preferably in the {{c4::rectum}} (except in sodomy cases).",
+    "question": "{{c1::Algor mortis}} (<mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> cooling) follows a {{c2::sigmoid / inverted S curve}} (3 phases: slow plateau, rapid fall, slow equilibration) measured by a {{c3::thanatometer}} preferably in the {{c4::rectum}} (except in sodomy cases).",
     "answer": "<b>Other BCT Sites:</b> Subhepatic space, nose, tympanic membrane, lower end of esophagus.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2181,7 +2181,7 @@
   },
   {
     "id": "forensic_1795765967643",
-    "question": "{{c1::Postmortem caloricity}} (body remains warm after death due to high antemortem BCT) is seen in {{c2::heat stroke, pontine hemorrhage, septicemia, and tetanus/strychnine poisoning}}, and is {{c3::NOT seen in burns}}.",
+    "question": "{{c1::Postmortem caloricity}} (body remains warm after death due to high <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> BCT) is seen in {{c2::heat stroke, pontine hemorrhage, septicemia, and tetanus/strychnine poisoning}}, and is {{c3::NOT seen in burns}}.",
     "answer": "<b>Exam Trap:</b> Burns is the classic negative option in MCQs on postmortem caloricity!",
     "explanation": "",
     "clinical_pearl": "",
@@ -2223,7 +2223,7 @@
   },
   {
     "id": "forensic_1795765967646",
-    "question": "Color of postmortem hypostasis by poison: {{c1::Cherry red}} = Carbon monoxide; {{c2::Bright/brick red}} = Cyanide; {{c3::Brown}} = Phosphorus/Aniline/Nitrate; {{c4::Black}} = Opium; {{c5::Bluish green}} = Hydrogen sulfide.",
+    "question": "Color of <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> hypostasis by poison:<br>1. {{c1::Cherry red}} = Carbon monoxide<br>2. {{c2::Bright/brick red}} = Cyanide<br>3. {{c3::Brown}} = Phosphorus/Aniline/Nitrate<br>4. {{c4::Black}} = Opium<br>5. {{c5::Bluish green}} = Hydrogen sulfide",
     "answer": "<b>Contact Pallor:</b> Distinguishes dependent livor mortis from bruising at autopsy.<div class=\"card-img-wrapper\"><br><img src=\"fmt_contact_pallor.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2298,7 +2298,7 @@
   },
   {
     "id": "forensic_1795765967651",
-    "question": "Putrefactive {{c1::gas stiffening}} and abdominal distension appear at {{c2::2–3 days}} postmortem due to {{c3::H₂S gas}} production, often forcing blood-stained frothy fluid from mouth/nostrils ({{c4::postmortem purge}}).",
+    "question": "Putrefactive {{c1::gas stiffening}} and abdominal distension appear at {{c2::2–3 days}} <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> due to {{c3::H₂S gas}} production, often forcing blood-stained frothy fluid from mouth/nostrils ({{c4::postmortem purge}}).",
     "answer": "<b>Postmortem Blisters:</b> Contain <b>gas</b> with a <b>pale base</b> (vs antemortem blisters with inflammatory fluid and reddish base).<div class=\"card-img-wrapper\"><br><img src=\"fmt_gas_stiffening.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2311,7 +2311,7 @@
   },
   {
     "id": "forensic_1795765967652",
-    "question": "{{c1::Postmortem purge}} is the oozing of dark, blood-stained frothy fluid from the nostrils and mouth at 2–3 days postmortem caused by {{c2::putrefactive gas pressure}}, and should not be mistaken for antemortem trauma.",
+    "question": "{{c1::Postmortem purge}} is the oozing of dark, blood-stained frothy fluid from the nostrils and mouth at 2–3 days <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> caused by {{c2::putrefactive gas pressure}}, and should not be mistaken for <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> trauma.",
     "answer": "<b>PM Blisters:</b> Also appear during gas stage with pale non-inflamed base.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pm_purge.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2324,7 +2324,7 @@
   },
   {
     "id": "forensic_1795765967653",
-    "question": "{{c1::Postmortem putrefactive blisters}} contain {{c2::gas}} and have a {{c3::pale non-inflamed base}}, distinguishing them from antemortem burn/friction blisters (inflammatory fluid + red base).",
+    "question": "{{c1::Postmortem putrefactive blisters}} contain {{c2::gas}} and have a {{c3::pale non-inflamed base}}, distinguishing them from <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> burn/friction blisters (inflammatory fluid + red base).",
     "answer": "<b>Poisons Delaying Putrefaction:</b> Strychnine, Heavy metals (Arsenic/Antimony), Carbolic acid. <b>Produced during putrefaction:</b> Trace Alcohol.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pm_blisters.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2338,7 +2338,7 @@
   },
   {
     "id": "forensic_1795765967654",
-    "question": "Order of organ liquefaction (5–10 days): Earliest = {{c1::Larynx &amp; Trachea}}; Early (Mnemonic <i>SISter Lilly's Brittle Heart</i>) = Stomach, Intestine, Spleen, Liver, Brain, Heart; Last soft tissues = {{c2::Prostate &amp; non-gravid Uterus}}.",
+    "question": "Order of organ liquefaction (5–10 days):<br>1. Earliest = {{c1::Larynx &amp; Trachea}}<br>2. Early (Mnemonic <i>SISter Lilly's Brittle Heart</i>) = Stomach, Intestine, Spleen, Liver, Brain, Heart<br>3. Last soft tissues = {{c2::Prostate &amp; non-gravid Uterus}}",
     "answer": "<b>Hard Tissues Last:</b> Bones &amp; Teeth. <b>Entomology:</b> Study of insects/maggots helps estimate TSD, poison, and place of disposal.<div class=\"card-img-wrapper\"><br><img src=\"fmt_putrefaction_timeline.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2381,7 +2381,7 @@
   },
   {
     "id": "forensic_1795765967657",
-    "question": "In viscera preservation for chemical analysis: Bottle 1 contains {{c1::Stomach &amp; contents + Small intestine}}; Bottle 2 contains {{c2::Liver (500 g) + Half of each kidney}}; most reliable sample overall is {{c3::peripheral vein blood}}.",
+    "question": "In viscera preservation for chemical analysis:<br>1. Bottle 1 contains {{c1::Stomach &amp; contents + Small intestine}}<br>2. Bottle 2 contains {{c2::Liver (500 g) + Half of each kidney}}<br>3. most reliable sample overall is {{c3::peripheral vein blood}}",
     "answer": "<b>Specific Specimens:</b> Strychnine = Full spinal cord; Pesticides = Adipose tissue; Heavy metals = Bone/hair/nail; Alcohol/OP/Morphine = Brain; CO/Cyanide = Spleen.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2395,7 +2395,7 @@
   },
   {
     "id": "forensic_1795765967658",
-    "question": "Specific specimens preserved for poisons: {{c1::Spinal cord (full length)}} = Strychnine &amp; Gelsemium; {{c2::Heart}} = Digitalis; {{c3::Brain}} = OP, Alcohol, Morphine; {{c4::Adipose tissue}} = Pesticides; {{c5::Spleen}} = CO/Cyanide.",
+    "question": "Specific specimens preserved for poisons:<br>1. {{c1::Spinal cord (full length)}} = Strychnine &amp<br>2. Gelsemium<br>3. {{c2::Heart}} = Digitalis<br>4. {{c3::Brain}} = OP, Alcohol, Morphine<br>5. {{c4::Adipose tissue}} = Pesticides<br>6. {{c5::Spleen}} = CO/Cyanide",
     "answer": "<b>Metals:</b> Bone, hair, nail. <b>Gas:</b> Lungs. <b>Alcohol:</b> CSF &amp; Vitreous.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2409,7 +2409,7 @@
   },
   {
     "id": "forensic_1795765967659",
-    "question": "Preservatives for viscera: {{c1::Saturated NaCl}} (most common — avoided in {{c2::aconite and corrosives except carbolic acid}}); {{c3::Rectified spirit}} (ideal — avoided in {{c4::formalin, phosphorus, alcohol}}); Blood uses {{c5::NaF + K-oxalate}}; DNA blood uses {{c6::EDTA}}.",
+    "question": "Preservatives for viscera:<br>1. {{c1::Saturated NaCl}} (most common — avoided in {{c2::aconite and corrosives except carbolic acid}})<br>2. {{c3::Rectified spirit}} (ideal — avoided in {{c4::formalin, phosphorus, alcohol}})<br>3. Blood uses {{c5::NaF + K-oxalate}}<br>4. DNA blood uses {{c6::EDTA}}",
     "answer": "<b>Virology Preservative:</b> 50% glycerol. <b>Dental DNA:</b> Extracted from dental pulp. Blood-stained clothes are air-dried and sent in paper envelopes.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2424,7 +2424,7 @@
   },
   {
     "id": "forensic_1795765967660",
-    "question": "{{c1::Corpus delicti}} means the body/essence of the offence. Definitive identification methods include {{c2::Dactylography}} (&gt;&gt; DNA fingerprinting because dactylography {{c3::differentiates identical twins}}), scars, tattoos, and superimposition.",
+    "question": "{{c1::Corpus delicti}} means the body/essence of the offence. Definitive identification methods include:<br>1. {{c2::Dactylography}} (&gt;&gt; DNA fingerprinting because dactylography {{c3::differentiates identical twins}})<br>2. scars<br>3. tattoos<br>4. superimposition",
     "answer": "<b>Presumptive Identification:</b> Race, Sex, Age, Stature.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2451,7 +2451,7 @@
   },
   {
     "id": "forensic_1795765967662",
-    "question": "Cephalic index classification: {{c1::70–74.9 = Dolichocephalic}} (Aryans/Africans); {{c2::75–79.9 = Mesaticephalic}} (Indian/Chinese/Europeans — ICE); {{c3::80–85 = Brachycephalic}} (Japanese).",
+    "question": "Cephalic index classification:<br>1. {{c1::70–74.9 = Dolichocephalic}} (Aryans/Africans)<br>2. {{c2::75–79.9 = Mesaticephalic}} (Indian/Chinese/Europeans — ICE)<br>3. {{c3::80–85 = Brachycephalic}} (Japanese)",
     "answer": "<b>Formula:</b> (Max breadth of skull / Max length of skull) × 100.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2464,7 +2464,7 @@
   },
   {
     "id": "forensic_1795765967663",
-    "question": "Dental features of {{c1::Mongoloid}} race (Mnemonic {{c2::PASTE}}): Pointed canines, Absence of 3rd molar, {{c3::Shovel-shaped incisors}}, {{c4::Taurodontism}}, Enamel pearl. {{c5::Carabelli's cusp}} is seen in Caucasoids.",
+    "question": "Dental features:<br>1. of {{c1::Mongoloid}} race (Mnemonic {{c2::PASTE}}): Pointed canines<br>2. Absence of 3rd molar<br>3. {{c3::Shovel-shaped incisors}}<br>4. {{c4::Taurodontism}}<br>5. Enamel pearl. {{c5::Carabelli's cusp}} is seen in Caucasoids",
     "answer": "<b>Negroid:</b> Larger tooth size and increased number of cusps.<div class=\"card-img-wrapper\"><br><img src=\"fmt_shovel_incisors.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2479,7 +2479,7 @@
   },
   {
     "id": "forensic_1795765967664",
-    "question": "{{c1::Concealed sex}} is wearing clothes of the opposite sex to hide one's sex for a motive, whereas {{c2::Transvestism (Eonism)}} is wearing clothes of the opposite sex for {{c3::sexual gratification}}.",
+    "question": "• {{c1::Concealed sex}} is wearing clothes of the opposite sex to hide one's sex for a motive<br>• <b>Whereas</b> {{c2::Transvestism (Eonism)}} is wearing clothes of the opposite sex for {{c3::sexual gratification}}.",
     "answer": "<b>Forensic Note:</b> Concealed sex is revealed on physical examination.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2492,7 +2492,7 @@
   },
   {
     "id": "forensic_1795765967665",
-    "question": "Krogman's accuracy for sex determination from bones: {{c1::Pelvis = 95% (best, even in fetus/children)}}; Skull = {{c2::90–92%}}; Long bones = 80%; Pelvis + Skull = {{c3::98%}}; Complete skeleton = 100%.",
+    "question": "Krogman's accuracy for sex determination from bones:<br>1. {{c1::Pelvis = 95% (best, even in fetus/children)}}<br>2. Skull = {{c2::90–92%}}<br>3. Long bones = 80%<br>4. Pelvis + Skull = {{c3::98%}}<br>5. Complete skeleton = 100%",
     "answer": "<b>Best Single Feature in Pelvis:</b> Greater sciatic notch (deep &amp; narrow in males; wide &amp; shallow in females). <b>Pelvic Inlet:</b> Heart-shaped in males vs Circular in females.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pelvic_inlet_sex.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2507,7 +2507,7 @@
   },
   {
     "id": "forensic_1795765967666",
-    "question": "Pelvic sex differences: Male has {{c1::heart-shaped pelvic inlet}}, {{c2::large &amp; oval obturator foramen}}, {{c3::inverted ischial tuberosity}}, and {{c4::subpubic angle &lt; 90°}}, whereas female has circular inlet, small triangular obturator foramen, everted tuberosity, and subpubic angle &gt; 90°.",
+    "question": "• Pelvic sex differences: Male has {{c1::heart-shaped pelvic inlet}}, {{c2::large &amp; oval obturator foramen}}, {{c3::inverted ischial tuberosity}}, and {{c4::subpubic angle &lt; 90°}}<br>• <b>Whereas</b> female has circular inlet, small triangular obturator foramen, everted tuberosity, and subpubic angle &gt; 90°.",
     "answer": "<b>Skull Sex Differences:</b> Male = square orbits/chin, sloping forehead, mandibular angle &lt; 125°; Female = rounded orbits/chin, vertical forehead, mandibular angle &gt; 125°.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pelvic_inlet_sex.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2535,7 +2535,7 @@
   },
   {
     "id": "forensic_1795765967668",
-    "question": "Sternal sex rules: {{c1::Ashley's rule of 149}} states total sternal length (manubrium + body) is {{c2::&gt; 149 mm}} in males and &lt; 149 mm in females. {{c3::Hyrtl's law}}: Body &gt; 2× manubrium in males (&lt; 2× in females).",
+    "question": "Sternal sex rules:<br>1. {{c1::Ashley's rule of 149}} states total sternal length (manubrium + body) is {{c2::&gt; 149 mm}} in males and &lt<br>2. 149 mm in females. {{c3::Hyrtl's law}}: Body &gt<br>3. 2× manubrium in males (&lt; 2× in females)",
     "answer": "<b>Pelvic Indices Higher in Females:</b> Sciatic index (Best), Ischiopubic/Washburn index, Sternal index. <b>Higher in Males:</b> Corporobasal index (sacrum).<div class=\"card-img-wrapper\"><br><img src=\"fmt_sciatic_notch_sex.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2549,7 +2549,7 @@
   },
   {
     "id": "forensic_1795765967669",
-    "question": "Fetal age estimation from Crown-Heel Length (CHL = CRL × 1.5): {{c1::Rule of Hasse}} (&lt; 5 months gestation): Gestational age = {{c2::√CHL}}; {{c3::Rule of Morrison}} (&gt; 5 months): Gestational age = {{c4::CHL / 5}}.",
+    "question": "Fetal age estimation from Crown-Heel Length (CHL = CRL × 1.5):<br>1. {{c1::Rule of Hasse}} (&lt; 5 months gestation): Gestational age = {{c2::√CHL}}<br>2. {{c3::Rule of Morrison}} (&gt; 5 months): Gestational age = {{c4::CHL / 5}}",
     "answer": "<b>Prepubertal Age:</b> Dental mineralization is most reliable. <b>Adult Age:</b> Pubic symphyseal surface changes (Todd's method).",
     "explanation": "",
     "clinical_pearl": "",
@@ -2563,7 +2563,7 @@
   },
   {
     "id": "forensic_1795765967670",
-    "question": "Intrauterine ossification centers around ankle/knee: {{c1::Calcaneum (5th mo IUL — before viability)}}; {{c2::Talus (7th mo IUL)}}; {{c3::Lower end of Femur (36 weeks IUL)}}; {{c4::Upper end of Tibia (38 weeks IUL)}}; {{c5::Cuboid (at birth)}}.",
+    "question": "Intrauterine ossification centers around ankle/knee:<br>1. {{c1::Calcaneum (5th mo IUL — before viability)}}<br>2. {{c2::Talus (7th mo IUL)}}<br>3. {{c3::Lower end of Femur (36 weeks IUL)}}<br>4. {{c4::Upper end of Tibia (38 weeks IUL)}}<br>5. {{c5::Cuboid (at birth)}}",
     "answer": "<b>Mandible:</b> 2 halves fuse at 1–2 years. <b>Medial end of clavicle:</b> Last to fuse (appears 18–19 yrs, fuses 21–22 yrs).<div class=\"card-img-wrapper\"><br><img src=\"fmt_clavicle_medial_fusion.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2593,7 +2593,7 @@
   },
   {
     "id": "forensic_1795765967672",
-    "question": "The {{c1::wrist joint X-ray}} is the best radiographic method to confirm adulthood (&gt; 18 years): lower end of {{c2::radius}} appears at 2 yrs and fuses at {{c3::18–19 years}}, while lower end of ulna fuses at {{c4::17–18 years}}.",
+    "question": "• The {{c1::wrist joint X-ray}} is the best radiographic method to confirm adulthood (&gt; 18 years): lower end of {{c2::radius}} appears at 2 yrs and fuses at {{c3::18–19 years}}<br>• <b>While</b> lower end of ulna fuses at {{c4::17–18 years}}.",
     "answer": "<b>Order of Carpal Bone Appearance:</b> Capitate (2m) → Hamate (3m–1y) → Triquetral (3y) → Lunate (4y) → Scaphoid (5y) → Trapezium/Trapezoid (5–6y) → Pisiform (9–12y).<div class=\"card-img-wrapper\"><br><img src=\"fmt_wrist_adult_xray.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2620,7 +2620,7 @@
   },
   {
     "id": "forensic_1795765967674",
-    "question": "Skull suture &amp; fontanelle closure: Posterior fontanelle closes at {{c1::3–6 months}}; Anterior fontanelle at {{c2::18 months}}; Metopic suture at 2–4 yrs; {{c3::Spheno-occipital suture}} fuses at {{c4::18–22 years}}.",
+    "question": "1. Skull suture &amp<br>2. fontanelle closure: Posterior fontanelle closes at {{c1::3–6 months}}<br>3. Anterior fontanelle at {{c2::18 months}}<br>4. Metopic suture at 2–4 yrs<br>5. {{c3::Spheno-occipital suture}} fuses at {{c4::18–22 years}}",
     "answer": "<b>Sagittal Suture:</b> Posterior 1/3 (30y) → Anterior 1/3 (40y) → Middle 1/3 (50y). <b>Endocranial sutures</b> are more reliable and fuse 5–10 years earlier than ectocranial.<div class=\"card-img-wrapper\"><br><img src=\"fmt_skull_suture_closure.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2662,7 +2662,7 @@
   },
   {
     "id": "forensic_1795765967677",
-    "question": "{{c1::Successional teeth (20)}} are permanent teeth that replace the temporary deciduous set, whereas {{c2::Superadded teeth (12)}} are additional permanent teeth with no deciduous predecessors (all {{c3::permanent molars}}).",
+    "question": "• {{c1::Successional teeth (20)}} are permanent teeth that replace the temporary deciduous set<br>• <b>Whereas</b> {{c2::Superadded teeth (12)}} are additional permanent teeth with no deciduous predecessors (all {{c3::permanent molars}}).",
     "answer": "<b>Most Common Impacted Tooth:</b> 3rd molar (M3 / Wisdom tooth).",
     "explanation": "",
     "clinical_pearl": "",
@@ -2690,7 +2690,7 @@
   },
   {
     "id": "forensic_1795765967679",
-    "question": "Dental charting systems: {{c1::FDI 2-digit system}} (most widely used worldwide: 1–4 permanent, 5–8 temporary quadrants); {{c2::Universal method}} (oldest: 1–32 continuous); {{c3::Haderup's}} (+ upper, - lower); {{c4::Palmer's}} (quadrant symbols).",
+    "question": "Dental charting systems:<br>1. {{c1::FDI 2-digit system}} (most widely used worldwide: 1–4 permanent, 5–8 temporary quadrants)<br>2. {{c2::Universal method}} (oldest: 1–32 continuous)<br>3. {{c3::Haderup's}} (+ upper, - lower)<br>4. {{c4::Palmer's}} (quadrant symbols)",
     "answer": "<b>FDI Example:</b> Tooth 11 = Upper right central incisor; Tooth 51 = Upper right deciduous central incisor.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2732,7 +2732,7 @@
   },
   {
     "id": "forensic_1795765967682",
-    "question": "Fingerprint abnormalities: Complete congenital absence = {{c1::Adermatoglyphia}}; Complete atrophy = {{c2::Celiac disease}}; Permanent alteration = Leprosy, Electrocution, Radiation; Increased inter-ridge space (Mnemonic {{c3::AIR}}) = Acromegaly, Infantile paralysis, Rickets.",
+    "question": "Fingerprint abnormalities:<br>1. Complete congenital absence = {{c1::Adermatoglyphia}}<br>2. Complete atrophy = {{c2::Celiac disease}}<br>3. Permanent alteration = Leprosy, Electrocution, Radiation<br>4. Increased inter-ridge space (Mnemonic {{c3::AIR}}) = Acromegaly, Infantile paralysis, Rickets",
     "answer": "<b>Other Patterns:</b> Whorl = concentric circles (1 core, 2 deltas); Arch = ridges enter &amp; exit opposite sides (0 core, 0 delta).<div class=\"card-img-wrapper\"><br><img src=\"fmt_fingerprint_whorl.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2746,7 +2746,7 @@
   },
   {
     "id": "forensic_1795765967683",
-    "question": "{{c1::Locard's poroscopy}} studies sweat pore arrangements; {{c2::Cheiloscopy}} (Suzuki classification) studies lip prints; {{c3::Rugoscopy (palatoscopy)}} evaluates anterior hard palate rugae; {{c4::Podogram}} studies footprints.",
+    "question": "1. {{c1::Locard's poroscopy}} studies sweat pore arrangements<br>2. {{c2::Cheiloscopy}} (Suzuki classification) studies lip prints<br>3. {{c3::Rugoscopy (palatoscopy)}} evaluates anterior hard palate rugae<br>4. {{c4::Podogram}} studies footprints",
     "answer": "<b>Aging of Scar:</b> Angry red (5–6 days) → Pale, tender (2 weeks) → White, soft, ↓ tenderness (2–6 months) → Non-tender, firm (&gt; 6 months).<div class=\"card-img-wrapper\"><br><img src=\"fmt_rugoscopy.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2760,7 +2760,7 @@
   },
   {
     "id": "forensic_1795765967684",
-    "question": "Aging of a scar: {{c1::5–6 days}} = angry red; {{c2::2 weeks}} = pale &amp; tender; {{c3::2–6 months}} = white, soft, ↓ tenderness; {{c4::&gt; 6 months}} = non-tender &amp; firm. Faint tattoos are visualized by {{c5::IR photography, UV light, or regional lymph node exam}}.",
+    "question": "Aging of a scar:<br>1. {{c1::5–6 days}} = angry red<br>2. {{c2::2 weeks}} = pale &amp<br>3. tender<br>4. {{c3::2–6 months}} = white, soft, ↓ tenderness<br>5. {{c4::&gt; 6 months}} = non-tender &amp<br>6. firm. Faint tattoos are visualized by {{c5::IR photography, UV light, or regional lymph node exam}}",
     "answer": "<b>Regional Lymph Nodes:</b> Macrophages carry tattoo pigment to draining lymph nodes even after skin obliteration.<div class=\"card-img-wrapper\"><br><img src=\"fmt_fingerprint_arch.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2773,7 +2773,7 @@
   },
   {
     "id": "forensic_1795765967685",
-    "question": "{{c1::Skull-photograph superimposition}} matches landmarks such as inner/outer canthus and nasion between a skull and an antemortem photo; it is a {{c2::negative value test}} (useful primarily for {{c3::exclusion}}).",
+    "question": "{{c1::Skull-photograph superimposition}} matches landmarks such as inner/outer canthus and nasion between a skull and an <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> photo; it is a {{c2::negative value test}} (useful primarily for {{c3::exclusion}}).",
     "answer": "<b>Bertillon's System (Anthropometry):</b> Oldest identification method using 11 key body measurements + descriptive details.<div class=\"card-img-wrapper\"><br><img src=\"fmt_superimposition.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2787,7 +2787,7 @@
   },
   {
     "id": "forensic_1795765967686",
-    "question": "The non-specific {{c1::asphyxial triad}} consists of {{c2::peripheral cyanosis}}, {{c3::visceral congestion}}, and {{c4::petechial hemorrhages (Tardieu spots)}} caused by venular rupture.",
+    "question": "The non-specific {{c1::asphyxial triad}} consists of:<br>1. {{c2::peripheral cyanosis}}<br>2. {{c3::visceral congestion}}<br>3. {{c4::petechial hemorrhages (Tardieu spots)}} caused by venular rupture",
     "answer": "<b>Mechanism Differentiation:</b> Hanging = neck compression by body weight; Strangulation = neck compression without body suspension; Suffocation = no neck compression.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2800,7 +2800,7 @@
   },
   {
     "id": "forensic_1795765967687",
-    "question": "Hyoid bone fractures: {{c1::Adduction (inward) fracture}} is most common and classically seen in {{c2::throttling (manual strangulation)}}, whereas {{c3::Abduction (AP compression / outward) fracture}} is seen in {{c4::hanging}}.",
+    "question": "• Hyoid bone fractures: {{c1::Adduction (inward) fracture}} is most common and classically seen in {{c2::throttling (manual strangulation)}}<br>• <b>Whereas</b> {{c3::Abduction (AP compression / outward) fracture}} is seen in {{c4::hanging}}.",
     "answer": "<b>Age Factor in Hanging:</b> Hyoid bone fracture occurs in only 15–20% of hanging cases, predominantly in individuals <b>&gt; 40 years</b> (after ossification/fusion).<div class=\"card-img-wrapper\"><br><img src=\"fmt_throttling_contusion.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2815,7 +2815,7 @@
   },
   {
     "id": "forensic_1795765967688",
-    "question": "{{c1::Typical hanging}} has the knot positioned at the {{c2::occiput}}, whereas {{c3::atypical hanging}} has the knot anywhere other than the occiput (e.g., {{c4::judicial hanging}} where knot is submental/under angle of jaw).",
+    "question": "• {{c1::Typical hanging}} has the knot positioned at the {{c2::occiput}}<br>• <b>Whereas</b> {{c3::atypical hanging}} has the knot anywhere other than the occiput (e.g., {{c4::judicial hanging}} where knot is submental/under angle of jaw).",
     "answer": "<b>Judicial Hanging Cause of Death:</b> C2 vertebra fracture (Hangman's fracture) + spinal cord transection.<div class=\"card-img-wrapper\"><br><img src=\"fmt_hanging_ligature.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2829,7 +2829,7 @@
   },
   {
     "id": "forensic_1795765967689",
-    "question": "Complete vs Partial Hanging: In {{c1::complete hanging}}, the whole body is suspended (constricting force = full body weight, faster death); in {{c2::partial hanging}}, a body part touches the ground (almost always {{c3::suicidal}}).",
+    "question": "Complete vs Partial Hanging:<br>1. In {{c1::complete hanging}}, the whole body is suspended (constricting force = full body weight, faster death)<br>2. in {{c2::partial hanging}}, a body part touches the ground (almost always {{c3::suicidal}})",
     "answer": "<b>Partial Hanging Ligature Mark:</b> Can appear transverse due to low point of suspension.<div class=\"card-img-wrapper\"><br><img src=\"fmt_hanging_ligature.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2857,7 +2857,7 @@
   },
   {
     "id": "forensic_1795765967691",
-    "question": "{{c1::La facie sympathique}} is an antemortem sign of hanging characterized by {{c2::ipsilateral open eyelid and dilated pupil}} caused by pressure of the knot on the {{c3::cervical sympathetic chain}}.",
+    "question": "{{c1::La facie sympathique}} is an <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> sign of hanging characterized by {{c2::ipsilateral open eyelid and dilated pupil}} caused by pressure of the knot on the {{c3::cervical sympathetic chain}}.",
     "answer": "<b>Hypostasis in Hanging:</b> Glove-and-stocking distribution (implies vertical suspension, NOT necessarily hanging).<div class=\"card-img-wrapper\"><br><img src=\"fmt_la_facie_sympathique.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2871,7 +2871,7 @@
   },
   {
     "id": "forensic_1795765967692",
-    "question": "A typical {{c1::hanging ligature mark}} is {{c2::oblique, incomplete, and situated above the thyroid cartilage}} (pale, dark brown, parchment-like pressure abrasion).",
+    "question": "A typical {{c1::hanging ligature mark}} is {{c2::oblique, incomplete, and situated above the thyroid cartilage}} (pale, dark brown, <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">parchment-like</mark> pressure abrasion).",
     "answer": "<b>Exception:</b> A transverse ligature mark in hanging can occur in <b>partial hanging</b> (low suspension point) or with a <b>slip knot / running noose</b>.<div class=\"card-img-wrapper\"><br><img src=\"fmt_hanging_parchment.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2900,7 +2900,7 @@
   },
   {
     "id": "forensic_1795765967694",
-    "question": "{{c1::Lynching}} refers to homicidal extrajudicial hanging carried out by a mob, whereas {{c2::Kotzwarism (Asphyxiophilia / Hypoxiphilia)}} is accidental death from {{c3::sexual asphyxia}}.",
+    "question": "• {{c1::Lynching}} refers to homicidal extrajudicial hanging carried out by a mob<br>• <b>Whereas</b> {{c2::Kotzwarism (Asphyxiophilia / Hypoxiphilia)}} is accidental death from {{c3::sexual asphyxia}}.",
     "answer": "<b>Manner Clue:</b> Partial hanging (feet/knees touching ground) is almost always suicidal.<div class=\"card-img-wrapper\"><br><img src=\"fmt_lynching.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2928,7 +2928,7 @@
   },
   {
     "id": "forensic_1795765967696",
-    "question": "In {{c1::throttling (manual strangulation)}}, external findings include crescentic nail marks and {{c2::six-penny bruises}}; internal findings include extensive neck muscle contusion, {{c3::adduction hyoid fracture}}, and {{c4::cricoid cartilage fracture}}.",
+    "question": "In {{c1::throttling (manual strangulation)}}, external findings include:<br>1. crescentic nail marks and {{c2::six-penny bruises}}; internal findings include extensive neck muscle contusion<br>2. {{c3::adduction hyoid fracture}}<br>3. {{c4::cricoid cartilage fracture}}",
     "answer": "<b>Medicolegal Significance:</b> Throttling is virtually ALWAYS homicidal (cannot self-throttle to death because consciousness is lost first).<div class=\"card-img-wrapper\"><br><img src=\"fmt_six_penny_bruises.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2956,7 +2956,7 @@
   },
   {
     "id": "forensic_1795765967698",
-    "question": "{{c1::Garrotting}} is a homicidal strangulation method where a victim is attacked from behind using a thin ligature cord (or {{c2::Spanish windlass}} mechanism), whereas {{c3::Mugging}} uses the crook of the elbow/forearm.",
+    "question": "• {{c1::Garrotting}} is a homicidal strangulation method where a victim is attacked from behind using a thin ligature cord (or {{c2::Spanish windlass}} mechanism)<br>• <b>Whereas</b> {{c3::Mugging}} uses the crook of the elbow/forearm.",
     "answer": "<b>Forensic Note:</b> Often leaves minimal external marks in mugging despite deep neck contusions.<div class=\"card-img-wrapper\"><br><img src=\"fmt_garroting.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3012,7 +3012,7 @@
   },
   {
     "id": "forensic_1795765967702",
-    "question": "{{c1::Burking}} is a homicidal asphyxial method combining {{c2::smothering and traumatic asphyxia}} (sitting on victim's chest while covering mouth/nose), whereas {{c3::Overlaying}} is accidental infant suffocation.",
+    "question": "• {{c1::Burking}} is a homicidal asphyxial method combining {{c2::smothering and traumatic asphyxia}} (sitting on victim's chest while covering mouth/nose)<br>• <b>Whereas</b> {{c3::Overlaying}} is accidental infant suffocation.",
     "answer": "<b>Origin:</b> Named after serial killers Burke and Hare in Edinburgh.<div class=\"card-img-wrapper\"><br><img src=\"fmt_burking.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3025,7 +3025,7 @@
   },
   {
     "id": "forensic_1795765967703",
-    "question": "In {{c1::freshwater (hypotonic) drowning}}, rapid hemodilution causes RBC hemolysis, {{c2::hyperkalemia}}, and ventricular arrhythmia (fatal in {{c3::4–5 mins}}). In {{c4::saltwater (hypertonic) drowning}}, pulmonary edema and hemoconcentration occur (fatal in 8–10 mins).",
+    "question": "In {{c1::freshwater (hypotonic) drowning}}, rapid hemodilution causes:<br>1. RBC hemolysis<br>2. {{c2::hyperkalemia}}<br>3. ventricular arrhythmia (fatal in {{c3::4–5 mins}}). In {{c4::saltwater (hypertonic) drowning}}<br>4. pulmonary edema and hemoconcentration occur (fatal in 8–10 mins)",
     "answer": "<b>Dry Drowning:</b> Reflex laryngospasm (no water enters lungs). <b>Hydrocution (Immersion syndrome):</b> Cold water (&gt; 5°C below body temp) triggers vagal inhibition → cardiac arrest.<div class=\"card-img-wrapper\"><br><img src=\"fmt_drowning_frothing.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3082,7 +3082,7 @@
   },
   {
     "id": "forensic_1795765967707",
-    "question": "{{c1::Washerwoman's hand/feet}} (wrinkling, bleaching, soddening of skin starting at 3–4 hrs in fingers, whole hand by 24 hrs) indicates {{c2::ONLY time since immersion}} (occurs in both antemortem and postmortem immersion).",
+    "question": "{{c1::Washerwoman's hand/feet}} (wrinkling, bleaching, soddening of skin starting at 3–4 hrs in fingers, whole hand by 24 hrs) indicates {{c2::ONLY time since immersion}} (occurs in both <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> and <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> immersion).",
     "answer": "<b>Other Non-specific Signs:</b> Cutis anserina (goose skin), Sabinsky's sign (shrunken spleen), middle ear hemorrhages.<div class=\"card-img-wrapper\"><br><img src=\"fmt_washerwoman_foot.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3124,7 +3124,7 @@
   },
   {
     "id": "forensic_1795765967710",
-    "question": "In the {{c1::Diatom test}} for antemortem drowning, acid-resistant silica-walled algae are detected in distant organs, with {{c2::bone marrow (femur/sternum)}} being the best site. {{c3::Gettler's test}} compares Cl⁻ levels between right and left heart (&gt; 25% difference).",
+    "question": "In the {{c1::Diatom test}} for <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> drowning, acid-resistant silica-walled algae are detected in distant organs, with {{c2::bone marrow (femur/sternum)}} being the best site. {{c3::Gettler's test}} compares Cl⁻ levels between right and left heart (&gt; 25% difference).",
     "answer": "<b>Gettler's Test:</b> Freshwater = Rt Cl⁻ &gt; Lt Cl⁻ (hemodilution on left); Saltwater = Lt Cl⁻ &gt; Rt Cl⁻ (hemoconcentration on left).<div class=\"card-img-wrapper\"><br><img src=\"fmt_diatom_test.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3139,7 +3139,7 @@
   },
   {
     "id": "forensic_1795765967711",
-    "question": "{{c1::Impotency quoad hanc}} is impotence towards one particular woman (psychological); {{c2::Satyriasis}} (male) and {{c3::Nymphomania}} (female) mean excessive sexual desire; {{c4::Fecundation ab extra}} is conception without penile penetration.",
+    "question": "1. {{c1::Impotency quoad hanc}} is impotence towards one particular woman (psychological)<br>2. {{c2::Satyriasis}} (male) and {{c3::Nymphomania}} (female) mean excessive sexual desire<br>3. {{c4::Fecundation ab extra}} is conception without penile penetration",
     "answer": "<b>Most Common Cause of Impotency:</b> Anxiety. <b>Frigidity:</b> Sexual coldness in females.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3151,7 +3151,7 @@
   },
   {
     "id": "forensic_1795765967712",
-    "question": "The most common type of hymen is {{c1::Semilunar}}; a {{c2::Fimbriate hymen}} has natural notches often mistaken for a tear. Penile penetration causes {{c3::posterolateral}} tears, whereas digital/foreign body causes {{c4::anterior}} tears.",
+    "question": "• The most common type of hymen is {{c1::Semilunar}}; a {{c2::Fimbriate hymen}} has natural notches often mistaken for a tear. Penile penetration causes {{c3::posterolateral}} tears<br>• <b>Whereas</b> digital/foreign body causes {{c4::anterior}} tears.",
     "answer": "<b>False Virgin:</b> Hymen remains intact even after intercourse if it is too elastic, loose, or thick (or deep-seated in a female child).<div class=\"card-img-wrapper\"><br><img src=\"fmt_hymen_types.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3179,7 +3179,7 @@
   },
   {
     "id": "forensic_1795765967714",
-    "question": "{{c1::Superfecundation}} is fertilization of 2 ova from the {{c2::same ovulatory cycle}} by 2 acts of coitus (equal fetal growth / fetus papyraceus), whereas {{c3::Superfetation}} is fertilization in {{c4::different ovulatory cycles}} (unequal growth).",
+    "question": "• {{c1::Superfecundation}} is fertilization of 2 ova from the {{c2::same ovulatory cycle}} by 2 acts of coitus (equal fetal growth / fetus papyraceus)<br>• <b>Whereas</b> {{c3::Superfetation}} is fertilization in {{c4::different ovulatory cycles}} (unequal growth).",
     "answer": "<b>More Terms:</b> Supposititious child = claiming another's child as own; Atavism = resembling grandparents; Posthumous child = born after father's death; Affiliation case = fixing paternity.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3193,7 +3193,7 @@
   },
   {
     "id": "forensic_1795765967715",
-    "question": "Under the {{c1::Surrogacy Regulation Act}}, only {{c2::altruistic surrogacy}} is permitted (commercial surrogacy banned). Intending couple must be married &gt; 5 yrs (Male 26–55, Female 23–50) with no surviving child; surrogate must be married (23–35 yrs) with {{c3::≥ 1 child of her own}}.",
+    "question": "1. Under the {{c1::Surrogacy Regulation Act}}, only {{c2::altruistic surrogacy}} is permitted (commercial surrogacy banned). Intending couple must be married &gt<br>2. 5 yrs (Male 26–55, Female 23–50) with no surviving child<br>3. surrogate must be married (23–35 yrs) with {{c3::≥ 1 child of her own}}",
     "answer": "<b>Insurance &amp; Limit:</b> Surrogate eligible only once in lifetime (max 3 attempts); 3-year health insurance provided by intending couple. Unmarried couples/foreigners are NOT eligible.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3221,7 +3221,7 @@
   },
   {
     "id": "forensic_1795765967717",
-    "question": "Under the {{c1::MTP (Amendment) Act 2021}}: {{c2::&lt; 20 weeks}} requires 1 doctor (all indications); {{c3::20–24 weeks}} requires 2 doctors (rape/incest, minor, marital status change, disability, disaster); {{c4::&gt; 24 weeks}} requires a Medical Board (only for substantial fetal anomaly).",
+    "question": "Under the {{c1::MTP (Amendment) Act 2021}}:<br>1. {{c2::&lt; 20 weeks}} requires 1 doctor (all indications)<br>2. {{c3::20–24 weeks}} requires 2 doctors (rape/incest, minor, marital status change, disability, disaster)<br>3. {{c4::&gt; 24 weeks}} requires a Medical Board (only for substantial fetal anomaly)",
     "answer": "<b>Records &amp; Consent:</b> Consent needed if &gt; 18 yrs (guardian if &lt; 18/mentally ill). Records preserved for <b>5 years</b> (sent monthly to CMO). Criminal abortion: 88 BNS (with consent), 89 BNS (without consent), 90 BNS (resulting in death).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3236,7 +3236,7 @@
   },
   {
     "id": "forensic_1795765967718",
-    "question": "Under the MTP Act 2021, the 4-member Medical Board for termination {{c1::&gt; 24 weeks}} comprises 1 Obstetrician, 1 Paediatrician, 1 Radiologist, and {{c2::1 independent member appointed by the State Government}}.",
+    "question": "Under the MTP Act 2021, the 4-member Medical Board for termination {{c1::&gt; 24 weeks}} comprises:<br>1. 1 Obstetrician<br>2. 1 Paediatrician<br>3. 1 Radiologist<br>4. {{c2::1 independent member appointed by the State Government}}",
     "answer": "<b>4 Indications for MTP:</b> Eugenic (fetal anomaly), Therapeutic (maternal disease), Social (contraceptive failure), Humanitarian (rape).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3249,7 +3249,7 @@
   },
   {
     "id": "forensic_1795765967719",
-    "question": "Signs of intrauterine fetal death: {{c1::Maceration}} (aseptic autolysis; earliest sign is skin slippage at 12 hrs); Radiological: {{c2::Robert sign}} (gas in great vessels, 12 hrs), {{c3::Ball's sign}} (hyperflexion of spine), {{c4::Spalding sign}} (overriding cranial bones, 4–7 days).",
+    "question": "Signs of intrauterine fetal death:<br>1. {{c1::Maceration}} (aseptic autolysis; earliest sign is skin slippage at 12 hrs)<br>2. Radiological: {{c2::Robert sign}} (gas in great vessels, 12 hrs), {{c3::Ball's sign}} (hyperflexion of spine), {{c4::Spalding sign}} (overriding cranial bones, 4–7 days)",
     "answer": "<b>Vagitus Uterinus:</b> Cry of baby in uterus; <b>Vagitus Vaginalis:</b> Cry of baby in vagina.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3263,7 +3263,7 @@
   },
   {
     "id": "forensic_1795765967720",
-    "question": "Postmortem tests for live birth (respiration): {{c1::Raygat's / Hydrostatic test}} (lung floats, Sp.Gr 0.940 vs 1.040); {{c2::Fodere's}} (lung weight 60g vs 30g); {{c3::Ploucquet's}} (1:35 vs 1:70); {{c4::Wreden's}} (middle ear clear); {{c5::Breslau's 2nd life test}} (stomach air).",
+    "question": "<mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">Postmortem</mark> tests for live birth (respiration):<br>1. {{c1::Raygat's / Hydrostatic test}} (lung floats, Sp.Gr 0.940 vs 1.040)<br>2. {{c2::Fodere's}} (lung weight 60g vs 30g)<br>3. {{c3::Ploucquet's}} (1:35 vs 1:70)<br>4. {{c4::Wreden's}} (middle ear clear)<br>5. {{c5::Breslau's 2nd life test}} (stomach air)",
     "answer": "<b>Diaphragm Level:</b> 6th–7th rib if respired vs 3rd–4th rib if not respired.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3278,7 +3278,7 @@
   },
   {
     "id": "forensic_1795765967721",
-    "question": "{{c1::Battered Baby Syndrome (Caffey-Kempe syndrome)}} features discrepancy between history and injuries, multiple injuries of {{c2::varying ages}}, lower lip frenulum laceration, bucket-handle metaphyseal fractures, and {{c3::knob/string-of-beads posterior rib fractures}} on CXR.",
+    "question": "{{c1::Battered Baby Syndrome (Caffey-Kempe syndrome)}} features:<br>1. discrepancy between history and injuries<br>2. multiple injuries of {{c2::varying ages}}<br>3. lower lip frenulum laceration<br>4. bucket-handle metaphyseal fractures<br>5. {{c3::knob/string-of-beads posterior rib fractures}} on CXR",
     "answer": "<b>Munchausen Syndrome by Proxy:</b> Parent fabricates illness in child and brings child to hospital to gain attention.<div class=\"card-img-wrapper\"><br><img src=\"fmt_battered_baby_cxr.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3307,7 +3307,7 @@
   },
   {
     "id": "forensic_1795765967723",
-    "question": "Sexual Offences under BNS/BNSS: Definition of rape = {{c1::63 BNS}}; Statutory rape age = {{c2::&lt; 18 years}}; Mandatory free treatment = {{c3::397 BNSS}} (non-treatment punishable under 200 BNS); Victim exam = {{c4::184 BNSS}}; Accused exam = {{c5::52 BNSS}} (consent not mandatory).",
+    "question": "Sexual Offences under BNS/BNSS:<br>1. Definition of rape = {{c1::63 BNS}}<br>2. Statutory rape age = {{c2::&lt; 18 years}}<br>3. Mandatory free treatment = {{c3::397 BNSS}} (non-treatment punishable under 200 BNS)<br>4. Victim exam = {{c4::184 BNSS}}<br>5. Accused exam = {{c5::52 BNSS}} (consent not mandatory)",
     "answer": "<b>Punishments:</b> 64 BNS (Rape: 10 yrs to life), 64(2) BNS (Custodial rape), 67 BNS (Separated wife), 70 BNS (Gang rape), 366(2) BNSS (In-camera trial).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3322,7 +3322,7 @@
   },
   {
     "id": "forensic_1795765967724",
-    "question": "Tests in sexual assault: {{c1::Lugol's iodine test}} on penile shaft swab (detects glycogenated vaginal epithelial cells turning brown, up to 4 days); {{c2::Toluidine blue test}} in victim detects {{c3::recent microinjuries}}.",
+    "question": "Tests in sexual assault:<br>1. {{c1::Lugol's iodine test}} on penile shaft swab (detects glycogenated vaginal epithelial cells turning brown, up to 4 days)<br>2. {{c2::Toluidine blue test}} in victim detects {{c3::recent microinjuries}}",
     "answer": "<b>Vaginal Swab Preservation:</b> Motile sperm seen 6–12 hrs; Sperm preserved 3 days; Semen 4 days.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3336,7 +3336,7 @@
   },
   {
     "id": "forensic_1795765967725",
-    "question": "Unnatural sexual offences: {{c1::Pederasty}} = adult male anal intercourse with child ({{c2::catamite}}); {{c3::Gerontophilia}} = with elderly; {{c4::Tribadism/Sapphism}} = between females; {{c5::Bestiality}} = with lower animals.",
+    "question": "Unnatural sexual offences:<br>1. {{c1::Pederasty}} = adult male anal intercourse with child ({{c2::catamite}})<br>2. {{c3::Gerontophilia}} = with elderly<br>3. {{c4::Tribadism/Sapphism}} = between females<br>4. {{c5::Bestiality}} = with lower animals",
     "answer": "<b>Oral Sex:</b> Fellatio = oral stimulation of penis; Cunnilingus = oral stimulation of vagina. <b>Incest:</b> Oedipus (mother-son), Electra (father-daughter), Pharaon (brother-sister).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3349,7 +3349,7 @@
   },
   {
     "id": "forensic_1795765967726",
-    "question": "Paraphilias under BNS: {{c1::Exhibitionism}} (296 BNS — streaking/mooning/flashing); {{c2::Voyeurism/Scoptophilia}} (77 BNS — Peeping Tom); {{c3::Frotteurism}} (75 BNS); {{c4::Necrophilia/Necrophagia}} (301 BNS).",
+    "question": "Paraphilias under BNS:<br>1. {{c1::Exhibitionism}} (296 BNS — streaking/mooning/flashing)<br>2. {{c2::Voyeurism/Scoptophilia}} (77 BNS — Peeping Tom)<br>3. {{c3::Frotteurism}} (75 BNS)<br>4. {{c4::Necrophilia/Necrophagia}} (301 BNS)",
     "answer": "<b>More Paraphilias:</b> Sadism/Algolagnia (inflicting pain), Masochism (receiving pain), Fetishism (inanimate objects), Klismaphilia (enema), Troilism (watching spouse with another).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3363,7 +3363,7 @@
   },
   {
     "id": "forensic_1795765967727",
-    "question": "Blood stain testing: Presumptive color tests (Benzidine/Orthotoluidine = blue; Kastle-Meyer/Phenolphthalein = pink); Washed stains = {{c1::Luminol spray / UV light}}; Confirmatory = {{c2::Teichmann's}} (brown rhombic hemin crystals), {{c3::Takayama}} (pink feathery hemochromogen), and {{c4::Absorption spectrometry (most reliable)}}.",
+    "question": "Blood stain testing:<br>1. Presumptive color tests (Benzidine/Orthotoluidine = blue; Kastle-Meyer/Phenolphthalein = pink)<br>2. Washed stains = {{c1::Luminol spray / UV light}}<br>3. Confirmatory = {{c2::Teichmann's}} (brown rhombic hemin crystals), {{c3::Takayama}} (pink feathery hemochromogen), and {{c4::Absorption spectrometry (most reliable)}}",
     "answer": "<b>Species Identification:</b> Precipitin test (anti-human serum).<div class=\"card-img-wrapper\"><br><img src=\"fmt_teichmann_crystals.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3392,7 +3392,7 @@
   },
   {
     "id": "forensic_1795765967729",
-    "question": "Seminal stain tests: {{c1::Barberio's test}} gives {{c2::yellow needle-shaped spermine picrate crystals}}; {{c3::Florence test}} gives {{c4::dark brown rhombic choline iodide crystals}}; Confirmatory = at least {{c5::1 intact spermatozoon}} on microscopy.",
+    "question": "Seminal stain tests:<br>1. {{c1::Barberio's test}} gives {{c2::yellow needle-shaped spermine picrate crystals}}<br>2. {{c3::Florence test}} gives {{c4::dark brown rhombic choline iodide crystals}}<br>3. Confirmatory = at least {{c5::1 intact spermatozoon}} on microscopy",
     "answer": "<b>Other Semen Tests:</b> UV light (bluish-white fluorescence), Acid phosphatase (gives time since intercourse), P30 (PSA), CPK &gt; 400 U.<div class=\"card-img-wrapper\"><br><img src=\"fmt_barberio_crystals.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3421,7 +3421,7 @@
   },
   {
     "id": "forensic_1795765967731",
-    "question": "Hair microscopy: {{c1::Human hair}} has a narrow, fragmented or absent medulla with a {{c2::medullary index &lt; 0.3}}, whereas {{c3::animal hair}} has a wide, continuous medulla with a {{c4::medullary index &gt; 0.5}}.",
+    "question": "• Hair microscopy: {{c1::Human hair}} has a narrow, fragmented or absent medulla with a {{c2::medullary index &lt; 0.3}}<br>• <b>Whereas</b> {{c3::animal hair}} has a wide, continuous medulla with a {{c4::medullary index &gt; 0.5}}.",
     "answer": "<b>Medullary Index Formula:</b> Diameter of medulla / Total diameter of hair shaft.<div class=\"card-img-wrapper\"><br><img src=\"fmt_human_hair.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3449,7 +3449,7 @@
   },
   {
     "id": "forensic_1795765967733",
-    "question": "{{c1::Toxicology}} is the study of poisons, whereas {{c2::Toxinology}} is the study of {{c3::toxins (biological substances)}}. In suspected poisoning autopsies, open the {{c4::cranial cavity first}} to detect volatile odors.",
+    "question": "• {{c1::Toxicology}} is the study of poisons<br>• <b>Whereas</b> {{c2::Toxinology}} is the study of {{c3::toxins (biological substances)}}. In suspected poisoning autopsies, open the {{c4::cranial cavity first}} to detect volatile odors.",
     "answer": "<b>Legal Duties in Poisoning:</b> Compulsory duty, preserve evidence, police intimation (33 BNSS). Failure/disappearance of evidence = 238 BNS; negligent conduct with poisons = 286 BNS.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3462,7 +3462,7 @@
   },
   {
     "id": "forensic_1795765967734",
-    "question": "Poison odors at autopsy: {{c1::Garlic}} = Arsenic, Phosphorus, Aluminium phosphide, OPC; {{c2::Bitter almond}} = Cyanide; {{c3::Burnt rope}} = Cannabis; {{c4::Acrid pear}} = Chloral hydrate (Mickey Finn); {{c5::Rotten egg}} = H₂S; {{c6::Mousy}} = Conium maculatum (Hemlock).",
+    "question": "Poison odors at autopsy:<br>1. {{c1::Garlic}} = Arsenic, Phosphorus, Aluminium phosphide, OPC<br>2. {{c2::Bitter almond}} = Cyanide<br>3. {{c3::Burnt rope}} = Cannabis<br>4. {{c4::Acrid pear}} = Chloral hydrate (Mickey Finn)<br>5. {{c5::Rotten egg}} = H₂S<br>6. {{c6::Mousy}} = Conium maculatum (Hemlock)",
     "answer": "<b>More Odors:</b> Hospital smell = Phenol; Kerosene = OPC; Fishy = Zinc phosphide; Fruity = Alcohol.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3490,7 +3490,7 @@
   },
   {
     "id": "forensic_1795765967736",
-    "question": "Stomach mucosa appearance: {{c1::Black necrotic}} = Sulphuric acid; {{c2::Yellow}} = Nitric acid; {{c3::Buffy white leathery}} = Phenol (carbolic acid); {{c4::Bluish green}} = Copper sulphate / Sodium amytal; {{c5::Slate grey}} = Mercury; {{c6::Red velvety}} = Arsenic.",
+    "question": "Stomach mucosa appearance:<br>1. {{c1::Black necrotic}} = Sulphuric acid<br>2. {{c2::Yellow}} = Nitric acid<br>3. {{c3::Buffy white leathery}} = Phenol (carbolic acid)<br>4. {{c4::Bluish green}} = Copper sulphate / Sodium amytal<br>5. {{c5::Slate grey}} = Mercury<br>6. {{c6::Red velvety}} = Arsenic",
     "answer": "<b>Autopsy Tip:</b> Open stomach along greater curvature after double ligation.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3519,7 +3519,7 @@
   },
   {
     "id": "forensic_1795765967738",
-    "question": "To enhance urinary excretion of absorbed poisons: {{c1::Alkalinization (IV NaHCO₃)}} is used for {{c2::acidic drugs (salicylates, barbiturates)}}, whereas {{c3::acidification}} is rarely used for {{c4::alkaline drugs}}.",
+    "question": "• To enhance urinary excretion of absorbed poisons: {{c1::Alkalinization (IV NaHCO₃)}} is used for {{c2::acidic drugs (salicylates, barbiturates)}}<br>• <b>Whereas</b> {{c3::acidification}} is rarely used for {{c4::alkaline drugs}}.",
     "answer": "<b>Dialysis:</b> Hemodialysis &gt; Peritoneal dialysis; Multidose activated charcoal interrupts enterohepatic circulation.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3532,7 +3532,7 @@
   },
   {
     "id": "forensic_1795765967739",
-    "question": "Specific antidotes: {{c1::Methanol}} = Fomepizole / Ethanol; {{c2::Beta blocker}} = Glucagon; {{c3::Cyanide}} = Hydroxocobalamin (DOC) / Eli Lilly kit; {{c4::Digitalis}} = Digibind; {{c5::Acetaminophen}} = N-acetylcysteine; {{c6::Oxalic/HF/Ethylene glycol}} = IV Calcium gluconate.",
+    "question": "Specific antidotes:<br>1. {{c1::Methanol}} = Fomepizole / Ethanol<br>2. {{c2::Beta blocker}} = Glucagon<br>3. {{c3::Cyanide}} = Hydroxocobalamin (DOC) / Eli Lilly kit<br>4. {{c4::Digitalis}} = Digibind<br>5. {{c5::Acetaminophen}} = N-acetylcysteine<br>6. {{c6::Oxalic/HF/Ethylene glycol}} = IV Calcium gluconate",
     "answer": "<b>Contraindications of BAL (Dimercaprol) — Mnemonic IOC:</b> Iron, Organic mercury, Cadmium. <b>Eli Lilly Cyanide Kit:</b> Amyl nitrite, Sodium nitrite, Sodium thiosulphate.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3547,7 +3547,7 @@
   },
   {
     "id": "forensic_1795765967740",
-    "question": "Heavy metal antidotes: {{c1::Arsenic / Mercury}} = BAL (Dimercaprol) or DMSA; {{c2::Copper}} = D-penicillamine / DMSA; {{c3::Iron}} = Desferrioxamine; {{c4::Lead (mild-mod)}} = EDTA; {{c5::Lead (severe encephalopathy)}} = EDTA + BAL/DMSA; {{c6::Cadmium}} = DMSA.",
+    "question": "Heavy metal antidotes:<br>1. {{c1::Arsenic / Mercury}} = BAL (Dimercaprol) or DMSA<br>2. {{c2::Copper}} = D-penicillamine / DMSA<br>3. {{c3::Iron}} = Desferrioxamine<br>4. {{c4::Lead (mild-mod)}} = EDTA<br>5. {{c5::Lead (severe encephalopathy)}} = EDTA + BAL/DMSA<br>6. {{c6::Cadmium}} = DMSA",
     "answer": "<b>Never give BAL in:</b> Iron, Organic mercury, Cadmium (IOC).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3561,7 +3561,7 @@
   },
   {
     "id": "forensic_1795765967741",
-    "question": "Additional specific antidotes: {{c1::Cocaine}} = Amyl nitrite; {{c2::Morphine/Opioids}} = Naloxone; {{c3::Benzodiazepines}} = Flumazenil; {{c4::Organophosphates}} = Atropine + Oxime; {{c5::Carbamates}} = Atropine ONLY (no oximes); {{c6::Carbon monoxide}} = High-flow / Hyperbaric O₂.",
+    "question": "Additional specific antidotes:<br>1. {{c1::Cocaine}} = Amyl nitrite<br>2. {{c2::Morphine/Opioids}} = Naloxone<br>3. {{c3::Benzodiazepines}} = Flumazenil<br>4. {{c4::Organophosphates}} = Atropine + Oxime<br>5. {{c5::Carbamates}} = Atropine ONLY (no oximes)<br>6. {{c6::Carbon monoxide}} = High-flow / Hyperbaric O₂",
     "answer": "<b>Organochlorines (Endrin, DDT) &amp; Pyrethroids:</b> Only supportive treatment (no specific antidote).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3589,7 +3589,7 @@
   },
   {
     "id": "forensic_1795765967743",
-    "question": "Corrosives: {{c1::Acids}} cause {{c2::coagulative necrosis}} (EXCEPT {{c3::Hydrofluoric acid}} → liquefactive necrosis), whereas {{c4::Alkalis}} cause {{c5::liquefactive necrosis}} (more dangerous due to deep lateral spread).",
+    "question": "• Corrosives: {{c1::Acids}} cause {{c2::coagulative necrosis}} (EXCEPT {{c3::Hydrofluoric acid}} → liquefactive necrosis)<br>• <b>Whereas</b> {{c4::Alkalis}} cause {{c5::liquefactive necrosis}} (more dangerous due to deep lateral spread).",
     "answer": "<b>Inorganic Acids (local only):</b> H₂SO₄, HNO₃, HCl. <b>Organic Acids (local + systemic):</b> Carbolic, Oxalic, Acetic.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3604,7 +3604,7 @@
   },
   {
     "id": "forensic_1795765967744",
-    "question": "{{c1::Sulphuric acid (Oil of Vitriol)}} causes {{c2::carbonization}} (black necrotic tongue &amp; stomach, black charred skin) and {{c3::chalky white teeth}} (hygroscopic action), whereas {{c4::Nitric acid}} produces {{c5::yellow discoloration (picric acid / xanthoproteic reaction)}}.",
+    "question": "• {{c1::Sulphuric acid (Oil of Vitriol)}} causes {{c2::carbonization}} (black necrotic tongue &amp; stomach, black charred skin) and {{c3::chalky white teeth}} (hygroscopic action)<br>• <b>Whereas</b> {{c4::Nitric acid}} produces {{c5::yellow discoloration (picric acid / xanthoproteic reaction)}}.",
     "answer": "<b>Vitriolage (Acid Attack):</b> Punishable under <b>Section 124 BNS</b>; mandatory free treatment under 397 BNSS.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3659,7 +3659,7 @@
   },
   {
     "id": "forensic_1795765967748",
-    "question": "Chronic {{c1::Arsenic poisoning (Arsenicosis)}} features (Mnemonic ARSENIC): {{c2::Aldrich-Mees lines}} (transverse white nail bands), Alopecia, {{c3::Raindrop pigmentation}}, Palmoplantar hyperkeratosis, Symmetrical sensory-motor neuropathy (mimics GBS), and {{c4::Blackfoot disease}}.",
+    "question": "Chronic {{c1::Arsenic poisoning (Arsenicosis)}} features:<br>1. (Mnemonic ARSENIC): {{c2::Aldrich-Mees lines}} (transverse white nail bands)<br>2. Alopecia<br>3. {{c3::Raindrop pigmentation}}<br>4. Palmoplantar hyperkeratosis<br>5. Symmetrical sensory-motor neuropathy (mimics GBS)<br>6. {{c4::Blackfoot disease}}",
     "answer": "<b>Acute Arsenic:</b> Cholera-like rice-water purging + red velvety stomach mucosa. <b>Tests:</b> Marsh test, Reinsch test, NAA, AAS. Detected even in cremated/exhumed remains.<div class=\"card-img-wrapper\"><br><img src=\"fmt_aldrich_mees_line.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3687,7 +3687,7 @@
   },
   {
     "id": "forensic_1795765967750",
-    "question": "Samples for Arsenic poisoning: Acute = {{c1::Urine (most reliable) &gt; Blood}}; Chronic = {{c2::Bone, nail, hair}}. It can be detected in {{c3::exhumed, decomposed, and cremated remains}}.",
+    "question": "Samples for Arsenic poisoning:<br>1. Acute = {{c1::Urine (most reliable) &gt; Blood}}<br>2. Chronic = {{c2::Bone, nail, hair}}. It can be detected in {{c3::exhumed, decomposed, and cremated remains}}",
     "answer": "<b>Soil Sample at Exhumation:</b> Collected to rule out postmortem imbibition of Arsenic.<div class=\"card-img-wrapper\"><br><img src=\"fmt_aldrich_mees_line.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3716,7 +3716,7 @@
   },
   {
     "id": "forensic_1795765967752",
-    "question": "In {{c1::Lead poisoning}}, organic {{c2::tetraethyl lead}} crosses the BBB causing encephalopathy, whereas among inorganic forms {{c3::lead tetroxide}} is most toxic, {{c4::lead carbonate}} is in paints, and {{c5::lead sulphide}} is least toxic.",
+    "question": "• In {{c1::Lead poisoning}}, organic {{c2::tetraethyl lead}} crosses the BBB causing encephalopathy<br>• <b>Whereas</b> among inorganic forms {{c3::lead tetroxide}} is most toxic, {{c4::lead carbonate}} is in paints, and {{c5::lead sulphide}} is least toxic.",
     "answer": "<b>Mnemonic ABCDEFG for Plumbism:</b> Anemia, Basophilic stippling, Burtonian/Bone line, Colic, Cabot ring, Drop (wrist/foot), Encephalopathy, Facial pallor, Gout.<div class=\"card-img-wrapper\"><br><img src=\"fmt_lead_basophilic_stippling.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3772,7 +3772,7 @@
   },
   {
     "id": "forensic_1795765967756",
-    "question": "{{c1::Cadmium}} causes {{c2::Itai-itai (Ouch-ouch) disease}} (yellow teeth ring + osteomalacia/pathological fractures). {{c3::Thallium}} causes {{c4::alopecia with madarosis}} (loss of eyebrows — NOT seen in arsenic), Aldrich-Mees lines, and neuropathy (Rx: {{c5::Prussian blue}}).",
+    "question": "{{c1::Cadmium}} causes:<br>1. {{c2::Itai-itai (Ouch-ouch) disease}} (yellow teeth ring + osteomalacia/pathological fractures). {{c3::Thallium}} causes {{c4::alopecia with madarosis}} (loss of eyebrows — NOT seen in arsenic)<br>2. Aldrich-Mees lines<br>3. neuropathy (Rx: {{c5::Prussian blue}})",
     "answer": "<b>High-Yield Differentiation:</b> Both Arsenic and Thallium cause Mees lines and GBS-like neuropathy, but <b>madarosis</b> is unique to Thallium!",
     "explanation": "",
     "clinical_pearl": "",
@@ -3830,7 +3830,7 @@
   },
   {
     "id": "forensic_1795765967760",
-    "question": "Toxic plants: {{c1::Ricinus communis}} (Ricin — inhibits protein synthesis; residue toxic, oil non-toxic); {{c2::Abrus precatorius}} (Abrin — powdered seeds form {{c3::Sui needles}} mimicking viperine cattle bite).",
+    "question": "Toxic plants:<br>1. {{c1::Ricinus communis}} (Ricin — inhibits protein synthesis; residue toxic, oil non-toxic)<br>2. {{c2::Abrus precatorius}} (Abrin — powdered seeds form {{c3::Sui needles}} mimicking viperine cattle bite)",
     "answer": "<b>Croton tiglium (Jamal gota):</b> Both oil and residue toxic (Crotin). <b>Calotropis (Madar):</b> All parts toxic (Calotropin). <b>Capsicum annum:</b> Hunan's hand syndrome.<div class=\"card-img-wrapper\"><br><img src=\"fmt_abrus_precatorius.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3887,7 +3887,7 @@
   },
   {
     "id": "forensic_1795765967764",
-    "question": "{{c1::Datura}} (Deliriants Mnemonic CCD: Cocaine, Cannabis, Datura) contains {{c2::hyoscine, hyoscyamine, atropine}} (anticholinergic: dilated pupils, dry secretions, muttering delirium). Used as a {{c3::railway/roadside stupefying poison}}; antidote = {{c4::Physostigmine}}.",
+    "question": "{{c1::Datura}} (Deliriants Mnemonic CCD:<br>1. Cocaine, Cannabis, Datura) contains {{c2::hyoscine, hyoscyamine, atropine}} (anticholinergic: dilated pupils, dry secretions, muttering delirium). Used as a {{c3::railway/roadside stupefying poison}}<br>2. antidote = {{c4::Physostigmine}}",
     "answer": "<b>Most Toxic Parts:</b> Roots and seeds.<div class=\"card-img-wrapper\"><br><img src=\"fmt_datura_flower.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3902,7 +3902,7 @@
   },
   {
     "id": "forensic_1795765967765",
-    "question": "Differentiating {{c1::Datura seeds}} from {{c2::Chilli seeds}}: Datura seeds are {{c3::dark brown, thick, rough, kidney-shaped, and odorless}}, whereas Chilli seeds are {{c4::yellow, thin, smooth, oval-shaped, with pungent smell}}.",
+    "question": "• Differentiating {{c1::Datura seeds}} from {{c2::Chilli seeds}}: Datura seeds are {{c3::dark brown, thick, rough, kidney-shaped, and odorless}}<br>• <b>Whereas</b> Chilli seeds are {{c4::yellow, thin, smooth, oval-shaped, with pungent smell}}.",
     "answer": "<b>Fruit Comparison:</b> Datura fruit (thorn apple) is single &amp; large; Castor fruit is small &amp; in clusters.<div class=\"card-img-wrapper\"><br><img src=\"fmt_datura_seeds.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3916,7 +3916,7 @@
   },
   {
     "id": "forensic_1795765967766",
-    "question": "In {{c1::Cannabis sativa}} (active principle: {{c2::THC}}), potency order is: Bhang (dried leaves &lt;15%) &lt; Ganja (female flower 15–25%) &lt; Charas/Hashish (25–40%) &lt; {{c3::Hash oil (60–70%)}}.",
+    "question": "In {{c1::Cannabis sativa}} (active principle:<br>1. {{c2::THC}}), potency order is: Bhang (dried leaves &lt;15%) &lt<br>2. Ganja (female flower 15–25%) &lt<br>3. Charas/Hashish (25–40%) &lt<br>4. {{c3::Hash oil (60–70%)}}",
     "answer": "<b>Chronic Cannabis Syndromes (AIR):</b> Amotivational syndrome, Hashish insanity, Run amok (homicidal impulse — not liable under 22 BNS), Koro phenomenon, Flashback phenomenon.<div class=\"card-img-wrapper\"><br><img src=\"fmt_cannabis.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3930,7 +3930,7 @@
   },
   {
     "id": "forensic_1795765967767",
-    "question": "In {{c1::Body Packer Syndrome}} (swallowed cocaine/heroin packets seen on abdominal X-ray): if packs are intact/asymptomatic → {{c2::whole bowel irrigation with PEG}}; if ruptured (cocaine) → acute sympathomimetic toxicity (antidote: {{c3::Amyl nitrite}}).",
+    "question": "In {{c1::Body Packer Syndrome}} (swallowed cocaine/heroin packets seen on abdominal X-ray):<br>1. if packs are intact/asymptomatic → {{c2::whole bowel irrigation with PEG}}<br>2. if ruptured (cocaine) → acute sympathomimetic toxicity (antidote: {{c3::Amyl nitrite}})",
     "answer": "<b>Chronic Cocaine Triad:</b> Black staining of tongue/teeth, Nasal septal perforation, Peripheral gangrene. Tactile hallucinations = <b>Magnan's syndrome (cocaine bugs / formication)</b>.<div class=\"card-img-wrapper\"><br><img src=\"fmt_body_packer_xray.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3959,7 +3959,7 @@
   },
   {
     "id": "forensic_1795765967769",
-    "question": "Ethanol compartment ratios: Blood : Urine = {{c1::1 : 1.3}}; Blood : CSF = {{c2::1 : 1.1}}; Blood : Vitreous = {{c3::1 : 1.2}}; Blood : Alveolar air = {{c4::1 : 2100}} (used in breath analyzers).",
+    "question": "Ethanol compartment ratios:<br>1. Blood : Urine = {{c1::1 : 1.3}}<br>2. Blood : CSF = {{c2::1 : 1.1}}<br>3. Blood : Vitreous = {{c3::1 : 1.2}}<br>4. Blood : Alveolar air = {{c4::1 : 2100}} (used in breath analyzers)",
     "answer": "<b>Withdrawal Syndromes:</b> 6–12h = Abstinence/Tremors; 12–24h = Hallucinosis; 24–48h = Rum fits; 2–5d = Delirium tremens (not criminally liable under 22 BNS).",
     "explanation": "",
     "clinical_pearl": "",
@@ -4001,7 +4001,7 @@
   },
   {
     "id": "forensic_1795765967772",
-    "question": "{{c1::Strychnos nux vomica (Kuchila)}} blocks postsynaptic {{c2::glycine}} at spinal anterior horn cells, causing {{c3::opisthotonus}} (most common backward arch), {{c4::risus sardonicus}}, early rigor mortis, postmortem caloricity, and delayed putrefaction.",
+    "question": "{{c1::Strychnos nux vomica (Kuchila)}} blocks postsynaptic {{c2::glycine}} at spinal anterior horn cells, causing {{c3::opisthotonus}} (most common backward arch), {{c4::risus sardonicus}}, early rigor mortis, <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> caloricity, and delayed putrefaction.",
     "answer": "<b>Fatal Dose:</b> Even 1 crushed seed is fatal (whole seeds pass unabsorbed). Consciousness remains clear until death.<div class=\"card-img-wrapper\"><br><img src=\"fmt_strychnine_posture.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4030,7 +4030,7 @@
   },
   {
     "id": "forensic_1795765967774",
-    "question": "Cardiac poisons (Mnemonic {{c1::Car DONA}}: Digitalis, Oleander, Nicotine, Aconite): {{c2::Aconite (Mitha zaher / Monk's hood)}} has its highest toxicity in the {{c3::root}} and causes perioral paresthesia, arrhythmias, and {{c4::Hippus}} (alternating pupil constriction/dilation).",
+    "question": "Cardiac poisons (Mnemonic {{c1::Car DONA}}: Digitalis, Oleander, Nicotine, Aconite): {{c2::Aconite (Mitha zaher / Monk's hood)}} has its highest toxicity in the {{c3::root}} and causes:<br>1. perioral paresthesia<br>2. arrhythmias<br>3. {{c4::Hippus}} (alternating pupil constriction/dilation)",
     "answer": "<b>Other Cardiotoxic Plants:</b> Pink oleander (Nerium odorum), Yellow oleander (Cerbera thevetia), Suicide tree (Cerbera odollam — confused with mango), Foxglove (Digitalis — Rx: Digibind).<div class=\"card-img-wrapper\"><br><img src=\"fmt_aconite_plant.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4073,7 +4073,7 @@
   },
   {
     "id": "forensic_1795765967777",
-    "question": "At {{c1::40–50% COHb}}, CO poisoning causes confusion, ataxia, motor incoordination (mimicking drunkenness), and cherry-red skin; {{c2::50–70%}} causes coma; {{c3::&gt; 80%}} causes rapid respiratory arrest.",
+    "question": "1. At {{c1::40–50% COHb}}, CO poisoning causes confusion, ataxia, motor incoordination (mimicking drunkenness), and cherry-red skin<br>2. {{c2::50–70%}} causes coma<br>3. {{c3::&gt; 80%}} causes rapid respiratory arrest",
     "answer": "<b>Myoglobin Binding:</b> Causes rebound toxicity after initial recovery.<div class=\"card-img-wrapper\"><br><img src=\"fmt_co_cherry_red.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4188,7 +4188,7 @@
   },
   {
     "id": "forensic_1795765967785",
-    "question": "{{c1::Spanish fly (Cantharides)}} contains {{c2::cantharidin}}, is used in powdered form as an aphrodisiac, and causes local blistering, hematuria, {{c3::nephrotoxicity}}, and {{c4::priapism}}.",
+    "question": "{{c1::Spanish fly (Cantharides)}} contains {{c2::cantharidin}}, is used in powdered form as an aphrodisiac, and causes:<br>1. local blistering<br>2. hematuria<br>3. {{c3::nephrotoxicity}}<br>4. {{c4::priapism}}",
     "answer": "<b>Management:</b> Avoid oily demulcents (increase cantharidin absorption).<div class=\"card-img-wrapper\"><br><img src=\"fmt_spanish_fly.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4201,7 +4201,7 @@
   },
   {
     "id": "forensic_1795765967786",
-    "question": "{{c1::Organophosphorus (OP) poisoning}} causes irreversible AChE inhibition: Acute cholinergic crisis (&lt;24h: {{c2::DUMBELS}} muscarinic → Rx {{c3::Atropine}}; nicotinic → Rx {{c4::Oximes}}); {{c5::Intermediate syndrome (1–4 days)}}; {{c6::Delayed neuropathy (1–4 weeks)}}.",
+    "question": "{{c1::Organophosphorus (OP) poisoning}} causes irreversible AChE inhibition:<br>1. Acute cholinergic crisis (&lt;24h: {{c2::DUMBELS}} muscarinic → Rx {{c3::Atropine}}; nicotinic → Rx {{c4::Oximes}})<br>2. {{c5::Intermediate syndrome (1–4 days)}}<br>3. {{c6::Delayed neuropathy (1–4 weeks)}}",
     "answer": "<b>Labs:</b> RBC cholinesterase (most specific) vs Pseudocholinesterase (most sensitive). Stop atropine when airway secretions are dried and clear (atropinisation).",
     "explanation": "",
     "clinical_pearl": "",
@@ -4216,7 +4216,7 @@
   },
   {
     "id": "forensic_1795765967787",
-    "question": "Delusions: {{c1::Othello syndrome}} = infidelity of spouse; {{c2::De Clerambault syndrome (Erotomania)}} = superior person is in love with patient; {{c3::Capgras syndrome}} = double has replaced close relative; {{c4::Fregoli syndrome}} = familiar person disguises as strangers.",
+    "question": "Delusions:<br>1. {{c1::Othello syndrome}} = infidelity of spouse<br>2. {{c2::De Clerambault syndrome (Erotomania)}} = superior person is in love with patient<br>3. {{c3::Capgras syndrome}} = double has replaced close relative<br>4. {{c4::Fregoli syndrome}} = familiar person disguises as strangers",
     "answer": "<b>Nihilistic Delusion:</b> Patient believes they/world do not exist (seen in severe depression). <b>Grandeur / Persecution / Reference / Influence:</b> Common in schizophrenia.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4231,7 +4231,7 @@
   },
   {
     "id": "forensic_1795765967788",
-    "question": "{{c1::Hallucination}} is a false sense of perception {{c2::without external stimuli}} (e.g., tactile hallucination = {{c3::Magnan's syndrome}} in cocaine abuse), whereas {{c4::Illusion}} is a false interpretation of an existing external stimulus.",
+    "question": "• {{c1::Hallucination}} is a false sense of perception {{c2::without external stimuli}} (e.g., tactile hallucination = {{c3::Magnan's syndrome}} in cocaine abuse)<br>• <b>Whereas</b> {{c4::Illusion}} is a false interpretation of an existing external stimulus.",
     "answer": "<b>Hypochondriacal Delusion:</b> Medically fit person repeatedly visits hospital believing they have a serious illness.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4245,7 +4245,7 @@
   },
   {
     "id": "forensic_1795765967789",
-    "question": "Impulse disorders: {{c1::Kleptomania}} = stealing items of low value; {{c2::Pyromania}} = setting fires; {{c3::Trichotillomania}} = pulling own hair; {{c4::Dipsomania}} = irresistible drinking; {{c5::Oniomania}} = compulsive shopping.",
+    "question": "Impulse disorders:<br>1. {{c1::Kleptomania}} = stealing items of low value<br>2. {{c2::Pyromania}} = setting fires<br>3. {{c3::Trichotillomania}} = pulling own hair<br>4. {{c4::Dipsomania}} = irresistible drinking<br>5. {{c5::Oniomania}} = compulsive shopping",
     "answer": "<b>Phobias:</b> Acrophobia (heights), Agoraphobia (crowds/open spaces), Claustrophobia (closed spaces), Nyctophobia (darkness), Mysophobia (germs).",
     "explanation": "",
     "clinical_pearl": "",
@@ -4287,7 +4287,7 @@
   },
   {
     "id": "forensic_1795765967792",
-    "question": "Insanity legal tests: {{c1::Durham's rule}} = act is a product of mental disease/defect; {{c2::Curren's rule}} = lacked capacity to regulate conduct; {{c3::Irresistible impulse (New Hampshire doctrine)}} = knew nature of act but incapable of restraining self.",
+    "question": "Insanity legal tests:<br>1. {{c1::Durham's rule}} = act is a product of mental disease/defect<br>2. {{c2::Curren's rule}} = lacked capacity to regulate conduct<br>3. {{c3::Irresistible impulse (New Hampshire doctrine)}} = knew nature of act but incapable of restraining self",
     "answer": "<b>ALI (American Law Institute) Act:</b> Lacks adequate capacity to appreciate the criminality of the act.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4300,7 +4300,7 @@
   },
   {
     "id": "forensic_1795765967793",
-    "question": "Age &amp; intoxication criminal liability under BNS: {{c1::&lt; 7 years (20 BNS)}} = never liable; {{c2::7–12 years (21 BNS)}} = liable if mentally mature; {{c3::Insane (22 BNS)}} = not liable; {{c4::Involuntary drunkenness (23 BNS)}} = not liable; {{c5::Voluntary drunkenness (24 BNS)}} = liable.",
+    "question": "1. Age &amp<br>2. intoxication criminal liability under BNS: {{c1::&lt; 7 years (20 BNS)}} = never liable<br>3. {{c2::7–12 years (21 BNS)}} = liable if mentally mature<br>4. {{c3::Insane (22 BNS)}} = not liable<br>5. {{c4::Involuntary drunkenness (23 BNS)}} = not liable<br>6. {{c5::Voluntary drunkenness (24 BNS)}} = liable",
     "answer": "<b>Injury Definition (Section 2(14) BNS):</b> Any harm illegally caused to Body, Mind, Reputation, or Property.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4315,7 +4315,7 @@
   },
   {
     "id": "forensic_1795765967794",
-    "question": "Male offences against women under BNS: {{c1::74 BNS}} = Indecent assault (outraging modesty); {{c2::75 BNS}} = Sexual harassment; {{c3::76 BNS}} = Using force to disrobe; {{c4::77 BNS}} = Voyeurism; {{c5::78 BNS}} = Stalking; {{c6::80 BNS}} = Dowry death (&lt;7 yrs marriage).",
+    "question": "Male offences against women under BNS:<br>1. {{c1::74 BNS}} = Indecent assault (outraging modesty)<br>2. {{c2::75 BNS}} = Sexual harassment<br>3. {{c3::76 BNS}} = Using force to disrobe<br>4. {{c4::77 BNS}} = Voyeurism<br>5. {{c5::78 BNS}} = Stalking<br>6. {{c6::80 BNS}} = Dowry death (&lt;7 yrs marriage)",
     "answer": "<b>Rape Victim Identity Protection:</b> Section <b>72 BNS</b> prohibits disclosure of rape victim's identity.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4329,7 +4329,7 @@
   },
   {
     "id": "forensic_1795765967795",
-    "question": "Key BNS Legal Sections: {{c1::100 BNS}} = Culpable homicide; {{c2::103 BNS}} = Murder; {{c3::106(1) BNS}} = Death due to medical negligence; {{c4::108 BNS}} = Abetment of suicide; {{c5::238 BNS}} = Disappearance of evidence; {{c6::124 BNS}} = Vitriolage (acid attack).",
+    "question": "Key BNS Legal Sections:<br>1. {{c1::100 BNS}} = Culpable homicide<br>2. {{c2::103 BNS}} = Murder<br>3. {{c3::106(1) BNS}} = Death due to medical negligence<br>4. {{c4::108 BNS}} = Abetment of suicide<br>5. {{c5::238 BNS}} = Disappearance of evidence<br>6. {{c6::124 BNS}} = Vitriolage (acid attack)",
     "answer": "<b>Infectious Spread:</b> 271 BNS = Negligent act spreading fatal infection; 272 BNS = Malignant/intentional act spreading fatal infection.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4344,7 +4344,7 @@
   },
   {
     "id": "forensic_1795765967796",
-    "question": "Hurt sections under BNS: {{c1::114 BNS}} = Definition of hurt; {{c2::115 BNS}} = Voluntarily causing hurt; {{c3::116 BNS}} = Definition of grievous hurt; {{c4::117 BNS}} = Voluntarily causing grievous hurt; {{c5::118(1)/(2) BNS}} = Hurt/grievous hurt with dangerous weapon.",
+    "question": "Hurt sections under BNS:<br>1. {{c1::114 BNS}} = Definition of hurt<br>2. {{c2::115 BNS}} = Voluntarily causing hurt<br>3. {{c3::116 BNS}} = Definition of grievous hurt<br>4. {{c4::117 BNS}} = Voluntarily causing grievous hurt<br>5. {{c5::118(1)/(2) BNS}} = Hurt/grievous hurt with dangerous weapon",
     "answer": "<b>Consent in Emergency:</b> Section <b>30 BNS</b> (emergency life-saving treatment without consent is protected).",
     "explanation": "",
     "clinical_pearl": "",
@@ -4357,7 +4357,7 @@
   },
   {
     "id": "forensic_1795765967797",
-    "question": "The 8 clauses of {{c1::Grievous Hurt (Section 116 BNS)}} include: Emasculation, Permanent privation of eye/ear/member/joint, Permanent disfiguration of head/face, Fracture/dislocation of bone/tooth, and hurt endangering life or causing disability for {{c2::15 days}}.",
+    "question": "The 8 clauses of {{c1::Grievous Hurt (Section 116 BNS)}} include:<br>1. Emasculation<br>2. Permanent privation of eye/ear/member/joint<br>3. Permanent disfiguration of head/face<br>4. Fracture/dislocation of bone/tooth<br>5. hurt endangering life or causing disability for {{c2::15 days}}",
     "answer": "<b>BNS Update Note:</b> Under old IPC 320 it was 20 days; under <b>116 BNS</b> it is <b>15 days</b>!",
     "explanation": "",
     "clinical_pearl": "",
@@ -4387,7 +4387,7 @@
   },
   {
     "id": "forensic_1795765967799",
-    "question": "Brainstem death criteria under THOA require: (1) Ruling out {{c1::reversible causes (hypothermia, electrolyte imbalance, poisoning)}}, (2) Confirming {{c2::irreversible coma}}, (3) {{c3::Absence of cranial reflexes}}, and (4) Positive {{c4::apnea test}}.",
+    "question": "Brainstem death criteria under THOA require: (1) Ruling out {{c1::reversible causes:<br>1. (hypothermia, electrolyte imbalance, poisoning)}}<br>2. (2) Confirming {{c2::irreversible coma}}<br>3. (3) {{c3::Absence of cranial reflexes}}<br>4. (4) Positive {{c4::apnea test}}",
     "answer": "<b>Violation Penalty:</b> Doctor involved in illegal organ trade faces <b>penal erasure</b> by State Medical Council.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4497,7 +4497,7 @@
   },
   {
     "id": "forensic_1795765967807",
-    "question": "[PYQ — INI-CET] An abrasion shows a heaped-up epithelial tag at one end. What does the epithelial tag indicate? {{c1::Tail end of the abrasion and direction of force}}.",
+    "question": "[PYQ — INI-CET] An abrasion shows a heaped-up <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">epithelial tag</mark> at one end. What does the <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">epithelial tag</mark> indicate? {{c1::Tail end of the abrasion and direction of force}}.",
     "answer": "<b>Aging (R³B³):</b> Raw (&lt;12h) → Reddish (&gt;12h) → Reddish-brown (2–3d) → Brown (4–5d) → Black (6–7d).<div class=\"card-img-wrapper\"><br><img src=\"fmt_abrasion_aging.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4551,7 +4551,7 @@
   },
   {
     "id": "forensic_1795765967811",
-    "question": "[PYQ — NEET PG] Multiple parallel superficial linear cuts on the volar aspect of the left wrist of a right-handed individual are known as {{c1::Hesitation (tentative) cuts, indicating suicide}}.",
+    "question": "[PYQ — NEET PG] Multiple <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">parallel</mark> superficial linear cuts on the volar aspect of the left wrist of a right-handed individual are known as {{c1::Hesitation (tentative) cuts, indicating suicide}}.",
     "answer": "<b>Contrast:</b> Deep cuts on palms/1st web space = Active defence cuts (homicide).<div class=\"card-img-wrapper\"><br><img src=\"fmt_hesitation_cuts.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4592,7 +4592,7 @@
   },
   {
     "id": "forensic_1795765967814",
-    "question": "[PYQ — NEET PG] Why does a stab wound oriented perpendicular to Langer's lines gape widely compared to one parallel to them? {{c1::Cut collagen fibers retract maximally when transected perpendicularly}}.",
+    "question": "[PYQ — NEET PG] Why does a stab wound oriented <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">perpendicular</mark> to Langer's lines gape widely compared to one <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">parallel</mark> to them? {{c1::Cut collagen fibers retract maximally when transected perpendicularly}}.",
     "answer": "<b>Langer's Lines:</b> Represent orientation of dermal collagen fibers.<div class=\"card-img-wrapper\"><br><img src=\"fmt_langer_lines.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4605,7 +4605,7 @@
   },
   {
     "id": "forensic_1795765967815",
-    "question": "[PYQ — NEET PG] A charred body recovered from a house fire exhibits flexion at elbows, knees, and hips ('boxer's / pugilistic attitude'). Does this prove antemortem burning? {{c1::No — it is a non-specific heat artefact from protein coagulation &gt; 65°C}}.",
+    "question": "[PYQ — NEET PG] A charred body recovered from a house fire exhibits flexion at elbows, knees, and hips ('boxer's / pugilistic attitude'). Does this prove <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> burning? {{c1::No — it is a non-specific heat artefact from protein coagulation &gt; 65°C}}.",
     "answer": "<b>Specific Signs of Antemortem Burns:</b> Soot in airway, ↑ COHb (&gt;10%), Crow feet sign, vital reaction in blister base.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pugilistic_attitude.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4701,7 +4701,7 @@
   },
   {
     "id": "forensic_1795765967822",
-    "question": "[PYQ — INI-CET] At autopsy, how do you differentiate Subdural Hemorrhage (SDH) from Subarachnoid Hemorrhage (SAH) by pouring water? {{c1::SDH clears/washes away after pouring water, whereas SAH remains intact}}.",
+    "question": "• [PYQ — INI-CET] At autopsy, how do you differentiate Subdural Hemorrhage (SDH) from Subarachnoid Hemorrhage (SAH) by pouring water? {{c1::SDH clears/washes away after pouring water<br>• <b>Whereas</b> SAH remains intact}}.",
     "answer": "<b>CT Appearance:</b> SDH = Crescentic (crosses sutures); EDH = Biconvex (respects sutures).<div class=\"card-img-wrapper\"><br><img src=\"fmt_sah_autopsy.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5047,7 +5047,7 @@
   },
   {
     "id": "forensic_1795765967848",
-    "question": "[PYQ — INI-CET] Postmortem caloricity (body remaining warm after death) is seen in all EXCEPT {{c1::severe burns}} (seen in heat stroke, pontine hemorrhage, septicemia, tetanus, and strychnine poisoning).",
+    "question": "[PYQ — INI-CET] <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">Postmortem</mark> caloricity (body remaining warm after death) is seen in all EXCEPT {{c1::severe burns}} (seen in heat stroke, pontine hemorrhage, septicemia, tetanus, and strychnine poisoning).",
     "answer": "<b>Mechanism:</b> Excessive antemortem heat generation or hypothalamic failure.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5060,7 +5060,7 @@
   },
   {
     "id": "forensic_1795765967849",
-    "question": "[PYQ — NEET PG] At what time after death does postmortem lividity (hypostasis) become fixed (blanching becomes negative)? {{c1::6–12 hours}}.",
+    "question": "[PYQ — NEET PG] At what time after death does <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> lividity (hypostasis) become fixed (blanching becomes negative)? {{c1::6–12 hours}}.",
     "answer": "<b>Timeline:</b> Onset 30 mins → Visible 1–4 hrs → Fixed 6–12 hrs.<div class=\"card-img-wrapper\"><br><img src=\"fmt_livor_blanching.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5155,7 +5155,7 @@
   },
   {
     "id": "forensic_1795765967856",
-    "question": "[PYQ — NEET PG] Which autopsy finding is considered the SUREST sign of antemortem hanging? {{c1::Dribbling of saliva from the angle of mouth opposite to the knot}}.",
+    "question": "[PYQ — NEET PG] Which autopsy finding is considered the SUREST sign of <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> hanging? {{c1::Dribbling of saliva from the angle of mouth opposite to the knot}}.",
     "answer": "<b>Other Antemortem Hanging Sign:</b> La facie sympathique (ipsilateral open eye + dilated pupil).<div class=\"card-img-wrapper\"><br><img src=\"fmt_hanging_saliva.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5687,7 +5687,7 @@
   },
   {
     "id": "forensic_1795765967894",
-    "question": "[PYQ — NEET PG] A man found dead in a closed garage with a running car engine has cherry-red postmortem lividity and bilateral symmetrical necrosis of the {{c1::lenticular nucleus (globus pallidus)}}. Toxin? {{c2::Carbon monoxide (CO)}}.",
+    "question": "[PYQ — NEET PG] A man found dead in a closed garage with a running car engine has cherry-red <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> lividity and bilateral symmetrical necrosis of the {{c1::lenticular nucleus (globus pallidus)}}. Toxin? {{c2::Carbon monoxide (CO)}}.",
     "answer": "<b>O₂ Affinity:</b> 210× higher than O₂; shifts ODC to the left.<div class=\"card-img-wrapper\"><br><img src=\"fmt_co_cherry_red.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5983,7 +5983,7 @@
   },
   {
     "id": "forensic_1795765967916",
-    "question": "[PYQ — INI-CET] Which instrument is used to measure postmortem body core temperature (algor mortis) at a crime scene? {{c1::Thanatometer (chemical thermometer)}}.",
+    "question": "[PYQ — INI-CET] Which instrument is used to measure <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> body core temperature (algor mortis) at a crime scene? {{c1::Thanatometer (chemical thermometer)}}.",
     "answer": "<b>Preferred Site:</b> Rectum (except in suspected sodomy cases).",
     "explanation": "",
     "clinical_pearl": "",
@@ -5996,7 +5996,7 @@
   },
   {
     "id": "forensic_1795765967917",
-    "question": "[PYQ — NEET PG] What color of postmortem hypostasis is seen in Cyanide vs Hydrogen Sulfide vs Phosphorus poisoning? {{c1::Bright/Brick red (Cyanide); Bluish-green (H₂S); Brown (Phosphorus)}}.",
+    "question": "[PYQ — NEET PG] What color of <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> hypostasis is seen in Cyanide vs Hydrogen Sulfide vs Phosphorus poisoning? {{c1::Bright/Brick red (Cyanide); Bluish-green (H₂S); Brown (Phosphorus)}}.",
     "answer": "<b>Carbon Monoxide:</b> Cherry red; <b>Opium:</b> Black.<div class=\"card-img-wrapper\"><br><img src=\"fmt_contact_pallor.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -6009,7 +6009,7 @@
   },
   {
     "id": "forensic_1795765967918",
-    "question": "[PYQ — NEET PG] In putrefaction, postmortem blisters differ from antemortem blisters by containing {{c1::gas}} and having a {{c2::pale non-inflamed base}}.",
+    "question": "[PYQ — NEET PG] In putrefaction, <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> blisters differ from <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> blisters by containing {{c1::gas}} and having a {{c2::pale non-inflamed base}}.",
     "answer": "<b>Antemortem Blister:</b> Inflammatory fluid + reddish hyperemic base.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pm_blisters.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -6088,7 +6088,7 @@
   },
   {
     "id": "forensic_1795765967924",
-    "question": "[PYQ — NEET PG] Which gunshot residue (GSR) discharge CANNOT be wiped away with a wet cloth and is an antemortem phenomenon? {{c1::Tattooing / Peppering / Stippling (unburnt gunpowder)}}.",
+    "question": "[PYQ — NEET PG] Which gunshot residue (GSR) discharge CANNOT be wiped away with a wet cloth and is an <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> phenomenon? {{c1::Tattooing / Peppering / Stippling (unburnt gunpowder)}}.",
     "answer": "<b>Blackening (Smoke):</b> CAN be wiped away with a wet cloth.<div class=\"card-img-wrapper\"><br><img src=\"fmt_intermediate_rifle_shot.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -6128,7 +6128,7 @@
   },
   {
     "id": "forensic_1795765967927",
-    "question": "[PYQ — NEET PG] In hanging, when can a ligature mark appear TRANSVERSE instead of oblique? {{c1::Partial hanging (low point of suspension) or use of a slip knot with running noose}}.",
+    "question": "[PYQ — NEET PG] In hanging, when can a ligature mark appear TRANSVERSE instead of <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">oblique</mark>? {{c1::Partial hanging (low point of suspension) or use of a slip knot with running noose}}.",
     "answer": "<b>Typical Hanging Mark:</b> Oblique, incomplete, above thyroid cartilage.<div class=\"card-img-wrapper\"><br><img src=\"fmt_hanging_parchment.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -6233,7 +6233,7 @@
   },
   {
     "id": "forensic_1795765967935",
-    "question": "[PYQ — INI-CET] Which sign in drowning is due to contraction of arrector pili muscles in cold water and has NO value in differentiating antemortem vs postmortem drowning? {{c1::Cutis anserina (goose skin)}}.",
+    "question": "[PYQ — INI-CET] Which sign in drowning is due to contraction of arrector pili muscles in cold water and has NO value in differentiating <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">antemortem</mark> vs <mark class=\"px-1 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold\">postmortem</mark> drowning? {{c1::Cutis anserina (goose skin)}}.",
     "answer": "<b>Surest Antemortem Sign:</b> Cadaveric spasm (grass/weeds in hand).<div class=\"card-img-wrapper\"><br><img src=\"fmt_cutis_anserina.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -6839,7 +6839,7 @@
   },
   {
     "id": "forensic_1795765967979",
-    "question": "[PYQ — NEET PG] Which poison causes 'Itai-itai (Ouch-ouch) disease' characterized by yellow rings on teeth, osteomalacia, and pathological bone fractures? {{c1::Cadmium}}.",
+    "question": "[PYQ — NEET PG] Which poison causes:<br>1. 'Itai-itai (Ouch-ouch) disease' characterized by yellow rings on teeth<br>2. osteomalacia<br>3. pathological bone fractures? {{c1::Cadmium}}",
     "answer": "<b>Mechanism:</b> Cadmium replaces Ca²⁺ in bone matrix.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6965,7 +6965,7 @@
   },
   {
     "id": "forensic_1795765967988",
-    "question": "[PYQ — NEET PG] Which specific test differentiates Pink Oleander vs Yellow Oleander vs Digitalis toxicity management? All are cardiac glycosides; {{c1::Digibind (Digoxin-specific Fab)}} is the specific antidote for Digitalis (and cross-reacts with oleander glycosides).",
+    "question": "[PYQ — NEET PG] Which specific test differentiates Pink Oleander vs Yellow Oleander vs Digitalis toxicity management?<br>1. All are cardiac glycosides<br>2. {{c1::Digibind (Digoxin-specific Fab)}} is the specific antidote for Digitalis (and cross-reacts with oleander glycosides)",
     "answer": "<b>Mnemonic Car DONA:</b> Digitalis, Oleander, Nicotine, Aconite.<div class=\"card-img-wrapper\"><br><img src=\"fmt_pink_oleander.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",

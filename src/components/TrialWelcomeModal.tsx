@@ -42,7 +42,7 @@ export function TrialWelcomeModal({ isOpen, onClose }: TrialWelcomeModalProps) {
         </div>
 
         <div className="text-[11px] text-center text-slate-400 bg-sky-950/30 border border-sky-800/30 p-2.5 rounded-lg mb-2">
-          After 7 days, continue for <span className="text-sky-300 font-semibold">₹50/mo</span>, <span className="text-sky-300 font-semibold">₹500/yr</span>, or <span className="text-emerald-300 font-semibold">₹1,500 lifetime</span>. No automatic charges.
+          After 7 days, continue for <span className="text-sky-300 font-semibold">₹99/mo</span>, <span className="text-sky-300 font-semibold">₹799/yr</span>, or <span className="text-emerald-300 font-semibold">₹1,499 lifetime</span>. No automatic charges.
         </div>
 
         <DialogFooter className="mt-2">

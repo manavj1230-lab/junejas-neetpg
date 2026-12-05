@@ -41,7 +41,8 @@ import {
   ShieldCheck,
   GraduationCap,
   Sun,
-  Moon
+  Moon,
+  Star
 } from 'lucide-react';
 
 // Brand-new users start with 0 active decks and choose subjects in Browse Decks
@@ -64,6 +65,9 @@ export default function Home() {
 
   // Card Progress State (FSRS tracking)
   const [cardProgressMap, setCardProgressMap] = useState<Record<string, UserCardProgress>>({});
+
+  // Starred Question IDs (separate Starred deck with independent FSRS progress)
+  const [starredCardIds, setStarredCardIds] = useState<string[]>([]);
 
   // Active Studying Mode
   const [isStudying, setIsStudying] = useState(false);
@@ -181,6 +185,16 @@ export default function Home() {
         setCardProgressMap(JSON.parse(savedProgress));
       } catch (e) {
         // use default
+      }
+    }
+
+    const savedStarred = localStorage.getItem('rootprep_starred_cards');
+    if (savedStarred) {
+      try {
+        const parsed = JSON.parse(savedStarred);
+        if (Array.isArray(parsed)) setStarredCardIds(parsed);
+      } catch (e) {
+        // ignore
       }
     }
 
@@ -314,12 +328,42 @@ export default function Home() {
     });
   };
 
-  // Compile active flashcards capped by daily New/Review limits (supports parent decks & :: sub-decks)
+  const starredCards: Flashcard[] = useMemo(() => {
+    if (starredCardIds.length === 0) return [];
+    const starredSet = new Set(starredCardIds);
+    const out: Flashcard[] = [];
+    Object.values(REAL_DECKS).forEach((deck) => {
+      deck.cards.forEach((c) => {
+        if (starredSet.has(c.id)) out.push(c);
+      });
+    });
+    return out;
+  }, [starredCardIds]);
+
+  const toggleStarCard = (cardId: string) => {
+    setStarredCardIds((prev) => {
+      const next = prev.includes(cardId)
+        ? prev.filter((id) => id !== cardId)
+        : [...prev, cardId];
+      try {
+        localStorage.setItem('rootprep_starred_cards', JSON.stringify(next));
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  };
+
+  // Compile active flashcards capped by daily New/Review limits (supports parent decks, :: sub-decks, and deck-starred)
   const activeStudyQueue: StudyItem[] = useMemo(() => {
     if (!user) return [];
     const queue: StudyItem[] = [];
 
-    const appendCappedCards = (parentDeckId: string, cards: Flashcard[]) => {
+    const appendCappedCards = (
+      parentDeckId: string,
+      cards: Flashcard[],
+      progressKeyPrefix = ''
+    ) => {
       const { remainingNew, remainingReviews } = getRemainingDailyQuota(
         parentDeckId,
         deckLimits,
@@ -335,7 +379,8 @@ export default function Home() {
       const nowMs = Date.now();
       const learnAheadMs = nowMs + 20 * 60 * 1000;
       for (const card of cards) {
-        const prog = cardProgressMap[card.id] || getInitialCardProgress(user.id, card.id);
+        const progKey = `${progressKeyPrefix}${card.id}`;
+        const prog = cardProgressMap[progKey] || getInitialCardProgress(user.id, progKey);
         if (prog.state === 1 || prog.state === 3) {
           // Include intraday Learning/Relearning cards within Anki's 20m learn-ahead window
           if (new Date(prog.due).getTime() <= learnAheadMs) {
@@ -376,7 +421,11 @@ export default function Home() {
       queue.push(...learnItems, ...spaceSiblings(dueItems), ...spaceSiblings(newItems));
     };
 
-    if (studyFilterDeckId) {
+    if (studyFilterDeckId === 'deck-starred') {
+      if (starredCards.length > 0) {
+        appendCappedCards('deck-starred', starredCards, 'starred::');
+      }
+    } else if (studyFilterDeckId) {
       const { parentDeck, cards } = resolveDeckOrSubDeck(studyFilterDeckId);
       if (parentDeck && cards.length > 0) {
         appendCappedCards(parentDeck.id, cards);
@@ -395,7 +444,7 @@ export default function Home() {
     }
 
     return queue;
-  }, [selectedDeckIds, cardProgressMap, user, studyFilterDeckId, deckLimits, dailyActivity, isLocked, isOrthopedicsUnlocked]);
+  }, [selectedDeckIds, starredCards, cardProgressMap, user, studyFilterDeckId, deckLimits, dailyActivity, isLocked, isOrthopedicsUnlocked]);
 
   // Launch deck study from Anki table or Browse Decks (Orthopedics & Dermatology remain silently free for 180 days)
   const handleLaunchDeckStudy = (deckId: string) => {
@@ -637,12 +686,15 @@ export default function Home() {
     const prevProg = cardProgressMap[cardId];
     const prevState = prevProg ? prevProg.state : 0;
 
-    // 1. Find parent deck for this card
+    // 1. Find parent deck for this card (Starred deck uses 'starred::' prefix with its own FSRS quota)
+    const isStarredReview = cardId.startsWith('starred::');
     let parentDeck: RealDeckInfo | null = null;
-    for (const d of Object.values(REAL_DECKS)) {
-      if (d.cards.some((c) => c.id === cardId)) {
-        parentDeck = d;
-        break;
+    if (!isStarredReview) {
+      for (const d of Object.values(REAL_DECKS)) {
+        if (d.cards.some((c) => c.id === cardId)) {
+          parentDeck = d;
+          break;
+        }
       }
     }
 
@@ -665,18 +717,21 @@ export default function Home() {
 
     // 4. Update daily New/Review counts per deck
     const todayKey = getTodayDateKey();
-    if (parentDeck) {
+    const activityDeckId = isStarredReview ? 'deck-starred' : parentDeck?.id;
+    if (activityDeckId) {
       const nextByDeck = { ...(dailyActivity.date === todayKey ? dailyActivity.byDeck : {}) };
-      const cur = nextByDeck[parentDeck.id] || { newStudied: 0, reviewsStudied: 0 };
+      const cur = nextByDeck[activityDeckId] || { newStudied: 0, reviewsStudied: 0 };
       if (prevState === 0) {
-        nextByDeck[parentDeck.id] = { ...cur, newStudied: cur.newStudied + 1 };
+        nextByDeck[activityDeckId] = { ...cur, newStudied: cur.newStudied + 1 };
       } else if (prevState === 2) {
-        nextByDeck[parentDeck.id] = { ...cur, reviewsStudied: cur.reviewsStudied + 1 };
+        nextByDeck[activityDeckId] = { ...cur, reviewsStudied: cur.reviewsStudied + 1 };
       }
       const nextDailyActivity: DailyActivityStore = { date: todayKey, byDeck: nextByDeck };
       setDailyActivity(nextDailyActivity);
       localStorage.setItem('neetpg_daily_deck_activity', JSON.stringify(nextDailyActivity));
+    }
 
+    if (parentDeck) {
       // 5. Check 20% milestone crossing (mature cards only)
       let afterCount = 0;
       parentDeck.cards.forEach((c) => {
@@ -856,6 +911,8 @@ export default function Home() {
             queue={activeStudyQueue}
             onReviewCard={handleReviewCard}
             onUndoCard={handleUndoCard}
+            starredCardIds={starredCardIds}
+            onToggleStar={toggleStarCard}
             onExit={() => {
               setIsStudying(false);
               setStudyFilterDeckId(null);
@@ -965,16 +1022,16 @@ export default function Home() {
               </button>
             </div>
 
-            {/* 1. Study Streak & Activity Heatmap Card (300 Goal, New Cards Toggle & Trend Graph) */}
+            {/* 1. Daily "Cards Reviewed" Summary Card */}
+            <DailyCardsSummaryCard data={selectedDaySummary} />
+
+            {/* 2. Study Streak & Activity Heatmap Card (300 Goal, New Cards Toggle & Trend Graph) */}
             <StudyStreakHeatmap
               todayReviewedCount={studiedTodayCount}
               todayNewCount={studiedTodayNewCount}
               onSelectDay={setSelectedDaySummary}
               selectedDateStr={selectedDaySummary.dateStr}
             />
-
-            {/* 2. Daily "Cards Reviewed" Summary Card */}
-            <DailyCardsSummaryCard data={selectedDaySummary} />
 
             {/* 3. Active Decks in Queue */}
             <Card className="rounded-3xl border-slate-200/80 dark:border-[#2a3241] bg-white dark:bg-[#181e28] text-[#111827] dark:text-[#eef2f6] shadow-[0_2px_12px_rgba(15,23,42,0.04)] dark:shadow-none">
@@ -997,7 +1054,29 @@ export default function Home() {
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-2.5 pt-0">
-                {selectedDeckIds.length === 0 ? (
+                {starredCards.length > 0 && (
+                  <div className="flex items-center justify-between p-3 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-yellow-400/40 hover:border-yellow-400/70 transition-colors">
+                    <div className="flex items-center gap-2.5">
+                      <div className="w-8 h-8 rounded-xl bg-black border border-yellow-400/60 flex items-center justify-center shrink-0">
+                        <Star className="w-4 h-4 text-yellow-400 fill-yellow-400" />
+                      </div>
+                      <div>
+                        <div className="text-xs font-bold text-[#111827] dark:text-[#eef2f6]">Starred Questions</div>
+                        <div className="text-[10px] text-slate-500 dark:text-slate-400">{starredCards.length} Starred • Separate FSRS</div>
+                      </div>
+                    </div>
+                    <Button
+                      variant="ghost"
+                      size="sm"
+                      onClick={() => handleLaunchDeckStudy('deck-starred')}
+                      className="text-xs bg-black text-yellow-400 hover:bg-slate-900 hover:text-yellow-300 border border-yellow-400/50 rounded-full h-7 px-3 font-semibold"
+                    >
+                      Study →
+                    </Button>
+                  </div>
+                )}
+
+                {selectedDeckIds.length === 0 && starredCards.length === 0 ? (
                   <div className="p-4 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-dashed border-slate-300 dark:border-[#2a3241] text-center">
                     <p className="text-xs text-slate-500 dark:text-slate-400">No topic decks active in your queue.</p>
                     <Button
@@ -1075,6 +1154,7 @@ export default function Home() {
         {activeTab === 'study' && (
           <AnkiDeckTable
             selectedDeckIds={selectedDeckIds}
+            starredCards={starredCards}
             onSelectDeck={handleLaunchDeckStudy}
             onBrowseDecks={() => setActiveTab('browse')}
             cardProgressMap={cardProgressMap}

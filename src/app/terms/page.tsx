@@ -41,7 +41,7 @@ export default function TermsPage() {
           <section className="space-y-1.5">
             <h2 className="text-base font-bold text-white">3. Pricing &amp; Trial</h2>
             <p>
-              New accounts receive a full 15-day free trial. Continued access after the trial requires selecting a paid plan (₹50/month, ₹500/year, or ₹1,500 lifetime). For any questions, contact{' '}
+              New accounts receive a full 7-day free trial. Continued access after the trial requires selecting a paid plan (₹99/month, ₹799/year, or ₹1,499 lifetime). For any questions, contact{' '}
               <a href="mailto:gurmeharjuneja@yahoo.com" className="text-sky-400 underline">
                 gurmeharjuneja@yahoo.com
               </a>

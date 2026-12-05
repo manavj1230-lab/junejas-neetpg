@@ -48,6 +48,160 @@ export function hasGenuinePearl(clinicalPearl?: string, explanation?: string): b
   return hasRealPearl || expClean.length > 0;
 }
 
+const QUESTION_KEY_PHRASES = [
+  // Forensic & Trauma discriminators
+  'without breaching the dermis',
+  'tangential friction',
+  'tangential shearing force',
+  'tangential force',
+  'sustained perpendicular force',
+  'momentary perpendicular impact',
+  'broad rough surface',
+  'no vital reaction',
+  'vital reaction',
+  'parchment-like',
+  'antemortem',
+  'postmortem',
+  // Exam / Question cue words & negatives
+  'most common cause',
+  'most common site',
+  'most common',
+  'least common',
+  'gold standard',
+  'drug of choice',
+  'treatment of choice',
+  'investigation of choice',
+  'best initial',
+  'first-line',
+  'contraindicated',
+  'pathognomonic',
+  'hallmark',
+  'rate-limiting',
+  'committed step',
+  'except',
+  'incorrect',
+  // Key directional, anatomical, mechanism & inheritance discriminators
+  'anterior cranial fossa',
+  'middle cranial fossa',
+  'posterior cranial fossa',
+  'non-specific',
+  'no memory',
+  'perpendicular',
+  'parallel',
+  'oblique',
+  'ipsilateral',
+  'contralateral',
+  'irreversible',
+  'autosomal dominant',
+  'autosomal recessive',
+  'x-linked recessive',
+  'x-linked dominant',
+  'non-caseating',
+  'caseating',
+];
+
+const QUESTION_PHRASE_RE = new RegExp(
+  `\\b(${QUESTION_KEY_PHRASES.map((p) => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`,
+  'gi'
+);
+
+// Fallback high-yield medical phrases used ONLY when Pass 1 finds 0 matches (capped at 2)
+// Captures up to 2 preceding modifier words + the core medical noun, then strips leading stopwords
+const FALLBACK_MEDICAL_RE =
+  /\b(?:[A-Za-z][A-Za-z0-9'-]*\s+){0,2}(?:bruise|abrasion|contusion|laceration|wound|fracture|dislocation|syndrome|triad|sign|lesion|ecchymosis|hemorrhage|deficiency|toxicity|antidote|receptor|inhibitor|blocker|agonist|antagonist|carcinoma|sarcoma|lymphoma|nerve|artery|plexus|muscle|ligament|tendon|reflex|toxin|vaccine|culture|agar|fossa|Ig[GMAED]|MHC|APC|TCR)\b/gi;
+
+const LEADING_STOPWORDS_RE =
+  /^(?:(?:a|an|the|of|in|on|at|to|for|by|with|from|and|or|is|are|was|were|be|as|into|via|due|seen|caused|produced|classic|classically|using|such)\s+)+/i;
+
+const MAX_QUESTION_HIGHLIGHTS = 3;
+
+function highlightQuestionKeyTerms(html: string): string {
+  // Never touch cloze tokens, existing <mark>...</mark>, HTML tags, or $...$ LaTeX math
+  const protectedRe =
+    /(\{\{?c\d+::[\s\S]*?\}\}?|<mark\b[^>]*>[\s\S]*?<\/mark>|<[^>]+>|\$[^$]+\$)/gi;
+  const underlineMark = (text: string) =>
+    `<mark class="bg-transparent underline decoration-amber-400/80 decoration-2 underline-offset-4 text-amber-200 font-semibold">${text}</mark>`;
+  let count = 0;
+
+  const pass1 = html
+    .split(protectedRe)
+    .map((part) => {
+      if (!part || count >= MAX_QUESTION_HIGHLIGHTS) return part;
+      if (part.startsWith('{') || part.startsWith('<') || part.startsWith('$')) {
+        return part;
+      }
+      return part.replace(QUESTION_PHRASE_RE, (match) => {
+        if (count >= MAX_QUESTION_HIGHLIGHTS) return match;
+        count++;
+        return underlineMark(match);
+      });
+    })
+    .join('');
+
+  if (count > 0) return pass1;
+
+  // Fallback: underline 1-2 complete medical noun phrases if Pass 1 had 0 matches
+  return pass1
+    .split(protectedRe)
+    .map((part) => {
+      if (!part || count >= 2) return part;
+      if (part.startsWith('{') || part.startsWith('<') || part.startsWith('$')) {
+        return part;
+      }
+      return part.replace(FALLBACK_MEDICAL_RE, (match) => {
+        if (count >= 2) return match;
+        const cleaned = match.replace(LEADING_STOPWORDS_RE, '');
+        const lead = match.slice(0, match.length - cleaned.length);
+        if (!cleaned.trim()) return match;
+        count++;
+        return `${lead}${underlineMark(cleaned)}`;
+      });
+    })
+    .join('');
+}
+
+/**
+ * Keeps long cloze questions concise (<= 3 lines) by focusing on the subject header + active cloze clause,
+ * ensuring the [...] blank is always visible without reading a 6-line paragraph.
+ */
+function focusLongClozeQuestion(raw: string, maxChars = 185): string {
+  const plain = raw.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  if (plain.length <= maxChars) return raw;
+  const clozeMarkerRe = /\{\{?c\d+::/i;
+  if (!clozeMarkerRe.test(raw)) return raw;
+
+  // Preserve any trailing image/wrapper tags
+  const imgIdx = raw.search(/<div\b|<img\b/i);
+  const prose = imgIdx === -1 ? raw : raw.slice(0, imgIdx);
+  const tail = imgIdx === -1 ? '' : raw.slice(imgIdx);
+
+  // Split by semicolons or <br> pointers first, then sentences
+  const segments = prose
+    .split(/(?:<br\s*\/?>|;\s+)/i)
+    .map((s) => s.trim())
+    .filter(Boolean);
+
+  if (segments.length <= 1) return raw;
+
+  const targetIdx = segments.findIndex((s) => clozeMarkerRe.test(s));
+  if (targetIdx === -1) return raw;
+
+  // Keep optional "Title:" prefix from segment 0 if target is in a later segment
+  const firstColon = segments[0].match(/^([^:]{3,45}:)\s*/);
+  const headerPrefix = targetIdx > 0 && firstColon ? `${firstColon[1]} ` : '';
+  const targetSeg = segments[targetIdx];
+
+  // Include 1 adjacent segment only if combined length stays short (<= 170 chars)
+  let focused = `${headerPrefix}${targetSeg}`;
+  if (targetIdx > 0 && headerPrefix && focused.length < 130 && targetIdx === 1 && segments[0].length < 90) {
+    focused = `${segments[0]}; ${targetSeg}`;
+  } else if (targetIdx + 1 < segments.length && focused.length + segments[targetIdx + 1].length < 165) {
+    focused = `${focused}; ${segments[targetIdx + 1]}`;
+  }
+
+  return `${focused}${tail}`;
+}
+
 /**
  * Parses Anki card content:
  * 1. Cloze deletions: {{c1::target}} or {c1::target} or {{c1::target::hint}}
@@ -57,10 +211,16 @@ export function hasGenuinePearl(clinicalPearl?: string, explanation?: string): b
  *    - Supports filenames with spaces and adds onerror="this.remove()" so missing images never show broken icons.
  * 3. Strips external <a> links and OnlineMedEd widgets.
  */
-export function formatCardHtml(raw: string, isQuestion: boolean): string {
+export function formatCardHtml(
+  raw: string,
+  isQuestion: boolean,
+  highlightKeywords = false,
+  concise = false
+): string {
   if (!raw) return '';
 
-  let formatted = raw
+  let formatted = concise ? focusLongClozeQuestion(raw) : raw;
+  formatted = formatted
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '')
     .replace(/<(?:iframe|object|embed)\b[^>]*>[\s\S]*?<\/(?:iframe|object|embed)>/gi, '')
     .replace(/\s+on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '')
@@ -91,20 +251,21 @@ export function formatCardHtml(raw: string, isQuestion: boolean): string {
     }
   );
 
-  // 2. Parse clozes: {{c1::answer(::hint)?}} or {c1::answer(::hint)?}
+  // 2. Highlight key exam/discriminating words in question stem before cloze parsing
+  if (highlightKeywords) {
+    formatted = highlightQuestionKeyTerms(formatted);
+  }
+
+  // 3. Parse clozes in a single pass: {{c1::answer(::hint)?}} or {c1::answer(::hint)?}}?
+  const clozeRe = /\{\{c\d+::([\s\S]*?)(?:::[^}]*)?\}\}|\{c\d+::([\s\S]*?)(?:::[^}]*)?\}\}?/gi;
   if (isQuestion) {
-    formatted = formatted.replace(/\{\{c\d+::(.*?)(?:::.*?)?\}\}/gi, () => {
-      return `<span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-400 font-bold border border-sky-500/40 font-mono">[...]</span>`;
-    });
-    formatted = formatted.replace(/\{c\d+::(.*?)(?:::.*?)?\}/gi, () => {
+    formatted = formatted.replace(clozeRe, () => {
       return `<span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-400 font-bold border border-sky-500/40 font-mono">[...]</span>`;
     });
   } else {
     // Back side: reveal cloze inline in bold blue/sky matching real Anki
-    formatted = formatted.replace(/\{\{c\d+::(.*?)(?:::.*?)?\}\}/gi, (m, ans) => {
-      return `<span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300 font-bold border-b-2 border-sky-400">${ans}</span>`;
-    });
-    formatted = formatted.replace(/\{c\d+::(.*?)(?:::.*?)?\}/gi, (m, ans) => {
+    formatted = formatted.replace(clozeRe, (_m, dAns?: string, sAns?: string) => {
+      const ans = dAns ?? sAns ?? '';
       return `<span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300 font-bold border-b-2 border-sky-400">${ans}</span>`;
     });
   }
@@ -115,14 +276,18 @@ export function formatCardHtml(raw: string, isQuestion: boolean): string {
 export function FormattedCardContent({
   content,
   isQuestion = false,
+  highlightKeywords = false,
+  concise = false,
   className = '',
 }: {
   content: string;
   isQuestion?: boolean;
+  highlightKeywords?: boolean;
+  concise?: boolean;
   className?: string;
 }) {
   const [zoomSrc, setZoomSrc] = useState<string | null>(null);
-  const html = formatCardHtml(content, isQuestion);
+  const html = formatCardHtml(content, isQuestion, highlightKeywords, concise);
 
   const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
     const target = e.target as HTMLElement;

@@ -34,7 +34,7 @@ export default function RefundPage() {
           <section className="space-y-1.5">
             <h2 className="text-base font-bold text-white">2. No Refunds After Activation</h2>
             <p>
-              Because full evaluation access is provided upfront during the 7-day free trial, all digital subscription purchases (₹50/month, ₹500/year) and lifetime access purchases (₹1,500 one-time) are <strong>final and non-refundable</strong> once activated.
+              Because full evaluation access is provided upfront during the 7-day free trial, all digital subscription purchases (₹99/month, ₹799/year) and lifetime access purchases (₹1,499 one-time) are <strong>final and non-refundable</strong> once activated.
             </p>
           </section>
 
