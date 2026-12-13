@@ -15,7 +15,6 @@ import { AnkiDeckTable } from '@/components/AnkiDeckTable';
 import { StudyPlayer, StudyItem, UndoEntry } from '@/components/StudyPlayer';
 import { StudyStreakHeatmap } from '@/components/StudyStreakHeatmap';
 import { DailyCardsSummaryCard, DailySummaryData } from '@/components/DailyCardsSummaryCard';
-import { NeetPgMarksCard } from '@/components/NeetPgMarksCard';
 import { MilestoneCelebrationBanner, MilestoneEvent } from '@/components/MilestoneCelebrationBanner';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -1173,16 +1172,6 @@ export default function Home() {
             onToggleDeck={handleToggleDeck}
             onLaunchStudy={handleLaunchDeckStudy}
           />
-        )}
-
-        {/* 4. Right Tab: Marks (Dedicated 720 Scoring Dashboard & Milestones) */}
-        {activeTab === 'marks' && (
-          <main className="flex-1 p-4 space-y-4 animate-in fade-in duration-200">
-            <NeetPgMarksCard
-              cardProgressMap={cardProgressMap}
-              onStudySubject={handleLaunchDeckStudy}
-            />
-          </main>
         )}
 
         {/* Fixed Mobile Bottom Nav with 3 Tabs */}

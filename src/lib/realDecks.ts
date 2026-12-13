@@ -94,7 +94,7 @@ function formatRawCards(rawList: RawCardWithTags[], deckId: string): Flashcard[]
 interface TopicRule {
   slug: string;
   name: string;
-  match: (tagStr: string, textStr: string) => boolean;
+  match: (tagStr: string, textStr: string, raw?: RawCardWithTags) => boolean;
 }
 
 const SUBJECT_TOPIC_RULES: Record<string, TopicRule[]> = {
@@ -120,6 +120,7 @@ const SUBJECT_TOPIC_RULES: Record<string, TopicRule[]> = {
     { slug: 'mycology', name: 'Mycology', match: (t) => t.includes('mycology') || t.includes('fungi') },
   ],
   'deck-anatomy': [
+    { slug: 'image-occlusion', name: 'Image Occlusion', match: (t, _txt, raw) => Boolean(raw?.is_io) || t.includes('imageocclusion') },
     { slug: 'embryology', name: 'Embryology', match: (t) => t.includes('embryology') },
     { slug: 'histology', name: 'Histology', match: (t) => t.includes('histology') },
     { slug: 'upper-limb', name: 'Upper Limb', match: (t) => t.includes('upper_limb') },
@@ -205,7 +206,7 @@ function buildSubDecks(
 
     let matchedSlug = 'misc';
     for (const rule of rules) {
-      if (rule.match(tagStr, textStr)) {
+      if (rule.match(tagStr, textStr, raw)) {
         matchedSlug = rule.slug;
         break;
       }

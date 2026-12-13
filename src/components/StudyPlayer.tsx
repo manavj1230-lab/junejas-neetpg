@@ -19,7 +19,17 @@ import {
   Trophy,
   Undo2,
   Star,
+  Layers,
+  Highlighter,
+  StickyNote,
 } from 'lucide-react';
+import {
+  CardCustomizationsMap,
+  loadLocalCardCustomizations,
+  loadRemoteCardCustomizations,
+  mergeCardCustomizations,
+  saveCardCustomizations,
+} from '@/lib/cardCustomizations';
 import {
   FormattedCardContent,
   hasClozeSyntax,
@@ -65,7 +75,14 @@ export function StudyPlayer({
   const [sessionQueue, setSessionQueue] = useState<StudyItem[]>(() => queue);
   const initialQueueLenRef = React.useRef<number>(queue.length);
   const [isAnswerRevealed, setIsAnswerRevealed] = useState(false);
+  const [showMasksOnBack, setShowMasksOnBack] = useState(false);
   const [showFullQuestion, setShowFullQuestion] = useState(false);
+  const [cardCustomizations, setCardCustomizations] = useState<CardCustomizationsMap>({});
+  const [selectedText, setSelectedText] = useState('');
+  const [showHighlightBar, setShowHighlightBar] = useState(false);
+  const [highlightInput, setHighlightInput] = useState('');
+  const [showNoteEditor, setShowNoteEditor] = useState(false);
+  const [noteDraft, setNoteDraft] = useState('');
   const [stats, setStats] = useState({ again: 0, hard: 0, good: 0, easy: 0 });
   const [undoStack, setUndoStack] = useState<(UndoEntry & { prevQueue: StudyItem[] })[]>([]);
   const [cardZoom, setCardZoom] = useState<number>(100);
@@ -100,8 +117,99 @@ export function StudyPlayer({
   const isFinished = sessionQueue.length === 0;
 
   useEffect(() => {
+    const localMap = loadLocalCardCustomizations(user?.id);
+    setCardCustomizations(localMap);
+    if (user?.id && !user.id.startsWith('mock_')) {
+      loadRemoteCardCustomizations().then((remoteMap) => {
+        if (Object.keys(remoteMap).length > 0) {
+          const merged = mergeCardCustomizations(localMap, remoteMap);
+          setCardCustomizations(merged);
+          saveCardCustomizations(user.id, merged);
+        }
+      });
+    }
+  }, [user?.id]);
+
+  useEffect(() => {
     setShowFullQuestion(false);
+    setShowMasksOnBack(false);
+    setSelectedText('');
+    setShowHighlightBar(false);
+    setHighlightInput('');
+    setShowNoteEditor(false);
+    setNoteDraft('');
   }, [currentItem?.card.id]);
+
+  useEffect(() => {
+    if (!isAnswerRevealed) {
+      setShowMasksOnBack(false);
+    }
+  }, [isAnswerRevealed]);
+
+  const currentCustom = currentItem
+    ? cardCustomizations[currentItem.card.id] || { highlights: [], note: '' }
+    : { highlights: [], note: '' };
+
+  const captureCardSelection = () => {
+    if (typeof window === 'undefined') return;
+    const sel = window.getSelection()?.toString().replace(/\s+/g, ' ').trim() || '';
+    if (sel.length >= 2 && sel.length <= 120) {
+      setSelectedText(sel);
+    } else {
+      setSelectedText('');
+    }
+  };
+
+  const addUserHighlight = (phrase: string) => {
+    if (!currentItem) return;
+    const clean = phrase.replace(/\s+/g, ' ').trim();
+    if (clean.length < 2) return;
+    const cid = currentItem.card.id;
+    setCardCustomizations((prev) => {
+      const existing = prev[cid] || { highlights: [], note: '' };
+      if (existing.highlights.some((h) => h.toLowerCase() === clean.toLowerCase())) return prev;
+      const next: CardCustomizationsMap = {
+        ...prev,
+        [cid]: { ...existing, highlights: [...existing.highlights, clean] },
+      };
+      saveCardCustomizations(user?.id, next);
+      return next;
+    });
+    setSelectedText('');
+    setHighlightInput('');
+    if (typeof window !== 'undefined') window.getSelection()?.removeAllRanges();
+  };
+
+  const removeUserHighlight = (phrase: string) => {
+    if (!currentItem) return;
+    const cid = currentItem.card.id;
+    setCardCustomizations((prev) => {
+      const existing = prev[cid];
+      if (!existing) return prev;
+      const next: CardCustomizationsMap = {
+        ...prev,
+        [cid]: { ...existing, highlights: existing.highlights.filter((h) => h !== phrase) },
+      };
+      saveCardCustomizations(user?.id, next);
+      return next;
+    });
+  };
+
+  const saveUserNote = () => {
+    if (!currentItem) return;
+    const cid = currentItem.card.id;
+    const cleanNote = noteDraft.trim();
+    setCardCustomizations((prev) => {
+      const existing = prev[cid] || { highlights: [], note: '' };
+      const next: CardCustomizationsMap = {
+        ...prev,
+        [cid]: { ...existing, note: cleanNote },
+      };
+      saveCardCustomizations(user?.id, next);
+      return next;
+    });
+    setShowNoteEditor(false);
+  };
 
   // Calculate current card's SM-2 intervals dynamically for the 4 buttons
   const intervals = useMemo(() => {
@@ -461,17 +569,22 @@ export function StudyPlayer({
       {/* Tap-to-Flip Card Container (Clicking anywhere reveals answer) */}
       <div
         onClick={() => {
+          if (typeof window !== 'undefined' && window.getSelection()?.toString().trim()) {
+            return;
+          }
           if (!isAnswerRevealed) {
             setIsAnswerRevealed(true);
           }
         }}
-        className={`flex-1 p-4 pb-36 flex flex-col justify-start overflow-y-auto select-none ${
+        onMouseUp={captureCardSelection}
+        onTouchEnd={captureCardSelection}
+        className={`flex-1 p-4 pb-36 flex flex-col justify-start overflow-y-auto ${
           !isAnswerRevealed ? 'cursor-pointer active:opacity-95' : ''
         }`}
       >
         <div className="space-y-4" style={{ zoom: cardZoom / 100 }}>
           {/* Unified Single Card Face (True Anki Front/Back Flip) */}
-          <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 shadow-lg relative overflow-hidden">
+          <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 shadow-lg relative overflow-hidden select-text">
             {/* Faint Anti-Scraping Diagonal User Email/ID Watermark across card & diagrams */}
             <div className="absolute inset-0 select-none pointer-events-none opacity-[0.04] flex flex-wrap content-center justify-around rotate-[-25deg] scale-125 font-black text-[11px] text-slate-200 z-10">
               {Array.from({ length: 12 }).map((_, i) => (
@@ -497,25 +610,44 @@ export function StudyPlayer({
               <span className="text-[10px] font-mono text-slate-500">NEET PG PYQ</span>
             </div>
 
-            {/* Image Occlusion: Front shows QuestionImage, Back swaps cleanly to labeled AnswerImage */}
+            {/* Image Occlusion: Front shows QuestionImage, Back swaps cleanly to un-boxed AnswerImage (+ Anki Toggle Masks) */}
             {card.is_io ? (
-              <FormattedCardContent
-                content={isAnswerRevealed ? card.answer : card.question}
-                isQuestion={!isAnswerRevealed}
-                className="text-base font-medium text-slate-100"
-              />
+              <div>
+                <FormattedCardContent
+                  content={isAnswerRevealed && !showMasksOnBack ? card.answer : card.question}
+                  isQuestion={!isAnswerRevealed || showMasksOnBack}
+                  userHighlights={currentCustom.highlights}
+                  className="text-base font-medium text-slate-100"
+                />
+                {isAnswerRevealed && (
+                  <div className="mt-3 flex justify-center">
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        setShowMasksOnBack((prev) => !prev);
+                      }}
+                      className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-slate-800/90 hover:bg-slate-700 text-sky-300 border border-slate-700 transition-colors"
+                    >
+                      <Layers className="w-3.5 h-3.5" />
+                      <span>{showMasksOnBack ? 'Hide Masks (Show Answer)' : 'Toggle Masks'}</span>
+                    </button>
+                  </div>
+                )}
+              </div>
             ) : (
               <>
                 {/* Standard / Cloze: Front shows [...] blanks | Back reveals inline in exact same sentence */}
                 <FormattedCardContent
                   content={
-                    isAnswerRevealed && card.id.startsWith('ortho_xray_fx_')
+                    isAnswerRevealed && (card.id.startsWith('ortho_xray_fx_') || card.question.includes('anat_wiki_'))
                       ? card.question.replace(/<div class="card-img-wrapper">[\s\S]*?<\/div>/gi, '')
                       : card.question
                   }
                   isQuestion={!isAnswerRevealed}
                   highlightKeywords
                   concise={!showFullQuestion}
+                  userHighlights={currentCustom.highlights}
                   className="text-base font-medium text-slate-100"
                 />
                 {stripHtmlAndCloze(card.question).length > 185 && (
@@ -548,6 +680,7 @@ export function StudyPlayer({
                       <FormattedCardContent
                         content={card.answer}
                         isQuestion={false}
+                        userHighlights={currentCustom.highlights}
                         className="text-[15px] font-medium text-slate-200"
                       />
                     </div>
@@ -555,6 +688,164 @@ export function StudyPlayer({
                 })()}
               </>
             )}
+
+            {/* Personal Note Display (Back side so it never spoils Front, or badge on Front) */}
+            {currentCustom.note && isAnswerRevealed && !showNoteEditor && (
+              <div
+                onClick={(e) => e.stopPropagation()}
+                className="mt-4 p-3 rounded-xl bg-amber-500/10 border border-amber-400/40 text-amber-100"
+              >
+                <div className="flex items-center justify-between mb-1">
+                  <span className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-amber-300">
+                    <StickyNote className="w-3.5 h-3.5" />
+                    My Personal Note
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setNoteDraft(currentCustom.note);
+                      setShowNoteEditor(true);
+                    }}
+                    className="text-[11px] font-semibold text-amber-300 hover:text-amber-200"
+                  >
+                    Edit
+                  </button>
+                </div>
+                <p className="text-sm whitespace-pre-wrap leading-relaxed text-amber-50">
+                  {currentCustom.note}
+                </p>
+              </div>
+            )}
+
+            {/* Per-User Card Tools: Highlight Only (No Card Edit) & Plain-Text Note */}
+            <div
+              onClick={(e) => e.stopPropagation()}
+              className="mt-4 pt-3 border-t border-slate-800/90 flex flex-col gap-2 select-none"
+            >
+              <div className="flex flex-wrap items-center gap-2">
+                {selectedText ? (
+                  <button
+                    type="button"
+                    onClick={() => addUserHighlight(selectedText)}
+                    className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold bg-yellow-400 text-slate-950 hover:bg-yellow-300 transition-colors shadow"
+                  >
+                    <Highlighter className="w-3.5 h-3.5" />
+                    <span>
+                      Highlight &ldquo;
+                      {selectedText.length > 24 ? `${selectedText.slice(0, 24)}…` : selectedText}
+                      &rdquo;
+                    </span>
+                  </button>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => setShowHighlightBar((prev) => !prev)}
+                    className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors ${
+                      showHighlightBar || currentCustom.highlights.length > 0
+                        ? 'bg-yellow-500/15 border-yellow-400/50 text-yellow-300'
+                        : 'bg-slate-800/80 border-slate-700 text-slate-300 hover:text-white'
+                    }`}
+                  >
+                    <Highlighter className="w-3.5 h-3.5" />
+                    <span>
+                      Highlight{currentCustom.highlights.length > 0 ? ` (${currentCustom.highlights.length})` : ''}
+                    </span>
+                  </button>
+                )}
+
+                <button
+                  type="button"
+                  onClick={() => {
+                    setNoteDraft(currentCustom.note || '');
+                    setShowNoteEditor((prev) => !prev);
+                  }}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors ${
+                    currentCustom.note || showNoteEditor
+                      ? 'bg-amber-500/15 border-amber-400/50 text-amber-300'
+                      : 'bg-slate-800/80 border-slate-700 text-slate-300 hover:text-white'
+                  }`}
+                >
+                  <StickyNote className="w-3.5 h-3.5" />
+                  <span>{currentCustom.note ? 'Edit My Note' : '+ Add Text Note'}</span>
+                </button>
+              </div>
+
+              {showHighlightBar && (
+                <div className="p-2.5 rounded-xl bg-slate-950/80 border border-slate-800 space-y-2">
+                  <div className="flex gap-1.5">
+                    <input
+                      type="text"
+                      value={highlightInput}
+                      onChange={(e) => setHighlightInput(e.target.value)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter') {
+                          e.preventDefault();
+                          addUserHighlight(highlightInput);
+                        }
+                      }}
+                      placeholder="Select text above or type phrase to highlight..."
+                      className="flex-1 px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-yellow-400"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => addUserHighlight(highlightInput)}
+                      disabled={highlightInput.trim().length < 2}
+                      className="px-3 py-1.5 rounded-lg bg-yellow-400 text-slate-950 text-xs font-bold disabled:opacity-40"
+                    >
+                      Add
+                    </button>
+                  </div>
+                  {currentCustom.highlights.length > 0 && (
+                    <div className="flex flex-wrap gap-1.5">
+                      {currentCustom.highlights.map((h) => (
+                        <span
+                          key={h}
+                          className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-yellow-400/20 border border-yellow-400/40 text-[11px] text-yellow-200"
+                        >
+                          <span>{h}</span>
+                          <button
+                            type="button"
+                            onClick={() => removeUserHighlight(h)}
+                            className="text-yellow-300 hover:text-white font-bold ml-0.5"
+                            title="Remove highlight"
+                          >
+                            ×
+                          </button>
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {showNoteEditor && (
+                <div className="p-2.5 rounded-xl bg-slate-950/80 border border-slate-800 space-y-2">
+                  <textarea
+                    rows={3}
+                    value={noteDraft}
+                    onChange={(e) => setNoteDraft(e.target.value)}
+                    placeholder="Add your own plain-text note for this card (saved to your profile)..."
+                    className="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-xs text-slate-100 placeholder:text-slate-500 focus:outline-none focus:border-amber-400 resize-y"
+                  />
+                  <div className="flex justify-end gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setShowNoteEditor(false)}
+                      className="px-2.5 py-1 rounded-lg text-xs text-slate-400 hover:text-white"
+                    >
+                      Cancel
+                    </button>
+                    <button
+                      type="button"
+                      onClick={saveUserNote}
+                      className="px-3 py-1 rounded-lg bg-amber-400 text-slate-950 text-xs font-bold hover:bg-amber-300"
+                    >
+                      Save to Profile
+                    </button>
+                  </div>
+                </div>
+              )}
+            </div>
           </div>
 
           {/* Copyright-Free Visual Concept Card (Mnemonic Breakdown + Extracted OCR Notes) */}

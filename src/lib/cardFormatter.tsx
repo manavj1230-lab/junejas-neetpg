@@ -211,11 +211,34 @@ function focusLongClozeQuestion(raw: string, maxChars = 185): string {
  *    - Supports filenames with spaces and adds onerror="this.remove()" so missing images never show broken icons.
  * 3. Strips external <a> links and OnlineMedEd widgets.
  */
+function applyUserHighlights(html: string, highlights?: string[]): string {
+  if (!highlights || highlights.length === 0) return html;
+  const terms = [...new Set(highlights.map((h) => h.trim()).filter((h) => h.length >= 2))]
+    .sort((a, b) => b.length - a.length);
+  if (terms.length === 0) return html;
+
+  const escaped = terms.map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const termRe = new RegExp(`(${escaped.join('|')})`, 'gi');
+
+  // Split by HTML tags so we never alter tag attributes or src URLs
+  return html
+    .split(/(<[^>]+>)/g)
+    .map((part) => {
+      if (part.startsWith('<')) return part;
+      return part.replace(
+        termRe,
+        '<mark class="px-1 py-0.5 rounded bg-yellow-300/35 text-yellow-100 border-b-2 border-yellow-400 font-semibold">$1</mark>'
+      );
+    })
+    .join('');
+}
+
 export function formatCardHtml(
   raw: string,
   isQuestion: boolean,
   highlightKeywords = false,
-  concise = false
+  concise = false,
+  userHighlights?: string[]
 ): string {
   if (!raw) return '';
 
@@ -270,6 +293,10 @@ export function formatCardHtml(
     });
   }
 
+  if (userHighlights && userHighlights.length > 0) {
+    formatted = applyUserHighlights(formatted, userHighlights);
+  }
+
   return formatted;
 }
 
@@ -278,16 +305,18 @@ export function FormattedCardContent({
   isQuestion = false,
   highlightKeywords = false,
   concise = false,
+  userHighlights,
   className = '',
 }: {
   content: string;
   isQuestion?: boolean;
   highlightKeywords?: boolean;
   concise?: boolean;
+  userHighlights?: string[];
   className?: string;
 }) {
   const [zoomSrc, setZoomSrc] = useState<string | null>(null);
-  const html = formatCardHtml(content, isQuestion, highlightKeywords, concise);
+  const html = formatCardHtml(content, isQuestion, highlightKeywords, concise, userHighlights);
 
   const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
     const target = e.target as HTMLElement;

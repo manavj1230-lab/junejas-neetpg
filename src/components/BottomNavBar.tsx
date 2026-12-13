@@ -1,9 +1,9 @@
 'use client';
 
 import React from 'react';
-import { LayoutDashboard, PlayCircle, FolderTree, Trophy } from 'lucide-react';
+import { LayoutDashboard, PlayCircle, FolderTree } from 'lucide-react';
 
-export type NavTab = 'home' | 'study' | 'browse' | 'marks';
+export type NavTab = 'home' | 'study' | 'browse';
 
 interface BottomNavBarProps {
   activeTab: NavTab;
@@ -15,7 +15,6 @@ export function BottomNavBar({ activeTab, onTabChange }: BottomNavBarProps) {
     { id: 'home', label: "Today", icon: LayoutDashboard },
     { id: 'study', label: 'Study', icon: PlayCircle },
     { id: 'browse', label: 'Decks', icon: FolderTree },
-    { id: 'marks', label: 'Marks', icon: Trophy },
   ];
 
   return (

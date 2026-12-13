@@ -215,6 +215,9 @@ export function SubscriptionUpgradeModal({
             </div>
 
             <div className="text-center space-y-2">
+              <div className="p-2.5 rounded-xl bg-amber-500/15 border border-amber-400/70 text-[11px] font-bold text-amber-200 text-left">
+                ⚠ NOTICE: After paying, please <span className="text-amber-300 underline">WhatsApp (+91 99157 99043)</span> or <span className="text-amber-300 underline">Email (gurmeharjuneja@yahoo.com)</span> your UTR &amp; email!
+              </div>
               <p className="text-xs text-slate-300 font-medium">
                 Scan QR with Paytm, PhonePe, Google Pay, or BHIM
               </p>
@@ -334,6 +337,18 @@ export function SubscriptionUpgradeModal({
                 Continue your daily active recall with all NEET PG subjects, high-yield cards, and SM-2/FSRS progress sync.
               </DialogDescription>
             </DialogHeader>
+
+            {/* Conspicuous Bold Notice BEFORE Payment Options */}
+            <div className="mt-3 p-3.5 rounded-2xl bg-amber-500/15 border-2 border-amber-400 text-amber-100 text-xs leading-relaxed shadow-md shadow-amber-500/10">
+              <p className="font-black uppercase tracking-wide text-amber-300 text-[11px] mb-1">
+                ⚠ PLEASE NOTICE — MANDATORY ACTIVATION STEP
+              </p>
+              <p className="font-bold">
+                AFTER MAKING YOUR PAYMENT, YOU MUST SEND A WHATSAPP MESSAGE TO{' '}
+                <span className="text-amber-300 underline">+91 99157 99043</span> OR AN EMAIL TO{' '}
+                <span className="text-amber-300 underline">gurmeharjuneja@yahoo.com</span> WITH YOUR REGISTERED EMAIL &amp; UTR NUMBER TO ACTIVATE PRO!
+              </p>
+            </div>
 
             {/* 3-Tier Plan Selector: Monthly (₹99), Yearly (₹799), Lifetime (₹1,499) */}
             <div className="space-y-2.5 my-4">
