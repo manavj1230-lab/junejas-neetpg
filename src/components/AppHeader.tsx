@@ -158,7 +158,7 @@ export function AppHeader({
                 {hasActiveSubscription
                   ? PLAN_NAMES[profile?.subscription_plan || ''] || 'RootPrep Pro'
                   : isTrialActive
-                    ? '7-Day Free Trial'
+                    ? '3-Day Free Trial'
                     : profile?.subscription_plan
                       ? `${PLAN_NAMES[profile.subscription_plan] || profile.subscription_plan} (Ended)`
                       : 'Free Tier'}

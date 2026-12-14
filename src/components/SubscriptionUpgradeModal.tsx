@@ -328,7 +328,7 @@ export function SubscriptionUpgradeModal({
                 variant="outline"
                 className="text-[11px] border-amber-500/30 text-amber-300 bg-amber-500/10 px-3 py-0.5 mb-2"
               >
-                7-Day Free Trial Ended
+                3-Day Free Trial Ended
               </Badge>
               <DialogTitle className="text-2xl font-bold tracking-tight text-white">
                 Upgrade to RootPrep Pro
