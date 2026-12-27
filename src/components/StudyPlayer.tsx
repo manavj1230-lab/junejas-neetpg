@@ -70,13 +70,34 @@ export function StudyPlayer({
   onToggleStar,
 }: StudyPlayerProps) {
   const { user } = useAuth();
-  // Mutable session queue: Learning cards (<1m, 6m, 10m) stay in red Learn & re-appear today;
-  // graduated Review cards (1d, 4d, 8d) leave the session into future Review.
-  const [sessionQueue, setSessionQueue] = useState<StudyItem[]>(() => queue);
+  // Mutable session queue: Learning cards stay first, accumulated Due/Review cards (state === 2)
+  // are freshly Fisher-Yates shuffled per active deck/subdeck session, then New cards follow.
+  const [sessionQueue, setSessionQueue] = useState<StudyItem[]>(() => {
+    const learn: StudyItem[] = [];
+    const due: StudyItem[] = [];
+    const fresh: StudyItem[] = [];
+    for (const item of queue) {
+      if (item.progress.state === 1 || item.progress.state === 3) learn.push(item);
+      else if (item.progress.state === 2) due.push(item);
+      else fresh.push(item);
+    }
+    for (let i = due.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [due[i], due[j]] = [due[j], due[i]];
+    }
+    // Re-apply sibling spacing after random shuffle so sibling cards stay separated
+    const spacedDue: StudyItem[] = [];
+    const remaining = [...due];
+    while (remaining.length > 0) {
+      const recentNotes = new Set(spacedDue.slice(-4).map((it) => it.card.note_id || it.card.id));
+      const pickIdx = remaining.findIndex((it) => !recentNotes.has(it.card.note_id || it.card.id));
+      spacedDue.push(remaining.splice(pickIdx !== -1 ? pickIdx : 0, 1)[0]);
+    }
+    return [...learn, ...spacedDue, ...fresh];
+  });
   const initialQueueLenRef = React.useRef<number>(queue.length);
   const [isAnswerRevealed, setIsAnswerRevealed] = useState(false);
   const [showMasksOnBack, setShowMasksOnBack] = useState(false);
-  const [showFullQuestion, setShowFullQuestion] = useState(false);
   const [cardCustomizations, setCardCustomizations] = useState<CardCustomizationsMap>({});
   const [selectedText, setSelectedText] = useState('');
   const [showHighlightBar, setShowHighlightBar] = useState(false);
@@ -131,7 +152,6 @@ export function StudyPlayer({
   }, [user?.id]);
 
   useEffect(() => {
-    setShowFullQuestion(false);
     setShowMasksOnBack(false);
     setSelectedText('');
     setShowHighlightBar(false);
@@ -372,8 +392,12 @@ export function StudyPlayer({
 
     return (
       <div className="flex-1 flex flex-col justify-center items-center p-6 text-center animate-in fade-in zoom-in-95 duration-200">
-        <div className="w-16 h-16 rounded-3xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-4 shadow-lg shadow-emerald-500/10">
-          <Trophy className="w-8 h-8" />
+        <div className="w-24 h-24 rounded-3xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-4 p-2 shadow-lg shadow-emerald-500/10">
+          <img
+            src="/mascots/bear-1-excited.png"
+            alt="RootPrep Bear Mascot celebrating"
+            className="w-full h-full object-contain drop-shadow"
+          />
         </div>
 
         <Badge className="bg-emerald-500/10 text-emerald-400 border-emerald-500/30 text-xs px-2.5 py-0.5 mb-2">
@@ -583,31 +607,23 @@ export function StudyPlayer({
         }`}
       >
         <div className="space-y-4" style={{ zoom: cardZoom / 100 }}>
-          {/* Unified Single Card Face (True Anki Front/Back Flip) */}
-          <div className="p-5 rounded-2xl bg-slate-900 border border-slate-800 shadow-lg relative overflow-hidden select-text">
-            {/* Faint Anti-Scraping Diagonal User Email/ID Watermark across card & diagrams */}
-            <div className="absolute inset-0 select-none pointer-events-none opacity-[0.04] flex flex-wrap content-center justify-around rotate-[-25deg] scale-125 font-black text-[11px] text-slate-200 z-10">
-              {Array.from({ length: 12 }).map((_, i) => (
-                <span key={i} className="m-3 tracking-widest uppercase">
-                  {user?.email || user?.id || 'ROOTPREP PRO'}
+          {/* Unified Single Card Face (Clean Matte Dark Purple Anki Layout) */}
+          <div className="p-5 rounded-2xl bg-[#16181d] border border-[#272b36] shadow-xl relative overflow-hidden select-text">
+            {/* Clean Topic Breadcrumb */}
+            <div className="flex items-center justify-between mb-3.5">
+              <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
+                <span className="w-5 h-5 rounded-full bg-purple-500/20 border border-purple-500/35 flex items-center justify-center text-purple-300 text-[10px] font-bold">
+                  {card.deck_id.replace('deck-', '').charAt(0).toUpperCase()}
                 </span>
-              ))}
-            </div>
-            <div className="flex items-center justify-between mb-3">
-              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider">
-                {!isAnswerRevealed ? (
-                  <span className="flex items-center gap-1.5 text-sky-400">
-                    <HelpCircle className="w-4 h-4" />
-                    <span>Front</span>
-                  </span>
-                ) : (
-                  <span className="flex items-center gap-1.5 text-emerald-400">
-                    <CheckCircle2 className="w-4 h-4" />
-                    <span>Back</span>
-                  </span>
-                )}
+                <span className="capitalize tracking-wide">
+                  {card.deck_id.replace('deck-', '')}
+                </span>
               </div>
-              <span className="text-[10px] font-mono text-slate-500">NEET PG PYQ</span>
+              {isAnswerRevealed && (
+                <span className="text-[10px] font-semibold uppercase tracking-wider text-purple-300/80">
+                  Answer
+                </span>
+              )}
             </div>
 
             {/* Image Occlusion: Front shows QuestionImage, Back swaps cleanly to un-boxed AnswerImage (+ Anki Toggle Masks) */}
@@ -640,28 +656,16 @@ export function StudyPlayer({
                 {/* Standard / Cloze: Front shows [...] blanks | Back reveals inline in exact same sentence */}
                 <FormattedCardContent
                   content={
-                    isAnswerRevealed && (card.id.startsWith('ortho_xray_fx_') || card.question.includes('anat_wiki_'))
+                    isAnswerRevealed && card.id.startsWith('ortho_xray_fx_')
                       ? card.question.replace(/<div class="card-img-wrapper">[\s\S]*?<\/div>/gi, '')
                       : card.question
                   }
                   isQuestion={!isAnswerRevealed}
                   highlightKeywords
-                  concise={!showFullQuestion}
+                  concise={false}
                   userHighlights={currentCustom.highlights}
                   className="text-base font-medium text-slate-100"
                 />
-                {stripHtmlAndCloze(card.question).length > 185 && (
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setShowFullQuestion((prev) => !prev);
-                    }}
-                    className="mt-1.5 text-[11px] font-medium text-slate-400 hover:text-sky-300 transition-colors"
-                  >
-                    {showFullQuestion ? 'Show less (3 lines)' : 'Show full note'}
-                  </button>
-                )}
 
                 {/* Back Side Extra Notes / Labeled Diagrams below a clean horizontal divider */}
                 {isAnswerRevealed && (() => {
@@ -676,7 +680,7 @@ export function StudyPlayer({
 
                   return (
                     <div className="animate-in fade-in duration-150">
-                      <div className="my-4 border-t border-slate-700/80" />
+                      <div className="my-4 border-t border-dashed border-slate-700/70" />
                       <FormattedCardContent
                         content={card.answer}
                         isQuestion={false}

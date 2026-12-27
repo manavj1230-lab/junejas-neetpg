@@ -21,7 +21,14 @@ export function DailyCardsSummaryCard({ data }: DailyCardsSummaryCardProps) {
   const isPositive = diff >= 0;
 
   return (
-    <div className="w-full relative rounded-3xl bg-white dark:bg-[#13161f] border border-slate-200/80 dark:border-[#232734] shadow-[0_4px_20px_rgba(15,23,42,0.06)] dark:shadow-2xl overflow-hidden select-none animate-in fade-in duration-200">
+    <div className="w-full relative mt-6 select-none animate-in fade-in duration-200">
+      {/* Peeking Bear Mascot (#3) hanging over the top-right edge */}
+      <img
+        src="/mascots/bear-3-peek.png"
+        alt="RootPrep peeking bear mascot"
+        className="pointer-events-none absolute -top-9 right-5 z-20 w-16 h-auto drop-shadow-md"
+      />
+      <div className="w-full relative rounded-3xl bg-white dark:bg-[#13161f] border border-slate-200/80 dark:border-[#232734] shadow-[0_4px_20px_rgba(15,23,42,0.06)] dark:shadow-2xl overflow-hidden">
       {/* Top Accent: Thin horizontal gradient bar across top edge (Pink to Purple to Cyan) */}
       <div className="h-[3px] w-full bg-gradient-to-r from-[#ff4071] via-[#c026d3] to-[#00f2fe]" />
 
@@ -63,6 +70,7 @@ export function DailyCardsSummaryCard({ data }: DailyCardsSummaryCardProps) {
             </div>
           )}
         </div>
+      </div>
       </div>
     </div>
   );

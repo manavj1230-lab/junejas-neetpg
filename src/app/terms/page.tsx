@@ -1,5 +1,12 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, FileText } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Terms & Conditions',
+  description: 'Terms and Conditions for using RootPrep NEET PG & INI-CET spaced repetition flashcards.',
+  alternates: { canonical: '/terms' },
+};
 
 export default function TermsPage() {
   return (

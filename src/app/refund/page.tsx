@@ -1,5 +1,12 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, RotateCcw } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Cancellation & Refund Policy',
+  description: 'Cancellation and Refund Policy for RootPrep Pro plans (Monthly, Annual, and Lifetime).',
+  alternates: { canonical: '/refund' },
+};
 
 export default function RefundPage() {
   return (

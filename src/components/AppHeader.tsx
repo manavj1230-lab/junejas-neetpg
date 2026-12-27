@@ -59,7 +59,7 @@ export function AppHeader({
       <header className="sticky top-0 z-30 flex items-center justify-between px-4 py-3.5 bg-white/95 dark:bg-[#181e28]/95 backdrop-blur-md border-b border-slate-200/80 dark:border-[#2a3241] text-[#111827] dark:text-[#eef2f6]">
         <div className="flex items-center gap-2.5">
           <div className="w-9 h-9 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200 dark:border-[#2a3241] flex items-center justify-center overflow-hidden">
-            <img src="/icons/anki-logo.png" alt="RootPrep" className="w-5 h-5 object-contain" />
+            <img src="/mascots/bear-4-icon.png" alt="RootPrep Bear Mascot" className="w-7 h-7 object-contain" />
           </div>
           <div>
             <div className="text-sm font-bold tracking-tight text-[#111827] dark:text-[#eef2f6] flex items-center gap-1.5">
@@ -158,7 +158,7 @@ export function AppHeader({
                 {hasActiveSubscription
                   ? PLAN_NAMES[profile?.subscription_plan || ''] || 'RootPrep Pro'
                   : isTrialActive
-                    ? '3-Day Free Trial'
+                    ? '7-Day Free Trial'
                     : profile?.subscription_plan
                       ? `${PLAN_NAMES[profile.subscription_plan] || profile.subscription_plan} (Ended)`
                       : 'Free Tier'}

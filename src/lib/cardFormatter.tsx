@@ -175,26 +175,59 @@ function focusLongClozeQuestion(raw: string, maxChars = 185): string {
   const prose = imgIdx === -1 ? raw : raw.slice(0, imgIdx);
   const tail = imgIdx === -1 ? '' : raw.slice(imgIdx);
 
-  // Split by semicolons or <br> pointers first, then sentences
-  const segments = prose
-    .split(/(?:<br\s*\/?>|;\s+)/i)
-    .map((s) => s.trim())
-    .filter(Boolean);
+  // Split by <br> or semicolon ONLY outside {{c1::...}} cloze tags so a single cloze block is never torn apart
+  const segments: string[] = [];
+  let depth = 0;
+  let cur = '';
+  for (let i = 0; i < prose.length; i++) {
+    if (prose.startsWith('{{', i)) {
+      depth++;
+      cur += '{{';
+      i++;
+      continue;
+    }
+    if (prose.startsWith('}}', i) && depth > 0) {
+      depth--;
+      cur += '}}';
+      i++;
+      continue;
+    }
+    if (depth === 0) {
+      const brMatch = prose.slice(i).match(/^<br\s*\/?>/i);
+      if (brMatch) {
+        if (cur.trim()) segments.push(cur.trim());
+        cur = '';
+        i += brMatch[0].length - 1;
+        continue;
+      }
+      if (prose[i] === ';' && prose[i + 1] === ' ') {
+        if (cur.trim()) segments.push(cur.trim());
+        cur = '';
+        i++;
+        continue;
+      }
+    }
+    cur += prose[i];
+  }
+  if (cur.trim()) segments.push(cur.trim());
 
   if (segments.length <= 1) return raw;
 
   const targetIdx = segments.findIndex((s) => clozeMarkerRe.test(s));
   if (targetIdx === -1) return raw;
 
-  // Keep optional "Title:" prefix from segment 0 if target is in a later segment
-  const firstColon = segments[0].match(/^([^:]{3,45}:)\s*/);
-  const headerPrefix = targetIdx > 0 && firstColon ? `${firstColon[1]} ` : '';
+  // Preserve the question prompt/stem (segment 0) whenever the target cloze is on a later line
+  const stem = segments[0];
   const targetSeg = segments[targetIdx];
+  const firstColon = stem.match(/^([^:]{3,60}:)\s*/);
 
-  // Include 1 adjacent segment only if combined length stays short (<= 170 chars)
-  let focused = `${headerPrefix}${targetSeg}`;
-  if (targetIdx > 0 && headerPrefix && focused.length < 130 && targetIdx === 1 && segments[0].length < 90) {
-    focused = `${segments[0]}; ${targetSeg}`;
+  let focused = targetSeg;
+  if (targetIdx > 0) {
+    if (stem.length <= 145 || /\{\{?c\d+::/i.test(stem) === false) {
+      focused = `${stem}<br>${targetSeg}`;
+    } else if (firstColon) {
+      focused = `${firstColon[1]} ${targetSeg}`;
+    }
   } else if (targetIdx + 1 < segments.length && focused.length + segments[targetIdx + 1].length < 165) {
     focused = `${focused}; ${segments[targetIdx + 1]}`;
   }
@@ -249,6 +282,12 @@ export function formatCardHtml(
     .replace(/\s+on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '')
     .replace(/javascript:/gi, '')
     .replace(/<div[^>]*class=["']?[^"']*ome-widget[^"']*["']?[^>]*>[\s\S]*?<\/div>/gi, '')
+    .replace(/<div[^>]*class=["']?[^"']*crop-label[^"']*["']?[^>]*>[\s\S]*?<\/div>/gi, '')
+    .replace(/SOURCE NOTES\s*[·•\-]?\s*PAGE\s*\d+/gi, '')
+    .replace(/[^\n<>]*[·•]\s*p\.\s*\d+\b/gi, '')
+    .replace(/Free deck,\s*never pay for it[^<\n]*/gi, '')
+    .replace(/Donate:\s*PARI[^<\n]*/gi, '')
+    .replace(/Forgot why\?[\s\S]*?(?=<|$)/gi, '')
     .replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi, '');
 
   // 1. Robust image path handling: supports quoted (with spaces) and unquoted src attributes
@@ -270,7 +309,8 @@ export function formatCardHtml(
         return `<img src="${finalSrc}" style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;" alt="" loading="lazy" onerror="this.remove()" />`;
       }
 
-      return `<span class="relative block group/img my-3 text-center"><img src="${finalSrc}" class="max-h-80 w-auto max-w-full rounded-xl mx-auto border border-slate-700/60 object-contain shadow-lg bg-black/40 block cursor-zoom-in transition-transform hover:scale-[1.01]" alt="" loading="lazy" onerror="this.parentElement?.remove()" /><span class="pointer-events-none inline-flex items-center gap-1 mt-1.5 px-2.5 py-0.5 rounded-full bg-slate-950/85 border border-slate-700/80 text-[10px] font-medium text-slate-300 opacity-80 group-hover/img:opacity-100">Tap to zoom</span></span>`;
+      const cornerClass = /(?:^|\/)fmt_[^/]+\.jpg$/i.test(finalSrc) ? 'rounded-none' : 'rounded-xl';
+      return `<span class="card-img-outer relative inline-block group/img my-3 w-full text-center"><span class="relative inline-block max-w-full ${cornerClass} overflow-hidden border border-white/10 shadow-lg bg-black/30"><img src="${finalSrc}" class="max-h-80 w-auto max-w-full mx-auto object-contain block cursor-zoom-in" alt="" loading="lazy" onerror="this.closest('.card-img-outer')?.remove()" /><button type="button" data-io-expand="1" title="Zoom image" class="absolute bottom-2.5 right-2.5 z-20 w-8 h-8 rounded-lg bg-black/75 hover:bg-black/90 text-slate-200 border border-white/15 flex items-center justify-center shadow-md transition-colors"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg></button></span></span>`;
     }
   );
 
@@ -283,13 +323,13 @@ export function formatCardHtml(
   const clozeRe = /\{\{c\d+::([\s\S]*?)(?:::[^}]*)?\}\}|\{c\d+::([\s\S]*?)(?:::[^}]*)?\}\}?/gi;
   if (isQuestion) {
     formatted = formatted.replace(clozeRe, () => {
-      return `<span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-400 font-bold border border-sky-500/40 font-mono">[...]</span>`;
+      return `<span class="px-1.5 py-0.5 rounded bg-purple-500/20 text-purple-300 font-bold border border-purple-500/40 font-mono">[...]</span>`;
     });
   } else {
-    // Back side: reveal cloze inline in bold blue/sky matching real Anki
+    // Back side: reveal cloze inline in clean bold purple matching reference layout
     formatted = formatted.replace(clozeRe, (_m, dAns?: string, sAns?: string) => {
       const ans = dAns ?? sAns ?? '';
-      return `<span class="px-1.5 py-0.5 rounded bg-sky-500/20 text-sky-300 font-bold border-b-2 border-sky-400">${ans}</span>`;
+      return `<span class="text-[#a78bfa] font-bold">${ans}</span>`;
     });
   }
 
@@ -320,6 +360,16 @@ export function FormattedCardContent({
 
   const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
     const target = e.target as HTMLElement;
+    const expandBtn = target?.closest?.('[data-io-expand]') as HTMLElement | null;
+    if (expandBtn) {
+      e.stopPropagation();
+      const wrap = expandBtn.closest('.group\\/img');
+      const img = wrap?.querySelector('img') as HTMLImageElement | null;
+      if (img?.src) {
+        setZoomSrc(img.src);
+      }
+      return;
+    }
     if (target && target.tagName === 'IMG') {
       e.stopPropagation();
       const imgEl = target as HTMLImageElement;

@@ -15,14 +15,18 @@ export function TrialWelcomeModal({ isOpen, onClose }: TrialWelcomeModalProps) {
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent className="max-w-sm bg-slate-900 border-slate-800 text-slate-100 p-6 rounded-2xl shadow-2xl">
         <DialogHeader className="text-center items-center">
-          <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-sky-500 to-indigo-600 flex items-center justify-center text-white shadow-lg shadow-sky-500/25 mb-4">
-            <Sparkles className="w-8 h-8" />
+          <div className="w-20 h-20 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center p-1.5 shadow-lg shadow-emerald-500/15 mb-3">
+            <img
+              src="/mascots/bear-1-excited.png"
+              alt="RootPrep Bear Mascot"
+              className="w-full h-full object-contain drop-shadow"
+            />
           </div>
           <DialogTitle className="text-xl font-bold tracking-tight text-white">
-            3 Days Free Access Unlocked!
+            7 Days Free Access Unlocked!
           </DialogTitle>
           <DialogDescription className="text-xs text-slate-300 mt-2 text-center leading-relaxed">
-            Welcome, Doctor! You now have full, unrestricted access to all curated NEET PG subject decks and the FSRS spaced repetition engine for the next 3 days.
+            Welcome, Doctor! You have full access to all NEET PG decks and FSRS active recall for the next 7 days. <span className="text-emerald-300 font-semibold">7 days are enough to make a real study habit</span> — show up with your bear buddy each day and watch your streak stick!
           </DialogDescription>
         </DialogHeader>
 
@@ -42,7 +46,7 @@ export function TrialWelcomeModal({ isOpen, onClose }: TrialWelcomeModalProps) {
         </div>
 
         <div className="text-[11px] text-center text-slate-400 bg-sky-950/30 border border-sky-800/30 p-2.5 rounded-lg mb-2">
-          After 3 days, continue for <span className="text-sky-300 font-semibold">₹99/mo</span>, <span className="text-sky-300 font-semibold">₹799/yr</span>, or <span className="text-emerald-300 font-semibold">₹1,499 lifetime</span>. No automatic charges.
+          After 7 days, continue for <span className="text-sky-300 font-semibold">₹99/mo</span>, <span className="text-sky-300 font-semibold">₹799/yr</span>, or <span className="text-emerald-300 font-semibold">₹1,499 lifetime</span>. No automatic charges.
         </div>
 
         <DialogFooter className="mt-2">

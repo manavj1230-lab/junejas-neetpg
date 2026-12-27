@@ -13,6 +13,7 @@ import pharmacologyCardsRaw from '@/data/decks/pharmacology.json';
 import orthopedicsCardsRaw from '@/data/decks/orthopedics.json';
 import dermatologyCardsRaw from '@/data/decks/dermatology.json';
 import forensicCardsRaw from '@/data/decks/forensic.json';
+import surgeryCardsRaw from '@/data/decks/surgery.json';
 
 export interface SubDeckInfo {
   id: string;       // e.g. 'deck-pharmacology::ans'
@@ -64,6 +65,7 @@ function formatRawCards(rawList: RawCardWithTags[], deckId: string): Flashcard[]
         clinical_pearl: c.clinical_pearl || '',
         image_path: null,
         is_io: Boolean(c.is_io),
+        tags: c.tags || undefined,
         extracted_ocr_notes: c.extracted_ocr_notes || undefined,
         mnemonic_breakdown: c.mnemonic_breakdown || undefined,
       });
@@ -83,6 +85,7 @@ function formatRawCards(rawList: RawCardWithTags[], deckId: string): Flashcard[]
         clinical_pearl: c.clinical_pearl || '',
         image_path: null,
         is_io: Boolean(c.is_io),
+        tags: c.tags || undefined,
         extracted_ocr_notes: c.extracted_ocr_notes || undefined,
         mnemonic_breakdown: c.mnemonic_breakdown || undefined,
       });
@@ -175,6 +178,20 @@ const SUBJECT_TOPIC_RULES: Record<string, TopicRule[]> = {
     { slug: 'identification', name: 'Identification, Ossification & Trace Evidence', match: (t) => t.includes('identification') || t.includes('ossification') || t.includes('traceevidence') || t.includes('fingerprinting') },
     { slug: 'jurisprudence', name: 'Jurisprudence, BNS & Sexual Offences', match: (t) => t.includes('jurisprudence') || t.includes('legalsystem') || t.includes('bns') || t.includes('sexualjurisprudence') },
   ],
+  'deck-surgery': [
+    { slug: 'general-surgery', name: 'General Surgery, Sutures & Shock', match: (t) => /(02_patient|03_surgical|04_surgical|05_causes|07_surgical|08_shock|80_common|81_common|82_instruments)/.test(t) },
+    { slug: 'breast', name: 'Breast Surgery', match: (t) => /1[0-4]_breast/.test(t) },
+    { slug: 'endocrine', name: 'Endocrine Surgery (Thyroid & Adrenal)', match: (t) => /(15_thyroid|19_parathyroid|20_adrenal)/.test(t) },
+    { slug: 'oral-salivary', name: 'Oral Cavity & Salivary Glands', match: (t) => /(75_oral|77_salivary)/.test(t) },
+    { slug: 'gi-upper', name: 'Upper GI (Esophagus, Stomach & Bariatrics)', match: (t) => /(21_esophagus|22_esophagus|23_esophagus|24_stomach|25_stomach|26_stomach|27_bariatric|28_upper_gi)/.test(t) },
+    { slug: 'gi-lower', name: 'Lower GI (Obstruction, Bowel & Anorectal)', match: (t) => /(29_intestinal|30_intestinal|31_benign|32_appendix|33_colorectal|34_colorectal|35_rectum)/.test(t) },
+    { slug: 'hpb-pancreas', name: 'HPB, Spleen & Pancreas', match: (t) => /(37_liver|38_liver|39_spleen|40_gall|41_gall|42_benign_pancreatic|43_malignant_pancreatic|55_minimally)/.test(t) },
+    { slug: 'urology', name: 'Urology', match: (t) => /(46_testicular|47_testicular|49_urethral|50_kidney|51_kidney|52_bladder|53_prostate)/.test(t) },
+    { slug: 'trauma-burns', name: 'Trauma, ATLS & Burns', match: (t) => /(61_basics|62_abdominal|63_thoracic|64_head|65_thermal)/.test(t) },
+    { slug: 'hernia', name: 'Hernias', match: (t) => /(68_hernia|69_hernia)/.test(t) },
+    { slug: 'vascular', name: 'Vascular & Lymphatic Surgery', match: (t) => /(70_deep_vein|71_varicose|72_arterial|74_lymphatic)/.test(t) },
+    { slug: 'speciality', name: 'Thorax, Skin, Plastic, Transplant & Neuro', match: (t) => /(56_transplant|57_plastic|59_neurosurgery|78_skin|79_thorax)/.test(t) },
+  ],
 };
 
 function buildSubDecks(
@@ -260,6 +277,7 @@ export const REAL_DECKS: Record<string, RealDeckInfo> = {
   'deck-forensic': createDeckInfo('deck-forensic', 'Forensic Medicine', '3rd Prof Part 1', forensicCardsRaw as RawCardWithTags[]),
   'deck-orthopedics': createDeckInfo('deck-orthopedics', 'Orthopedics', 'Final Prof', orthopedicsCardsRaw as RawCardWithTags[]),
   'deck-dermatology': createDeckInfo('deck-dermatology', 'Dermatology', 'Final Prof', dermatologyCardsRaw as RawCardWithTags[]),
+  'deck-surgery': createDeckInfo('deck-surgery', 'General Surgery', 'Final Prof', surgeryCardsRaw as RawCardWithTags[]),
 };
 
 // Grouped by MBBS Year for Browse Decks drill-down
@@ -267,7 +285,7 @@ export const REAL_DECKS_BY_YEAR: Record<MBBSYear, RealDeckInfo[]> = {
   '1st Prof': [REAL_DECKS['deck-anatomy'], REAL_DECKS['deck-physiology'], REAL_DECKS['deck-biochemistry']],
   '2nd Prof': [REAL_DECKS['deck-pharmacology'], REAL_DECKS['deck-microbiology']],
   '3rd Prof Part 1': [REAL_DECKS['deck-forensic']],
-  'Final Prof': [REAL_DECKS['deck-orthopedics'], REAL_DECKS['deck-dermatology']],
+  'Final Prof': [REAL_DECKS['deck-surgery'], REAL_DECKS['deck-orthopedics'], REAL_DECKS['deck-dermatology']],
 };
 
 // Total Cards across all imported real decks

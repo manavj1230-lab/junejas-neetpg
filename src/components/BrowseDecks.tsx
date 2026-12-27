@@ -35,7 +35,6 @@ const COMING_SOON_SUBJECTS: { name: string; year: string }[] = [
   { name: 'ENT', year: 'Final Prof Part 1 (3rd Year)' },
   { name: 'Ophthalmology', year: 'Final Prof Part 2 (4th Year)' },
   { name: 'General Medicine', year: 'Final Prof Part 2 (4th Year)' },
-  { name: 'General Surgery', year: 'Final Prof Part 2 (4th Year)' },
   { name: 'Obstetrics & Gynecology', year: 'Final Prof Part 2 (4th Year)' },
   { name: 'Pediatrics', year: 'Final Prof Part 2 (4th Year)' },
   { name: 'Psychiatry', year: 'Final Prof Part 2 (4th Year)' },

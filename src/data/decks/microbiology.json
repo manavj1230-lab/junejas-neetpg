@@ -1468,7 +1468,7 @@
   },
   {
     "id": "microbiology_1747084643418",
-    "question": "{{c9::Continuous}} cell lines are immortal and include {{c1::HeLa}}, {{c2::Hep-2}}, {{c3::KB}}, {{c4::McCoy}}, {{c5::Vero}}, {{c6::Detroit 6}}, {{c7::BHK}}, and {{c8::Chang C/I/L/K}},",
+    "question": "{{c9::Continuous}} cell lines are immortal and include {{c1::HeLa}}, {{c2::Hep-2}}, {{c3::KB}}, {{c4::McCoy}}, {{c5::Vero}}, {{c6::Detroit 6}}, {{c7::BHK}}, {{c8::Chang C/I/L/K}},",
     "answer": "<img src=\"paste-1e78af11aeae582c093e3888339fc3d10b8cd43f.jpg\">",
     "explanation": "",
     "clinical_pearl": "",
@@ -1522,8 +1522,8 @@
   },
   {
     "id": "microbiology_1747211037087",
-    "question": "Type 1 hypersensitivity, also known as anaphylaxis, includes common examples such as<br> {{c1::Allergies (e.g., allergic dermatitis, allergic conjunctivitis)}}<br> {{c2::Atopy (which has a genetic determinant on chromosome 5)}}, {{c3::Bronchial Asthma}}, <br>reactions to certain {{c4::Drugs}}<br>and is the basis for the {{c5::Casoni Test (used for Echinococcus granulosus)}}.",
-    "answer": "This type also includes the Prausnitz-Küstner (PK) Reaction and the Theobald Smith Phenomenon, both demonstrating IgE-mediated mechanisms.",
+    "question": "{{c1::Allergies (e.g., allergic dermatitis, allergic conjunctivitis)}}, {{c2::Atopy (which has a genetic determinant on chromosome 5)}}, {{c3::Bronchial Asthma}},, reactions to certain {{c4::Drugs}}, is the basis for the {{c5::Casoni Test (used for Echinococcus granulosus)}}.",
+    "answer": "This type also includes the Prausnitz-Küstner (PK) Reaction and the Theobald Smith Phenomenon, both demonstrating IgE-mediated mechanisms.<br><b>Note:</b> Type 1 hypersensitivity, also known as anaphylaxis, includes common examples such as",
     "explanation": "",
     "clinical_pearl": "",
     "tags": []
@@ -1578,8 +1578,8 @@
   },
   {
     "id": "microbiology_1747490678889",
-    "question": "Mnemonic: When CD4 count is {{c1::under 200}}, think of <span style=\"background-color: rgb(255, 255, 0); color: rgb(0, 0, 0);\">P. jirovecii (Pneumocystis)</span>, Herpes (simplex/esophageal), <b><span style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 0);\">Candida (esophageal)</span></b>, Isospora, Wasting, and Dementia - 'PHeCID WaD'.,",
-    "answer": "<img src=\"paste-27057626659ae63c76fc72306253049c9818b947.jpg\">",
+    "question": "<b>Mnemonic:</b><ul class=\"micro-bullets\"><li>When CD4 count is {{c1::under 200}}</li><li>think of <span style=\"background-color: rgb(255, 255, 0); color: rgb(0, 0, 0);\">P. jirovecii (Pneumocystis)</span></li><li>Herpes (simplex/esophageal)</li><li><b><span style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 0);\">Candida (esophageal)</span></b></li><li>Isospora</li><li>Wasting</li><li>Dementia - 'PHeCID WaD'.,</li></ul>",
+    "answer": "<img src=\"paste-27057626659ae63c76fc72306253049c9818b947.jpg\"><br><b>Note:</b> color: rgb(0, 0, 0); \">P. jirovecii (Pneumocystis)</span>, Herpes (simplex/esophageal), <b><span style=\"color: rgb(0, 0, 0); background-color: rgb(255, 255, 0); \">Candida (esophageal)</span></b>, Isospora, Wasting, and Dementia - 'PHeCID WaD'.,",
     "explanation": "",
     "clinical_pearl": "",
     "tags": []
@@ -1825,7 +1825,7 @@
   },
   {
     "id": "microbiology_1747998466699",
-    "question": "{{c2::Tropical splenomegaly}} in malaria is characterized by {{c1::repeated infection}}, is most common in {{c1::tropical countries}}, and is a {{c3::chronic long-term malaria}}",
+    "question": "{{c2::Tropical splenomegaly}} in malaria is characterized by {{c1::repeated infection}}, is most common in {{c1::tropical countries}}, is a {{c3::chronic long-term malaria}}",
     "answer": "<img src=\"SmartSelect_20250523_180851_Drive.jpg\">",
     "explanation": "",
     "clinical_pearl": "",
@@ -1893,8 +1893,8 @@
   },
   {
     "id": "micro_pdf_pioneers",
-    "question": "Match the pioneers: {{c1::Antonie van Leeuwenhoek}} (simple microscope), {{c2::Louis Pasteur}} (liquid media; CAR vaccines — Cholera, Anthrax, Rabies), {{c3::Robert Koch}} (solid media; CAT — Cholera, Anthrax, TB), {{c4::Kary Mullis}} (PCR), {{c5::Eva Engvall}} (ELISA).",
-    "answer": "<b>Fathers:</b> Leeuwenhoek = Microscopy; Pasteur = Microbiology; Koch = Bacteriology.",
+    "question": "<b>Match the Microbiology Pioneers:</b><ul class=\"micro-bullets\"><li>{{c1::Antonie van Leeuwenhoek}} — simple microscope</li><li>{{c2::Louis Pasteur}} — liquid media; CAR vaccines (Cholera, Anthrax, Rabies)</li><li>{{c3::Robert Koch}} — solid media; CAT (Cholera, Anthrax, TB)</li><li>{{c4::Kary Mullis}} — PCR | {{c5::Eva Engvall}} — ELISA</li></ul>",
+    "answer": "<b>Fathers:</b> Leeuwenhoek = Microscopy; Pasteur = Microbiology; Koch = Bacteriology.<br><table class=\"word-table\"><thead><tr><th>Scientist / Pioneer</th><th>Key Contribution</th></tr></thead><tbody><tr><td>Antonie van Leeuwenhoek</td><td>Simple microscope (Father of Microscopy)</td></tr><tr><td>Louis Pasteur</td><td>Liquid media; CAR vaccines (Cholera, Anthrax, Rabies)</td></tr><tr><td>Robert Koch</td><td>Solid media; Koch’s postulates; CAT (Cholera, Anthrax, TB)</td></tr><tr><td>Kary Mullis</td><td>Polymerase Chain Reaction (PCR)</td></tr><tr><td>Eva Engvall</td><td>ELISA</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -1907,7 +1907,7 @@
   },
   {
     "id": "micro_pdf_microscopes",
-    "question": "In {{c1::Dark field microscopy}}, thin spirochetes appear {{c2::bright on a dark background}} (using a dark-field condenser), whereas in {{c3::Phase contrast microscopy}}, they appear {{c4::dark on a bright background}} (using a phase plate).",
+    "question": "In {{c1::Dark field microscopy}}; thin spirochetes appear {{c2::bright on a dark background}} (using a dark-field condenser); whereas in {{c3::Phase contrast microscopy}}; they appear {{c4::dark on a bright background}} (using a phase plate).",
     "answer": "<b>Key:</b> Both visualize morphology and corkscrew motility of spirochetes without staining.<div class=\"card-img-wrapper\"><br><img src=\"micro_p6_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -1934,7 +1934,7 @@
   },
   {
     "id": "micro_pdf_capsule_detection",
-    "question": "Capsule detection: {{c1::India ink / Nigrosin}} (negative staining screening), {{c2::McFadyean's polychrome methylene blue}} (polypeptide capsule of <i>B. anthracis</i>), {{c3::Latex agglutination}} (best/rapid test), and {{c4::Quellung reaction}} (capsular swelling for polysaccharide capsules).",
+    "question": "<b>Capsule detection:</b><ul class=\"micro-bullets\"><li>{{c1::India ink / Nigrosin}} (negative staining screening)</li><li>{{c2::McFadyean's polychrome methylene blue}} (polypeptide capsule of <i>B. anthracis</i>)</li><li>{{c3::Latex agglutination}} (best/rapid test)</li><li>{{c4::Quellung reaction}} (capsular swelling for polysaccharide capsules).</li></ul>",
     "answer": "<b>Polysaccharide capsules (Quellung +ve):</b> Pneumococcus, Meningococcus, <i>H. influenzae</i> b.",
     "explanation": "",
     "clinical_pearl": "",
@@ -1948,7 +1948,7 @@
   },
   {
     "id": "micro_pdf_cell_wall_fimbriae",
-    "question": "Bacterial cell wall has Peptidoglycan + {{c1::Teichoic acid}} (GPB), {{c2::Mycolic acid & LAM}} (Mycobacteria), {{c3::LPS}} (GNB), or {{c4::LOS}} (Neisseria). Fungi have {{c5::Chitin}}. Fimbriae/pili are detected by {{c6::hemagglutination}}.",
+    "question": "Bacterial cell wall has Peptidoglycan + {{c1::Teichoic acid}} (GPB); {{c2::Mycolic acid & LAM}} (Mycobacteria); {{c3::LPS}} (GNB); {{c4::LOS}} (Neisseria). Fungi have {{c5::Chitin}}. Fimbriae/pili are detected by {{c6::hemagglutination}}.",
     "answer": "<b>UTI M/C:</b> <i>E. coli</i> attaches via fimbriae/pili.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2032,7 +2032,7 @@
   },
   {
     "id": "micro_pdf_macconkey_vs_cled",
-    "question": "On {{c1::MacConkey agar}} (bile salts inhibit GPB), lactose fermenters (<i>E. coli, Klebsiella</i>) form {{c2::pink colonies}} and non-lactose fermenters form {{c3::pale colonies}}. On {{c4::CLED agar}}, lactose fermenters form {{c5::yellow colonies}} and non-fermenters form {{c6::blue colonies}}.",
+    "question": "On {{c1::MacConkey agar}} (bile salts inhibit GPB); lactose fermenters (<i>E. coli, Klebsiella</i>) form {{c2::pink colonies}} and non-lactose fermenters form {{c3::pale colonies}}. On {{c4::CLED agar}}; lactose fermenters form {{c5::yellow colonies}} and non-fermenters form {{c6::blue colonies}}.",
     "answer": "<b>CLED:</b> Cysteine-lactose-electrolyte deficient — grows GN, GP, and <i>Candida</i> (preferred for urine).<div class=\"card-img-wrapper\"><br><img src=\"micro_p8_4.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2046,7 +2046,7 @@
   },
   {
     "id": "micro_pdf_enrichment_transport",
-    "question": "Enrichment media: {{c1::Selenite F}} (light brown) & {{c2::Tetrathionate broth}} (bluish-green) for stool pathogens except <i>Vibrio</i>; {{c3::Alkaline peptone water}} (straw) for <i>Vibrio</i>. Stool transport: {{c4::Cary-Blair media}} > Buffered glycerol saline.",
+    "question": "<b>Enrichment media:</b><ul class=\"micro-bullets\"><li>{{c1::Selenite F}} (light brown) & {{c2::Tetrathionate broth}} (bluish-green) for stool pathogens except <i>Vibrio</i></li><li>{{c3::Alkaline peptone water}} (straw) for <i>Vibrio</i>. Stool transport: {{c4::Cary-Blair media}} > Buffered glycerol saline.</li></ul>",
     "answer": "<b>Sputum liquefaction & decontamination:</b> NALC-NaOH method.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2114,7 +2114,7 @@
   },
   {
     "id": "micro_pdf_pcr_steps_ct",
-    "question": "PCR cycles (×40): {{c1::Denaturation (95°C)}} → {{c2::Annealing (55°C)}} → {{c3::Extension (72°C)}}. In real-time RT-PCR, {{c4::CT (Cycle threshold) value}} is {{c5::inversely proportional}} to organism load and directly proportional to prognosis.",
+    "question": "<b>PCR Cycles (×40) &amp; RT-PCR:</b><ul class=\"micro-bullets\"><li>Steps: {{c1::Denaturation (95°C)}} → {{c2::Annealing (55°C)}} → {{c3::Extension (72°C)}}</li><li>Real-time RT-PCR: {{c4::CT (Cycle threshold) value}} is inversely proportional to viral load</li></ul>",
     "answer": "<b>Automated RT-PCR:</b> Cartridge-based = CBNAAT; Chip-based = TrueNAT.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2128,7 +2128,7 @@
   },
   {
     "id": "micro_pdf_immunological_tests",
-    "question": "Match Ag/Ab tests: {{c1::Nagler's reaction}} (<i>C. perfringens</i>), {{c2::Elek's gel precipitation}} (<i>C. diphtheriae</i>), {{c3::Widal}} (<i>Salmonella</i>), {{c4::SAT}} (<i>Brucella</i>), {{c5::MAT}} (<i>Leptospira</i>), Weil-Felix {{c6::OX-K}} (<i>Orientia</i>) vs {{c7::OX-2/OX-19}} (<i>Rickettsia</i>).",
+    "question": "<b>Match Ag/Ab tests:</b><ul class=\"micro-bullets\"><li>{{c1::Nagler's reaction}} (<i>C. perfringens</i>)</li><li>{{c2::Elek's gel precipitation}} (<i>C. diphtheriae</i>)</li><li>{{c3::Widal}} (<i>Salmonella</i>)</li><li>{{c4::SAT}} (<i>Brucella</i>)</li><li>{{c5::MAT}} (<i>Leptospira</i>)</li><li>Weil-Felix {{c6::OX-K}} (<i>Orientia</i>) vs {{c7::OX-2/OX-19}} (<i>Rickettsia</i>).</li></ul>",
     "answer": "<b>Ag detection:</b> Nagler & Elek. <b>Ab detection:</b> Widal, SAT, MAT, Weil-Felix.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2143,7 +2143,7 @@
   },
   {
     "id": "micro_pdf_ast_kirby_estrip_broth",
-    "question": "AST on Mueller-Hinton: {{c1::Kirby-Bauer disc diffusion}} (M/C, ZOI only, no MIC), {{c2::E-strip}} (ZOI + MIC obtained), and {{c3::Broth dilution}} (Gold standard, turbidity + MIC). Genotypic CBNAAT detects {{c4::rpoB gene}} for {{c5::rifampicin resistance}} in M.tb.",
+    "question": "<b>AST on Mueller-Hinton:</b><ul class=\"micro-bullets\"><li>{{c1::Kirby-Bauer disc diffusion}} (M/C, ZOI only, no MIC)</li><li>{{c2::E-strip}} (ZOI + MIC obtained)</li><li>{{c3::Broth dilution}} (Gold standard, turbidity + MIC). Genotypic CBNAAT detects {{c4::rpoB gene}} for {{c5::rifampicin resistance}} in M.tb.</li></ul>",
     "answer": "<b>Interpretation:</b> On agar, larger ZOI = Sensitive; in broth, turbidity = Resistant.<div class=\"card-img-wrapper\"><br><img src=\"micro_p11_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2157,7 +2157,7 @@
   },
   {
     "id": "micro_pdf_safety_pin_bipolar",
-    "question": "{{c1::Safety pin / bipolar appearance}} (Wayson's stain): Genital ulcer = {{c2::Klebsiella granulomatis, Haemophilus ducreyi}}; Pneumonia = {{c3::Burkholderia pseudomallei, Yersinia pestis}}; Gastroenteritis = {{c4::Vibrio parahaemolyticus}}.",
+    "question": "{{c1::Safety pin / bipolar appearance}} (Wayson's stain): Genital ulcer = {{c2::Klebsiella granulomatis, Haemophilus ducreyi}}, Pneumonia = {{c3::Burkholderia pseudomallei, Yersinia pestis}}, Gastroenteritis = {{c4::Vibrio parahaemolyticus}}.",
     "answer": "<b>Key:</b> All are Gram-negative bacilli showing bipolar staining.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2172,8 +2172,8 @@
   },
   {
     "id": "micro_pdf_mycology_classification",
-    "question": "Fungal classification: Yeast = {{c1::Cryptococcus}}; Yeast-like = {{c2::Candida, Malassezia, Trichosporon}}; Septate acute dichotomous mould = {{c3::Aspergillus}}; Aseptate obtuse mould = {{c4::Rhizopus, Absidia, Mucor}}; Dimorphic (37°C yeast / 25°C mould) = {{c5::Histoplasma, Blastomyces, Coccidioides, Paracoccidioides, Sporothrix, Talaromyces}}.",
-    "answer": "<b>Atypical fungus (non-cultivable, cysts):</b> <i>Pneumocystis jirovecii</i> (diagnosed by PCR/GMS).",
+    "question": "<b>Fungal classification:</b><ul class=\"micro-bullets\"><li>Yeast = {{c1::<i>Cryptococcus</i>}}</li><li>Yeast-like = {{c2::<i>Candida, Malassezia, Trichosporon</i>}}</li><li>Septate acute dichotomous mould = {{c3::<i>Aspergillus</i>}}</li><li>Aseptate obtuse mould = {{c4::<i>Rhizopus, Absidia, Mucor</i>}}</li><li>Dimorphic (37°C yeast / 25°C mould) = {{c5::<i>Histoplasma, Blastomyces, Coccidioides, Paracoccidioides, Sporothrix, Talaromyces</i>}}</li></ul>",
+    "answer": "<b>Atypical fungus (non-cultivable, cysts):</b> <i>Pneumocystis jirovecii</i> (diagnosed by PCR/GMS).<br><table class=\"word-table\"><thead><tr><th>Fungal Group</th><th>Examples</th><th>Hyphae / Diagnostic Note</th></tr></thead><tbody><tr><td>Yeast</td><td><i>Cryptococcus</i></td><td>Encapsulated budding yeast (India ink +ve)</td></tr><tr><td>Yeast-like</td><td><i>Candida, Malassezia, Trichosporon</i></td><td>Forms pseudohyphae</td></tr><tr><td>Septate acute mould</td><td><i>Aspergillus</i></td><td>Dichotomous 45° branching</td></tr><tr><td>Aseptate obtuse mould</td><td><i>Rhizopus, Absidia, Mucor</i></td><td>Broad ribbon hyphae (90°)</td></tr><tr><td>Dimorphic fungi</td><td><i>Histoplasma, Blastomyces, Coccidioides, Paracoccidioides, Sporothrix, Talaromyces</i></td><td>37°C yeast / 25°C mould</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2187,7 +2187,7 @@
   },
   {
     "id": "micro_pdf_fungal_spores_markers",
-    "question": "Sexual spores: {{c1::Ascospores}} (septate), {{c2::Basidiospores}} (yeast except Candida), {{c3::Zygospores}} (aseptate). Invasive markers: {{c4::β-D-Glucan}} (+ve in <i>Candida, Aspergillus, Pneumocystis</i>) and {{c5::Galactomannan}} (specific for {{c6::Aspergillus}}).",
+    "question": "<b>Sexual spores:</b><ul class=\"micro-bullets\"><li>{{c1::Ascospores}} (septate)</li><li>{{c2::Basidiospores}} (yeast except Candida)</li><li>{{c3::Zygospores}} (aseptate). Invasive markers: {{c4::β-D-Glucan}} (+ve in <i>Candida, Aspergillus, Pneumocystis</i>) and {{c5::Galactomannan}} (specific for {{c6::Aspergillus}}).</li></ul>",
     "answer": "<b>Chlamydospores:</b> Formed by <i>Candida</i> under special conditions.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2202,8 +2202,8 @@
   },
   {
     "id": "micro_pdf_virus_classification",
-    "question": "Enveloped DNA viruses (HHP): {{c1::Hepadna (HBV), Herpes (HHV), Pox}}. Non-enveloped DNA (PPAP): {{c2::Papilloma, Polyoma, Adeno, Parvo}}. Non-enveloped RNA (PC-HAR): {{c3::Picorna, Calici, Hepe, Astro, Reo}}. Paradox NA: {{c4::ssDNA = Parvo; dsRNA = Rota}}.",
-    "answer": "<b>Size:</b> Biggest virus = Poxvirus; Smallest virus = Parvovirus.<div class=\"card-img-wrapper\"><br><img src=\"micro_p15_1.jpg\"></div>",
+    "question": "<b>Virus Classification:</b><ul class=\"micro-bullets\"><li>Enveloped DNA (HHP): {{c1::Hepadna (HBV), Herpes (HHV), Pox}}</li><li>Non-enveloped DNA (PPAP): {{c2::Papilloma, Polyoma, Adeno, Parvo}}</li><li>Non-enveloped RNA (CPR): {{c3::Calici, Picorna, Reo, Astro, Hepe}}</li><li>Segmented (BOAR): {{c4::Bunya, Orthomyxo, Arena, Reo}}</li></ul>",
+    "answer": "<b>Size:</b> Biggest virus = Poxvirus; Smallest virus = Parvovirus.<br><table class=\"word-table\"><thead><tr><th>Nucleic Acid / Envelope</th><th>Virus Families</th></tr></thead><tbody><tr><td>Enveloped DNA (HHP)</td><td>Hepadna (HBV), Herpes (HHV), Pox</td></tr><tr><td>Non-enveloped DNA (PPAP)</td><td>Papilloma, Polyoma, Adeno, Parvo</td></tr><tr><td>Non-enveloped RNA (CPR)</td><td>Calici, Picorna, Reo (dsRNA, segmented), Astro, Hepe</td></tr><tr><td>Segmented Viruses (BOAR)</td><td>Bunya, Orthomyxo (Influenza), Arena, Reo (Rotavirus)</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p15_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2217,7 +2217,7 @@
   },
   {
     "id": "micro_pdf_virus_na_shapes",
-    "question": "Viral genomes & shapes: {{c1::HIV}} (2 RNA copies), {{c2::Influenza}} (8 segments), {{c3::Rotavirus}} (11 segments), {{c4::HBV}} (partially ds circular), {{c5::HPV}} (completely ds circular). Shapes: Pox = {{c6::Box}}, Rabies = {{c7::Bullet}}, Ebola = {{c8::Filamentous}}.",
+    "question": "<b>Viral genomes & shapes:</b><ul class=\"micro-bullets\"><li>{{c1::HIV}} (2 RNA copies)</li><li>{{c2::Influenza}} (8 segments)</li><li>{{c3::Rotavirus}} (11 segments)</li><li>{{c4::HBV}} (partially ds circular)</li><li>{{c5::HPV}} (completely ds circular). Shapes: Pox = {{c6::Box}}</li><li>Rabies = {{c7::Bullet}}</li><li>Ebola = {{c8::Filamentous}}.</li></ul>",
     "answer": "<b>Inclusion bodies:</b> Intranuclear = HSV (Cowdry A), CMV (Owl eye), YFV (Torres/Councilman); Intracytoplasmic = Rabies (Negri).<div class=\"card-img-wrapper\"><br><img src=\"micro_p16_8.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2232,7 +2232,7 @@
   },
   {
     "id": "micro_pdf_virus_cpe_assays",
-    "question": "Cytopathic effects: Measles = {{c1::Syncytium}}; Adenovirus = {{c2::Granular clumping / bunch of grapes}}; HSV = {{c3::Ballooning}}; Enterovirus = {{c4::Crenation}}. Viral quantification: {{c5::Pock assay}} (CAM of egg) vs {{c6::Plaque assay}} (tissue culture, M/C).",
+    "question": "<b>Cytopathic effects:</b><ul class=\"micro-bullets\"><li>Measles = {{c1::Syncytium}}</li><li>Adenovirus = {{c2::Granular clumping / bunch of grapes}}</li><li>HSV = {{c3::Ballooning}}</li><li>Enterovirus = {{c4::Crenation}}. Viral quantification: {{c5::Pock assay}} (CAM of egg) vs {{c6::Plaque assay}} (tissue culture, M/C).</li></ul>",
     "answer": "<b>Dengue timing:</b> <5 days symptoms → detect virus (PCR/NS1 Ag); ≥5 days → detect Ab.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2246,7 +2246,7 @@
   },
   {
     "id": "micro_pdf_protozoa_locomotory",
-    "question": "Protozoa locomotory organs: Cilia = {{c1::Balantidium coli}}; Pseudopodia = {{c2::Entamoeba histolytica}} & free-living amoebae ({{c3::Naegleria, Acanthamoeba, Balamuthia, Sappinia}}); Flagella = {{c4::Giardia, Leishmania, Trypanosoma, Trichomonas}}; None = {{c5::Sporozoa/Coccidia}}.",
+    "question": "<b>Protozoa locomotory organs:</b><ul class=\"micro-bullets\"><li>Cilia = {{c1::Balantidium coli}}</li><li>Pseudopodia = {{c2::Entamoeba histolytica}} & free-living amoebae ({{c3::Naegleria, Acanthamoeba, Balamuthia, Sappinia}})</li><li>Flagella = {{c4::Giardia, Leishmania, Trypanosoma, Trichomonas}}</li><li>None = {{c5::Sporozoa/Coccidia}}.</li></ul>",
     "answer": "<b>Acid-fast opportunistic protozoa:</b> <i>Cryptosporidium</i> (autoinfection), <i>Cyclospora, Cystoisospora</i>.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2261,7 +2261,7 @@
   },
   {
     "id": "micro_pdf_helminth_eggs_cancer",
-    "question": "Non-bile stained eggs (NEHA): {{c1::Necator, Enterobius, H. nana, Ancylostoma}}. Autoinfective helminths: {{c2::T. solium, H. nana, Enterobius, Strongyloides}}. Cancers: {{c3::S. haematobium}} (Bladder Ca), {{c4::S. japonicum}} (Colon Ca), {{c5::Clonorchis/Opisthorchis}} (Cholangiocarcinoma).",
+    "question": "<b>Non-bile stained eggs (NEHA):</b><ul class=\"micro-bullets\"><li>{{c1::Necator, Enterobius, H. nana, Ancylostoma}}. Autoinfective helminths: {{c2::T. solium, H. nana, Enterobius, Strongyloides}}. Cancers: {{c3::S. haematobium}} (Bladder Ca)</li><li>{{c4::S. japonicum}} (Colon Ca)</li><li>{{c5::Clonorchis/Opisthorchis}} (Cholangiocarcinoma).</li></ul>",
     "answer": "<b>Anemia:</b> Megaloblastic = <i>D. latum</i>; Iron deficiency = Hookworm, <i>Trichuris</i>. <b>Ovoviviparous:</b> <i>Strongyloides</i>.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2276,8 +2276,8 @@
   },
   {
     "id": "micro_pdf_hand_hygiene_ppe",
-    "question": "Hand hygiene: {{c1::Handwash (soap & water, 40–60 sec)}} for visibly soiled hands > {{c2::Handrub (20–30 sec)}}. PPE Donning: {{c3::Hand hygiene → Gown → Mask → Goggles/Face shield → Gloves}}. Doffing: {{c4::Gloves → Gown → Goggles/Face shield → Mask → Hand hygiene}}.",
-    "answer": "<b>WHO 5 moments:</b> Before & after patient, before & after procedures/fluid exposure, after patient surroundings.<div class=\"card-img-wrapper\"><br><img src=\"micro_p21_1.jpg\"></div>",
+    "question": "<b>Hand Hygiene &amp; PPE Sequence:</b><ul class=\"micro-bullets\"><li>{{c1::Handwash (40–60 sec)}} for visibly soiled hands vs {{c2::Handrub (20–30 sec)}}</li><li>Donning: {{c3::Hand hygiene → Gown → Mask → Goggles → Gloves}}</li><li>Doffing: {{c4::Gloves → Goggles → Gown → Mask → Hand hygiene}}</li></ul>",
+    "answer": "<b>WHO 5 moments:</b> Before & after patient, before & after procedures/fluid exposure, after patient surroundings.<br><table class=\"word-table\"><thead><tr><th>Step / Procedure</th><th>Exact Sequence / Timing</th></tr></thead><tbody><tr><td>Handwash (soap &amp; water)</td><td>40–60 sec (visibly soiled hands, <i>C. diff</i>)</td></tr><tr><td>Alcohol Handrub</td><td>20–30 sec</td></tr><tr><td>PPE Donning</td><td>Hand hygiene → Gown → Mask → Goggles → Gloves</td></tr><tr><td>PPE Doffing</td><td>Gloves → Goggles → Gown → Mask → Hand hygiene</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p21_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2290,7 +2290,7 @@
   },
   {
     "id": "micro_pdf_bmw_segregation",
-    "question": "BMW Bags: {{c1::Yellow}} (soiled cotton, tissues, medicines, blood bags → Incineration); {{c2::Red}} (plastic urine bags, rubber gloves → Autoclave + Recycling); {{c3::White}} (metallic sharps/needles → NaOCl + shredding/encapsulation); {{c4::Blue}} (glass/metals → NaOCl + recycling).",
+    "question": "<b>BMW Bags:</b><ul class=\"micro-bullets\"><li>{{c1::Yellow}} (soiled cotton, tissues, medicines, blood bags → Incineration)</li><li>{{c2::Red}} (plastic urine bags, rubber gloves → Autoclave + Recycling)</li><li>{{c3::White}} (metallic sharps/needles → NaOCl + shredding/encapsulation)</li><li>{{c4::Blue}} (glass/metals → NaOCl + recycling).</li></ul>",
     "answer": "<b>Mercury spill:</b> Aspirate in syringe → store in container with water → handover to BMW collectors.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2304,7 +2304,7 @@
   },
   {
     "id": "micro_pdf_sterilization_controls",
-    "question": "Sterilization biological controls: {{c1::Autoclave (121°C, 15 min, 15 psi)}} & {{c2::H2O2 Plasma}} = <i>Bacillus stearothermophilus</i>; {{c3::Hot air oven (160°C, 2 hr)}} & {{c4::ETO}} = <i>Bacillus subtilis / atrophaeus</i>; {{c5::Ionising radiation}} = <i>Bacillus pumilus</i>.",
+    "question": "<b>Sterilization biological controls:</b><ul class=\"micro-bullets\"><li>{{c1::Autoclave (121°C, 15 min, 15 psi)}} & {{c2::H2O2 Plasma}} = <i>Bacillus stearothermophilus</i></li><li>{{c3::Hot air oven (160°C, 2 hr)}} & {{c4::ETO}} = <i>Bacillus subtilis / atrophaeus</i></li><li>{{c5::Ionising radiation}} = <i>Bacillus pumilus</i>.</li></ul>",
     "answer": "<b>Media exceptions:</b> Loeffler's serum slope & LJ medium are sterilized by <b>Inspissation</b> (not Autoclave).",
     "explanation": "",
     "clinical_pearl": "",
@@ -2318,7 +2318,7 @@
   },
   {
     "id": "micro_pdf_disinfection_spaulding",
-    "question": "Spaulding's classification: {{c1::Critical}} (sterile site, surgical instruments) → Sterilisation > HLD; {{c2::Semi-critical}} (mucous membrane, flexible endoscopes) → {{c3::HLD (Glutaraldehyde > OPA)}}; {{c4::Non-critical}} (intact skin, stethoscope) → ILD/LLD. Blood spill: {{c5::1% Na hypochlorite}}.",
+    "question": "<b>Spaulding's classification:</b><ul class=\"micro-bullets\"><li>{{c1::Critical}} (sterile site, surgical instruments) → Sterilisation > HLD</li><li>{{c2::Semi-critical}} (mucous membrane, flexible endoscopes) → {{c3::HLD (Glutaraldehyde > OPA)}}</li><li>{{c4::Non-critical}} (intact skin, stethoscope) → ILD/LLD. Blood spill: {{c5::1% Na hypochlorite}}.</li></ul>",
     "answer": "<b>Disinfectant tests:</b> Chick-Martin (with organic matter), Rideal-Walker (without organic matter), Kelsey-Sykes (capacity), Maurer's (in-use).",
     "explanation": "",
     "clinical_pearl": "",
@@ -2332,7 +2332,7 @@
   },
   {
     "id": "micro_pdf_innate_vs_acquired",
-    "question": "Innate immunity: {{c1::immediate (3–4 hrs)}}, recognizes genetic patterns via {{c2::PRR}}, non-specific, no memory. Acquired immunity: {{c3::5–7 days}}, antigens via {{c4::APC}}, T-cells (CMI) & B-cells (Humoral), specific with memory. MHC gene is on {{c5::Chromosome 6p}}.",
+    "question": "<b>Innate immunity:</b><ul class=\"micro-bullets\"><li>{{c1::immediate (3–4 hrs)}}</li><li>recognizes genetic patterns via {{c2::PRR}}</li><li>non-specific</li><li>no memory. Acquired immunity: {{c3::5–7 days}}</li><li>antigens via {{c4::APC}}</li><li>T-cells (CMI) & B-cells (Humoral)</li><li>specific with memory. MHC gene is on {{c5::Chromosome 6p}}.</li></ul>",
     "answer": "<b>Passive acquired immunity:</b> Maternal IgG, PEP IgG, blood transfusion IgG.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2345,7 +2345,7 @@
   },
   {
     "id": "micro_pdf_t_cell_superantigen",
-    "question": "T-cell activation needs 3 signals: Ag presentation ({{c1::MHC-I/II to TCR}}), Co-stimulatory ({{c2::B7 to CD28}}), and Cytokine ({{c3::IL-1/IL-2}}). {{c4::Superantigens}} (TSST, <i>S. aureus</i> enterotoxin) bind to the {{c5::lateral side of β-chain}} of MHC-II & TCR.",
+    "question": "<b>T-cell activation needs 3 signals:</b><ul class=\"micro-bullets\"><li>Ag presentation ({{c1::MHC-I/II to TCR}})</li><li>Co-stimulatory ({{c2::B7 to CD28}})</li><li>Cytokine ({{c3::IL-1/IL-2}}). {{c4::Superantigens}} (TSST, <i>S. aureus</i> enterotoxin) bind to the {{c5::lateral side of β-chain}} of MHC-II & TCR.</li></ul>",
     "answer": "<b>Th1 vs Th2:</b> IL-12 → Th1 → IFN-γ (CMI); IL-4,5 → Th2 → B-cells → Ab (HI).",
     "explanation": "",
     "clinical_pearl": "",
@@ -2359,7 +2359,7 @@
   },
   {
     "id": "micro_pdf_antibodies_classes",
-    "question": "Antibody classes: {{c1::IgM}} (pentamer, highest MW, 1st formed); {{c2::IgG}} (monomer, crosses placenta, highest serum concentration, IgG2 against capsulated bugs); {{c3::Secretory IgA}} (dimer, mucosal immunity); {{c4::IgD}} (B-cell receptor); {{c5::IgE}} (Type 1 hypersensitivity & parasites).",
+    "question": "<b>Antibody classes:</b><ul class=\"micro-bullets\"><li>{{c1::IgM}} (pentamer, highest MW, 1st formed)</li><li>{{c2::IgG}} (monomer, crosses placenta, highest serum concentration, IgG2 against capsulated bugs)</li><li>{{c3::Secretory IgA}} (dimer, mucosal immunity)</li><li>{{c4::IgD}} (B-cell receptor)</li><li>{{c5::IgE}} (Type 1 hypersensitivity & parasites).</li></ul>",
     "answer": "<b>Germinal centre of LN:</b> Somatic hypermutation, affinity maturation, class switching.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2373,7 +2373,7 @@
   },
   {
     "id": "micro_pdf_hypersensitivity_transplant",
-    "question": "Hypersensitivity: {{c1::Type 1}} (IgE, anaphylaxis, ABPA), {{c2::Type 2}} (cytotoxic, AIHA, Goodpasture), {{c3::Type 3}} (immune complex, Arthus, serum sickness, Type 2 lepra reaction), {{c4::Type 4}} (delayed CMI, Mantoux, Type 1 lepra reaction). {{c5::GVHD}} occurs in bone marrow/thymus allografts.",
+    "question": "<b>Hypersensitivity:</b><ul class=\"micro-bullets\"><li>{{c1::Type 1}} (IgE, anaphylaxis, ABPA)</li><li>{{c2::Type 2}} (cytotoxic, AIHA, Goodpasture)</li><li>{{c3::Type 3}} (immune complex, Arthus, serum sickness, Type 2 lepra reaction)</li><li>{{c4::Type 4}} (delayed CMI, Mantoux, Type 1 lepra reaction). {{c5::GVHD}} occurs in bone marrow/thymus allografts.</li></ul>",
     "answer": "<b>Graft rejection:</b> Hyperacute (hours, Type 2 HI); Acute/Chronic (Type 4 CMI).",
     "explanation": "",
     "clinical_pearl": "",
@@ -2387,8 +2387,8 @@
   },
   {
     "id": "micro_pdf_immunodeficiency_cdd",
-    "question": "IDD: {{c1::Bruton's}} (X-linked, BTK, no B-cells/Ig), {{c2::DiGeorge}} (22q11, 3rd/4th pouch, CATCH), {{c3::CGD}} (X-linked, Phox/NADPH oxidase, NBT +ve, <i>S. aureus</i>), {{c4::Chediak-Higashi}} (AR, LYST, giant granules, albinism). Complement: {{c5::C5b-C9 (MAC)}} deficiency → disseminated <i>Neisseria</i>.",
-    "answer": "<b>Other CDD:</b> C1/C4/C2 → SLE; C1 esterase → HAE; DAF → PNH.",
+    "question": "<b>Primary Immunodeficiency Disorders:</b><ul class=\"micro-bullets\"><li>{{c1::Bruton’s}} — X-linked BTK, no B-cells/Ig</li><li>{{c2::DiGeorge}} — 22q11, 3rd/4th pouch, CATCH</li><li>{{c3::CGD}} — X-linked Phox/NADPH oxidase, catalase +ve infections</li><li>{{c4::Wiskott-Aldrich}} — X-linked, eczema + small platelets + ↓ IgM</li><li>{{c5::Chediak-Higashi}} — AR LYST, albinism + giant granules</li></ul>",
+    "answer": "<b>Other CDD:</b> C1/C4/C2 → SLE; C1 esterase → HAE; DAF → PNH.<br><table class=\"word-table\"><thead><tr><th>Immunodeficiency</th><th>Defect &amp; Hallmark</th></tr></thead><tbody><tr><td>Bruton’s Agammaglobulinemia</td><td>X-linked BTK mutation → absent B cells &amp; ↓ all Ig</td></tr><tr><td>DiGeorge Syndrome</td><td>22q11.2 deletion (3rd/4th pouch) → Thymic aplasia (CATCH-22)</td></tr><tr><td>CGD</td><td>X-linked NADPH oxidase (Phox) → catalase +ve infections (<i>S. aureus</i>)</td></tr><tr><td>Wiskott-Aldrich</td><td>X-linked WAS gene → Wiskott Triad (Eczema, Thrombocytopenia, ↓ IgM / ↑ IgA, IgE)</td></tr><tr><td>Chediak-Higashi</td><td>AR LYST defect → giant granules + albinism</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2401,7 +2401,7 @@
   },
   {
     "id": "micro_pdf_meningitis_signs",
-    "question": "Meningeal signs: {{c1::Brudzinski's sign}} = involuntary flexion of hips & knees on neck flexion; {{c2::Kernig's sign}} = resistance to knee extension when hip is flexed.",
+    "question": "<b>Meningeal signs:</b><ul class=\"micro-bullets\"><li>{{c1::Brudzinski's sign}} = involuntary flexion of hips & knees on neck flexion</li><li>{{c2::Kernig's sign}} = resistance to knee extension when hip is flexed.</li></ul>",
     "answer": "<b>ABM M/C:</b> Adults = Pneumococcus; Children = <i>H. influenzae</i> b; Neonates = GBS (world), <i>E. coli</i> (India), Listeria.<div class=\"card-img-wrapper\"><br><img src=\"micro_p29_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2430,7 +2430,7 @@
   },
   {
     "id": "micro_pdf_meningitis_lab_bugs",
-    "question": "Adult ABM: {{c1::Pneumococcus}} (GPC pairs, optochin sensitive), {{c2::Meningococcus}} (intracellular GNC pairs, Thayer-Martin, maltose fermenter), {{c3::H. influenzae b}} (satellitism around <i>S. aureus</i> on blood agar). Neonatal {{c4::Listeria}} shows {{c5::tumbling motility at 22°C}} (non-motile at 37°C).",
+    "question": "<b>Adult ABM:</b><ul class=\"micro-bullets\"><li>{{c1::Pneumococcus}} (GPC pairs, optochin sensitive)</li><li>{{c2::Meningococcus}} (intracellular GNC pairs, Thayer-Martin, maltose fermenter)</li><li>{{c3::H. influenzae b}} (satellitism around <i>S. aureus</i> on blood agar). Neonatal {{c4::Listeria}} shows {{c5::tumbling motility at 22°C}} (non-motile at 37°C).</li></ul>",
     "answer": "<b>Rx:</b> Adults = Vancomycin + Ceftriaxone; Neonates = Ampicillin + Ceftriaxone.<div class=\"card-img-wrapper\"><br><img src=\"micro_p30_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2445,7 +2445,7 @@
   },
   {
     "id": "micro_pdf_viral_encephalitis",
-    "question": "Viral encephalitis: {{c1::HSV-1}} (M/C sporadic temporal lobe, Rx Acyclovir), {{c2::JC virus}} (PML white brain disease), {{c3::JE}} (M/C overall, <i>Culex</i>, SA-14-14-2 live vaccine), {{c4::Nipah}} (fruit bat), {{c5::Rabies}} (Saliva PCR > CSF; DFA skin nape of neck), {{c6::Measles SSPE}} (7–10 yrs later).",
+    "question": "<b>Viral encephalitis:</b><ul class=\"micro-bullets\"><li>{{c1::HSV-1}} (M/C sporadic temporal lobe, Rx Acyclovir), {{c2::JC virus}} (PML white brain disease), {{c3::JE}} (M/C overall, <i>Culex</i>, SA-14-14-2 live vaccine), {{c4::Nipah}} (fruit bat), {{c5::Rabies}} (Saliva PCR > CSF; DFA skin nape of neck), {{c6::Measles SSPE}} (7–10 yrs later).</li></ul>",
     "answer": "<b>Rabies PEP:</b> Wash with soap & water → antiseptics → Ig → killed vaccine in deltoid.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2460,7 +2460,7 @@
   },
   {
     "id": "micro_pdf_parasitic_encephalitis",
-    "question": "Free-living amoebic encephalitis: {{c1::Naegleria fowleri}} (acute PAM, lobe-like pseudopodia, Rx Liposomal Amphotericin B), {{c2::Sappinia}} (bilobed nucleus), {{c3::Acanthamoeba}} (chronic GAE & contact lens keratitis, thorn-like pseudopodia), {{c4::Balamuthia}} (branching pseudopodia).",
+    "question": "<b>Free-living amoebic encephalitis:</b><ul class=\"micro-bullets\"><li>{{c1::Naegleria fowleri}} (acute PAM, lobe-like pseudopodia, Rx Liposomal Amphotericin B)</li><li>{{c2::Sappinia}} (bilobed nucleus)</li><li>{{c3::Acanthamoeba}} (chronic GAE & contact lens keratitis, thorn-like pseudopodia)</li><li>{{c4::Balamuthia}} (branching pseudopodia).</li></ul>",
     "answer": "<b>Transmission:</b> Soil & freshwater swimming.<div class=\"card-img-wrapper\"><br><img src=\"micro_p32_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2475,7 +2475,7 @@
   },
   {
     "id": "micro_pdf_polio_opv_fipv",
-    "question": "Poliovirus (stool PCR): 99% asymptomatic, 1% meningitis, {{c1::0.1% acute flaccid paralysis}} (1:1000 iceberg). {{c2::OPV (Sabin, live)}} complications: VDPV (Type 2) & VAPP (Type 3). {{c3::fIPV (Salk, killed)}} given at 6, 14 weeks & 9 months.",
+    "question": "<b>Poliovirus (stool PCR):</b><ul class=\"micro-bullets\"><li>99% asymptomatic</li><li>1% meningitis</li><li>{{c1::0.1% acute flaccid paralysis}} (1:1000 iceberg). {{c2::OPV (Sabin, live)}} complications: VDPV (Type 2) & VAPP (Type 3). {{c3::fIPV (Salk, killed)}} given at 6</li><li>14 weeks & 9 months.</li></ul>",
     "answer": "<b>VDPV:</b> Type 2; <b>VAPP:</b> Type 3.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2490,8 +2490,8 @@
   },
   {
     "id": "micro_pdf_botulism_vs_tetanus",
-    "question": "{{c1::Clostridium botulinum}} (botulinum toxin) blocks {{c2::Acetylcholine}} → {{c3::flaccid paralysis}}; {{c4::Clostridium tetani}} (tetanospasmin) blocks {{c5::Glycine & GABA}} → {{c6::spastic paralysis}}. Both grow on RCM; toxin detected by ELISA; Rx Antitoxin + Metronidazole/Penicillin.",
-    "answer": "<b>Tetanus PEP:</b> Clean wound ≥3 doses needs Td if ≥10 yrs; Dirty wound ≥3 doses needs Td if ≥5 yrs; <3/unknown dirty wound needs Td + Ig.",
+    "question": "{{c1::Clostridium botulinum}} (botulinum toxin) blocks {{c2::Acetylcholine}} → {{c3::flaccid paralysis}}, {{c4::Clostridium tetani}} (tetanospasmin) blocks {{c5::Glycine & GABA}} → {{c6::spastic paralysis}}. Both grow on RCM",
+    "answer": "<b>Tetanus PEP:</b> Clean wound ≥3 doses needs Td if ≥10 yrs; Dirty wound ≥3 doses needs Td if ≥5 yrs; <3/unknown dirty wound needs Td + Ig.<br><b>Note:</b> toxin detected by ELISA; Rx Antitoxin + Metronidazole/Penicillin.",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2505,7 +2505,7 @@
   },
   {
     "id": "micro_pdf_infective_endocarditis",
-    "question": "Infective Endocarditis: Vascular = {{c1::Janeway lesions}} (painless bleeding spots on palms/soles); Immunological = {{c2::Osler's nodes}} (painful nodules) & {{c3::Roth's spots}} (retinal hemorrhages). Etiology: Native = {{c4::S. aureus}}; Early prosthetic (<1 yr) = {{c5::S. epidermidis}}; Late (>1 yr) = {{c6::S. viridans}}.",
+    "question": "<b>Infective Endocarditis:</b><ul class=\"micro-bullets\"><li>Vascular = {{c1::Janeway lesions}} (painless bleeding spots on palms/soles)</li><li>Immunological = {{c2::Osler's nodes}} (painful nodules) & {{c3::Roth's spots}} (retinal hemorrhages). Etiology: Native = {{c4::S. aureus}}</li><li>Early prosthetic (<1 yr) = {{c5::S. epidermidis}}</li><li>Late (>1 yr) = {{c6::S. viridans}}.</li></ul>",
     "answer": "<b>Modified Duke's:</b> 2 major, OR 1 major + 3 minor, OR 5 minor.<div class=\"card-img-wrapper\"><br><img src=\"micro_p34_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2520,7 +2520,7 @@
   },
   {
     "id": "micro_pdf_arf_jones",
-    "question": "Acute Rheumatic Fever (non-suppurative GAS complication) Major Jones criteria: {{c1::Pancarditis, Arthritis (migratory polyarthritis; mono in high-risk), Sydenham's chorea, Subcutaneous nodules, Erythema marginatum}}. Rx: {{c2::Penicillin}} (Erythromycin if allergic).",
+    "question": "<b>Acute Rheumatic Fever (GAS) — Revised Jones Criteria:</b><ul class=\"micro-bullets\"><li>Major criteria: {{c1::Pancarditis, Arthritis (migratory polyarthritis), Subcutaneous nodules, Erythema marginatum, Sydenham chorea}}</li><li>Essential: {{c2::Evidence of preceding Group A Strep (ASO / Anti-DNase B)}}</li><li>Secondary prophylaxis: {{c3::Inj. Benzathine Penicillin every 21 days}}</li></ul>",
     "answer": "<b>Diagnosis:</b> 2 major OR 1 major + 2 minor OR 3 minor + past h/o ARF.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2535,7 +2535,7 @@
   },
   {
     "id": "micro_pdf_hiv_structure_staging",
-    "question": "HIV structural genes: {{c1::env}} (gp120, gp41), {{c2::gag}} (p24), {{c3::pol}} (RT, protease, integrase). Stage 3: {{c4::Oral candidiasis}} (scraped off) vs {{c5::Oral hairy leukoplakia (EBV)}} (not removed), Pulmonary TB. Stage 4 (AIDS): {{c6::Kaposi's sarcoma (M/C cancer)}}.",
+    "question": "<b>HIV structural genes:</b><ul class=\"micro-bullets\"><li>{{c1::env}} (gp120, gp41)</li><li>{{c2::gag}} (p24)</li><li>{{c3::pol}} (RT, protease, integrase). Stage 3: {{c4::Oral candidiasis}} (scraped off) vs {{c5::Oral hairy leukoplakia (EBV)}} (not removed)</li><li>Pulmonary TB. Stage 4 (AIDS): {{c6::Kaposi's sarcoma (M/C cancer)}}.</li></ul>",
     "answer": "<b>Rx:</b> TLD (Tenofovir + Lamivudine + Dolutegravir) lifelong; PEP = TLD × 28 days.<div class=\"card-img-wrapper\"><br><img src=\"micro_p37_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2550,7 +2550,7 @@
   },
   {
     "id": "micro_pdf_hiv_cd4_diagnosis",
-    "question": "HIV CD4 opportunistic infections: <500 = {{c1::TB, Candida, VZV}}; <200 = {{c2::Cryptosporidium, Pneumocystis}}; <100 = {{c3::Toxoplasma, Histoplasma}}; <50 = {{c4::MAC, Cryptococcus, CMV}}. Congenital HIV: {{c5::Dried blood spot PCR}} at 6 wks, 6 mo, 12 mo → Ab at 18 mo.",
+    "question": "<b>HIV CD4 opportunistic infections:</b><ul class=\"micro-bullets\"><li><500 = {{c1::TB, Candida, VZV}}</li><li><200 = {{c2::Cryptosporidium, Pneumocystis}}</li><li><100 = {{c3::Toxoplasma, Histoplasma}}</li><li><50 = {{c4::MAC, Cryptococcus, CMV}}. Congenital HIV: {{c5::Dried blood spot PCR}} at 6 wks, 6 mo, 12 mo → Ab at 18 mo.</li></ul>",
     "answer": "<b>Window period (3 wks–3 mo):</b> PCR > p24 Ag. NACO: 2 +ve if symptomatic, 3 +ve if asymptomatic.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2565,8 +2565,8 @@
   },
   {
     "id": "micro_pdf_vhf_viruses",
-    "question": "VHF: {{c1::KFD}} (Ixodid tick, monkey amplifier, Karnataka), {{c2::Dengue}} (<i>Aedes aegypti</i>, re-infection ADE → DHF/DSS), {{c3::Yellow fever}} (absent in India, 17-D live vaccine), {{c4::CCHF}} (Ixodid tick, Gujarat), {{c5::Ebola/Marburg}} (fruit bat, septic shock).",
-    "answer": "<b>Dengue Ix:</b> <5 days = PCR/NS1 Ag; ≥5 days = Ab detection.",
+    "question": "<b>Viral Hemorrhagic Fevers:</b><ul class=\"micro-bullets\"><li>{{c1::KFD}} — Ixodid tick, monkey amplifier, Karnataka</li><li>{{c2::Dengue}} — <i>Aedes aegypti</i>, ADE → DHF/DSS</li><li>{{c3::Yellow fever}} — Councilman bodies, 17D vaccine</li><li>{{c4::Ebola}} — fruit bat reservoir, filamentous filovirus</li></ul>",
+    "answer": "<b>Dengue Ix:</b> <5 days = PCR/NS1 Ag; ≥5 days = Ab detection.<br><table class=\"word-table\"><thead><tr><th>Viral Hemorrhagic Fever</th><th>Vector &amp; Key Pearl</th></tr></thead><tbody><tr><td>Kyasanur Forest Disease (KFD)</td><td>Ixodid tick (<i>Haemaphysalis</i>); monkey amplifier; Karnataka</td></tr><tr><td>Dengue</td><td><i>Aedes aegypti</i>; re-infection ADE → DHF/DSS; NS1 Ag early</td></tr><tr><td>Yellow Fever</td><td><i>Aedes aegypti</i>; Councilman bodies in liver; 17D live vaccine</td></tr><tr><td>Ebola / Marburg</td><td>Fruit bats; filovirus (filamentous); extreme biosafety</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2580,7 +2580,7 @@
   },
   {
     "id": "micro_pdf_leishmaniasis_ld",
-    "question": "Leishmaniasis (Vector: {{c1::Sandfly / Phlebotomus}}; Bihar endemic): {{c2::L. tropica}} (Oriental sore), {{c3::L. braziliensis}} (Espundia), {{c4::L. donovani}} (Kala-azar → PKDL). PBS shows {{c5::amastigote LD bodies with kinetoplast}} inside macrophages. DOC: {{c6::Liposomal Amphotericin B / Miltefosine}}.",
+    "question": "<b>Leishmaniasis (Vector:</b><ul class=\"micro-bullets\"><li>{{c1::Sandfly / Phlebotomus}}</li><li>Bihar endemic): {{c2::L. tropica}} (Oriental sore), {{c3::L. braziliensis}} (Espundia), {{c4::L. donovani}} (Kala-azar → PKDL). PBS shows {{c5::amastigote LD bodies with kinetoplast}} inside macrophages. DOC: {{c6::Liposomal Amphotericin B / Miltefosine}}.</li></ul>",
     "answer": "<b>Rapid test:</b> Detects Ab against rK39 Ag.<div class=\"card-img-wrapper\"><br><img src=\"micro_p40_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2609,9 +2609,24 @@
     "is_io": false
   },
   {
-    "id": "micro_pdf_malaria_vivax_falciparum",
-    "question": "Malaria PBS: {{c1::P. vivax}} (pLDH, single ring, schizont seen, round gametocyte, {{c2::Schuffner's dots}}) vs {{c3::P. falciparum}} (pLDH + HRP-2, {{c4::multiple rings}}, no schizont in PBS, {{c5::banana/sickle gametocyte}}, {{c6::Maurer's clefts}}).",
-    "answer": "<b>Complications:</b> Cerebral malaria, Blackwater fever, ATN (<i>P. falciparum</i>); Nephrotic syndrome (<i>P. malariae</i>). <b>Rx:</b> <i>P. vivax</i> = CQ + Primaquine; <i>P. falciparum</i> = ACT.<div class=\"card-img-wrapper\"><br><img src=\"micro_p42_5.jpg\"></div>",
+    "id": "micro_pdf_malaria_vf_1",
+    "question": "<b><i>Plasmodium vivax</i> PBS &amp; RDT:</b><ul class=\"micro-bullets\"><li>RDT antigen: {{c1::pLDH}}</li><li>Morphology: {{c2::Single ring, schizont seen, round gametocyte}}</li><li>RBC stippling: {{c3::Schuffner’s dots}}</li></ul>",
+    "answer": "<b>Complications:</b> Cerebral malaria, Blackwater fever, ATN (<i>P. falciparum</i>); Nephrotic syndrome (<i>P. malariae</i>). <b>Rx:</b> <i>P. vivax</i> = CQ + Primaquine; <i>P. falciparum</i> = ACT.<br><table class=\"word-table\"><thead><tr><th>Feature (PBS / RDT)</th><th><i>P. vivax</i></th><th><i>P. falciparum</i></th></tr></thead><tbody><tr><td>RDT Antigen</td><td>pLDH</td><td>pLDH + HRP-2</td></tr><tr><td>Rings &amp; Schizont</td><td>Single ring; schizont seen in PBS</td><td>Multiple rings (accole); NO schizont in PBS</td></tr><tr><td>Gametocyte</td><td>Round</td><td>Banana / sickle-shaped</td></tr><tr><td>RBC Stippling</td><td>Schuffner’s dots</td><td>Maurer’s clefts</td></tr><tr><td>Treatment</td><td>Chloroquine + Primaquine</td><td>ACT (Artemisinin combination)</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p42_5.jpg\"></div>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Parasitology",
+      "CVS",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_malaria_vf_2",
+    "question": "<b><i>Plasmodium falciparum</i> PBS &amp; RDT:</b><ul class=\"micro-bullets\"><li>RDT antigens: {{c1::pLDH + HRP-2}}</li><li>Morphology: {{c2::Multiple rings, NO schizont, banana/sickle gametocyte}}</li><li>RBC clefts: {{c3::Maurer’s clefts}}</li></ul>",
+    "answer": "<b>Complications:</b> Cerebral malaria, Blackwater fever, ATN (<i>P. falciparum</i>); Nephrotic syndrome (<i>P. malariae</i>). <b>Rx:</b> <i>P. vivax</i> = CQ + Primaquine; <i>P. falciparum</i> = ACT.<br><table class=\"word-table\"><thead><tr><th>Feature (PBS / RDT)</th><th><i>P. vivax</i></th><th><i>P. falciparum</i></th></tr></thead><tbody><tr><td>RDT Antigen</td><td>pLDH</td><td>pLDH + HRP-2</td></tr><tr><td>Rings &amp; Schizont</td><td>Single ring; schizont seen in PBS</td><td>Multiple rings (accole); NO schizont in PBS</td></tr><tr><td>Gametocyte</td><td>Round</td><td>Banana / sickle-shaped</td></tr><tr><td>RBC Stippling</td><td>Schuffner’s dots</td><td>Maurer’s clefts</td></tr><tr><td>Treatment</td><td>Chloroquine + Primaquine</td><td>ACT (Artemisinin combination)</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p42_5.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2625,7 +2640,7 @@
   },
   {
     "id": "micro_pdf_babesiosis_toxoplasma",
-    "question": "{{c1::Babesia}} (Ixodid tick) shows {{c2::Maltese cross merozoites}} in RBCs (Rx Atovaquone ± Azithromycin). {{c3::Toxoplasma}} (cat oocysts) congenital triad: {{c4::Chorioretinitis, Hydrocephalus, Diffuse brain calcifications}}; acute vs chronic by {{c5::IgG avidity}} (Rx Pyrimethamine+Sulfadiazine; Pregnancy: {{c6::Spiramycin}}).",
+    "question": "{{c1::Babesia}} (Ixodid tick) shows {{c2::Maltese cross merozoites}} in RBCs (Rx Atovaquone ± Azithromycin). {{c3::Toxoplasma}} (cat oocysts) congenital triad: {{c4::Chorioretinitis, Hydrocephalus, Diffuse brain calcifications}}, acute vs chronic by {{c5::IgG avidity}} (Rx Pyrimethamine+Sulfadiazine; Pregnancy: {{c6::Spiramycin}}).",
     "answer": "<b>Toxoplasma smear:</b> Spindle-shaped tachyzoites; Sabin-Feldman dye test detects IgG.<div class=\"card-img-wrapper\"><br><img src=\"micro_p43_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2640,7 +2655,7 @@
   },
   {
     "id": "micro_pdf_schistosomiasis",
-    "question": "Schistosomiasis (blood fluke, Rx {{c1::Praziquantel}}): {{c2::S. haematobium}} (urine, {{c3::terminal spine}}, bladder cancer), {{c4::S. mansoni}} (stool, {{c5::lateral spine}}), {{c6::S. japonicum}} (stool, {{c7::lateral knob}}, colorectal cancer).",
+    "question": "<b>Schistosomiasis (blood fluke, Rx {{c1::Praziquantel}}):</b><ul class=\"micro-bullets\"><li>{{c2::S. haematobium}} (urine, {{c3::terminal spine}}, bladder cancer)</li><li>{{c4::S. mansoni}} (stool, {{c5::lateral spine}})</li><li>{{c6::S. japonicum}} (stool, {{c7::lateral knob}}, colorectal cancer).</li></ul>",
     "answer": "<b>Also known as:</b> Katayama fever / Swimmer's itch.<div class=\"card-img-wrapper\"><br><img src=\"micro_p44_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2655,7 +2670,7 @@
   },
   {
     "id": "micro_pdf_filariasis_microfilaria",
-    "question": "Filariasis (<i>Culex</i> vector): Lymphatic = {{c1::W. bancrofti}} (sheath +, no tail nuclei) & {{c2::B. malayi}} (sheath +, 2 tail nuclei), Rx DEC; Subcutaneous = {{c3::Loa loa}} (Calabar swelling, multiple tail nuclei) & {{c4::Onchocerca volvulus}} (River blindness, sheath -, Rx {{c5::Ivermectin}}).",
+    "question": "<ul class=\"micro-bullets\"><li>Filariasis (<i>Culex</i> vector): Lymphatic = {{c1::W. bancrofti}} (sheath +, no tail nuclei) & {{c2::B. malayi}} (sheath +, 2 tail nuclei), Rx DEC</li><li>Subcutaneous = {{c3::Loa loa}} (Calabar swelling, multiple tail nuclei) & {{c4::Onchocerca volvulus}} (River blindness, sheath -, Rx {{c5::Ivermectin}}).</li></ul>",
     "answer": "<b>DEC provocation test:</b> Give DEC tablet → larvae enter bloodstream in 30–60 min for daytime PBS.<div class=\"card-img-wrapper\"><br><img src=\"micro_p45_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2685,7 +2700,7 @@
   },
   {
     "id": "micro_pdf_pneumonia_typical_bugs",
-    "question": "Typical pneumonia M/C causes: Community = {{c1::Pneumococcus}}; Hospital = {{c2::S. aureus}}; Cystic fibrosis = {{c3::Pseudomonas}}; VAP = {{c4::Acinetobacter}}; Zoonotic horse = {{c5::Burkholderia mallei}}; Cattle = {{c6::Bacillus anthracis}} (medusa head/bamboo stick).",
+    "question": "<b>Typical pneumonia M/C causes:</b><ul class=\"micro-bullets\"><li>Community = {{c1::Pneumococcus}}</li><li>Hospital = {{c2::S. aureus}}</li><li>Cystic fibrosis = {{c3::Pseudomonas}}</li><li>VAP = {{c4::Acinetobacter}}</li><li>Zoonotic horse = {{c5::Burkholderia mallei}}</li><li>Cattle = {{c6::Bacillus anthracis}} (medusa head/bamboo stick).</li></ul>",
     "answer": "<b>Burkholderia:</b> <i>B. pseudomallei</i> (Melioidosis), <i>B. cepacia</i> (Cepacia syndrome from contaminated IVF).<div class=\"card-img-wrapper\"><br><img src=\"micro_p47_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2700,7 +2715,7 @@
   },
   {
     "id": "micro_pdf_atypical_pneumonia_bacterial",
-    "question": "Bacterial atypical pneumonia (Rx {{c1::Azithromycin > Levofloxacin}}): {{c2::Chlamydia}} (McCoy/HeLa cell culture), {{c3::Mycoplasma}} (M/C overall, PPLO agar {{c4::fried-egg colonies}}, no Gram stain), {{c5::Legionella}} (whirlpools/humidifiers, {{c6::BCYE agar}}, urine Ag).",
+    "question": "<b>Bacterial atypical pneumonia (Rx {{c1::Azithromycin > Levofloxacin}}):</b><ul class=\"micro-bullets\"><li>{{c2::Chlamydia}} (McCoy/HeLa cell culture)</li><li>{{c3::Mycoplasma}} (M/C overall, PPLO agar {{c4::fried-egg colonies}}, no Gram stain)</li><li>{{c5::Legionella}} (whirlpools/humidifiers, {{c6::BCYE agar}}, urine Ag).</li></ul>",
     "answer": "<b>Diagnosis:</b> PCR works for all three.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2715,7 +2730,7 @@
   },
   {
     "id": "micro_pdf_viral_parasitic_pneumonia",
-    "question": "Viral pneumonia: {{c1::Influenza}} (8 segments, HA/NA; pandemic = {{c2::Ag shift}}, epidemic = {{c3::Ag drift}}; Rx Oseltamivir), {{c4::Corona}} (spike/flower petal), {{c5::Adeno}} (satellite/spacecraft). Parasitic lung fluke: {{c6::Paragonimus westermani}} (operculated egg in stool & sputum, Rx Praziquantel).",
+    "question": "<b>Viral pneumonia:</b><ul class=\"micro-bullets\"><li>{{c1::Influenza}} (8 segments, HA/NA</li><li>pandemic = {{c2::Ag shift}}, epidemic = {{c3::Ag drift}}</li><li>Rx Oseltamivir), {{c4::Corona}} (spike/flower petal), {{c5::Adeno}} (satellite/spacecraft). Parasitic lung fluke: {{c6::Paragonimus westermani}} (operculated egg in stool & sputum, Rx Praziquantel).</li></ul>",
     "answer": "<b>Paragonimus egg:</b> Thickened abopercular end.<div class=\"card-img-wrapper\"><br><img src=\"micro_p49_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2731,8 +2746,8 @@
   },
   {
     "id": "micro_pdf_dimorphic_fungi",
-    "question": "Dimorphic fungi: {{c1::Histoplasma}} (intracellular in macrophage, tuberculate conidia), {{c2::Blastomyces}} (broad-based budding), {{c3::Coccidioides}} (spherule with endospores), {{c4::Paracoccidioides}} (Mickey Mouse/pilot wheel), {{c5::Talaromyces marneffei}} (oval yeast with septum, bottle-brush, red pigment on SDA).",
-    "answer": "<b>Rx:</b> IV Liposomal Amphotericin B / Oral Itraconazole.<div class=\"card-img-wrapper\"><br><img src=\"micro_p50_3.jpg\"></div>",
+    "question": "<b>Dimorphic fungi (37°C yeast / 25°C mould):</b><ul class=\"micro-bullets\"><li>{{c1::<i>Histoplasma</i>}} — intracellular in macrophage, tuberculate conidia</li><li>{{c2::<i>Blastomyces</i>}} — broad-based budding</li><li>{{c3::<i>Coccidioides</i>}} — spherule with endospores</li><li>{{c4::<i>Paracoccidioides</i>}} — Mickey Mouse / pilot wheel</li><li>{{c5::<i>Talaromyces marneffei</i>}} — oval yeast with septum, bottle-brush, red pigment on SDA</li></ul>",
+    "answer": "<b>Rx:</b> IV Liposomal Amphotericin B / Oral Itraconazole.<br><table class=\"word-table\"><thead><tr><th>Dimorphic Fungus (25°C Mould / 37°C Yeast)</th><th>Diagnostic Morphology / Hallmark</th></tr></thead><tbody><tr><td><i>Histoplasma capsulatum</i></td><td>Intracellular yeast inside macrophages; tuberculate macroconidia</td></tr><tr><td><i>Blastomyces dermatitidis</i></td><td>Broad-based budding yeast (figure-of-8)</td></tr><tr><td><i>Coccidioides immitis</i></td><td>Thick-walled spherule filled with endospores</td></tr><tr><td><i>Paracoccidioides brasiliensis</i></td><td>Mickey Mouse / pilot wheel budding yeast</td></tr><tr><td><i>Talaromyces (Penicillium) marneffei</i></td><td>Oval yeast with transverse septum; bottle-brush conidiophore; red pigment on SDA</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p50_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2745,9 +2760,9 @@
     "is_io": false
   },
   {
-    "id": "micro_pdf_candida_vs_cryptococcus",
-    "question": "{{c1::Candida}} (yeast-like, pseudohyphae, {{c2::Germ tube / Reynolds-Braude +ve}} in <i>C. albicans & C. dubliniensis</i>, CHROMagar) vs {{c3::Cryptococcus}} (yeast, India ink halo, {{c4::Bird seed agar}} brown melanin colonies; Rx Liposomal Amp-B + Flucytosine × 2 wks → Fluconazole × 8 wks).",
-    "answer": "<b>Invasive marker:</b> β-D-Glucan +ve in <i>Candida</i>.<div class=\"card-img-wrapper\"><br><img src=\"micro_p50_10.jpg\"></div>",
+    "id": "micro_pdf_candida_vs_cryptococcus_1",
+    "question": "<b><i>Candida</i>:</b><ul class=\"micro-bullets\"><li>Morphology: {{c1::Yeast-like with pseudohyphae}}</li><li>Germ tube / Reynolds-Braude +ve: {{c2::<i>C. albicans &amp; C. dubliniensis</i>}}</li><li>Media &amp; Invasive marker: {{c3::CHROMagar}} | {{c4::β-D-Glucan +ve}}</li></ul>",
+    "answer": "<b>Invasive marker:</b> β-D-Glucan +ve in <i>Candida</i>.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th>Candida</th><th>Cryptococcus</th></tr></thead><tbody><tr><td>Morphology</td><td>Yeast-like with pseudohyphae</td><td>True encapsulated yeast</td></tr><tr><td>Key Test</td><td>Germ tube (Reynolds-Braude) +ve in <i>C. albicans &amp; C. dubliniensis</i></td><td>India ink halo +ve</td></tr><tr><td>Culture Media</td><td>CHROMagar (species differentiation)</td><td>Bird seed agar (brown melanin colonies)</td></tr><tr><td>Invasive Marker / Rx</td><td>β-D-Glucan +ve</td><td>Liposomal Amp-B + Flucytosine × 2 wks → Fluconazole × 8 wks</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p50_10.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2760,9 +2775,54 @@
     "is_io": false
   },
   {
-    "id": "micro_pdf_aspergillus_vs_mucor",
-    "question": "{{c1::Aspergillus}} (neutropenia, β-DG & galactomannan, narrow {{c2::acute-angle dichotomous hyphae}}, Rx {{c3::Voriconazole}}) vs {{c4::Mucorales}} (DKA/iron/post-COVID, rhinocerebral black lesions, broad {{c5::obtuse/right-angle ribbon hyphae}}, Rx Surgery + Lipo-Amp-B/Posaconazole).",
-    "answer": "<b>LPCB vesicles:</b> 1/3rd = <i>A. fumigatus</i>; 2/3rd = <i>A. flavus</i>; Complete = <i>A. niger</i>. Rhizoids: Nodal = <i>Rhizopus</i>; Internodal = <i>Absidia</i>; None = <i>Mucor</i>.<div class=\"card-img-wrapper\"><br><img src=\"micro_p51_3.jpg\"></div>",
+    "id": "micro_pdf_candida_vs_cryptococcus_2",
+    "question": "<b><i>Cryptococcus</i>:</b><ul class=\"micro-bullets\"><li>Capsule stain: {{c1::India ink halo}}</li><li>Selective melanin agar: {{c2::Bird seed agar (brown colonies)}}</li><li>Meningitis Rx: {{c3::Liposomal Amp-B + Flucytosine × 2 wks → Fluconazole × 8 wks}}</li></ul>",
+    "answer": "<b>Invasive marker:</b> β-D-Glucan +ve in <i>Candida</i>.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th>Candida</th><th>Cryptococcus</th></tr></thead><tbody><tr><td>Morphology</td><td>Yeast-like with pseudohyphae</td><td>True encapsulated yeast</td></tr><tr><td>Key Test</td><td>Germ tube (Reynolds-Braude) +ve in <i>C. albicans &amp; C. dubliniensis</i></td><td>India ink halo +ve</td></tr><tr><td>Culture Media</td><td>CHROMagar (species differentiation)</td><td>Bird seed agar (brown melanin colonies)</td></tr><tr><td>Invasive Marker / Rx</td><td>β-D-Glucan +ve</td><td>Liposomal Amp-B + Flucytosine × 2 wks → Fluconazole × 8 wks</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p50_10.jpg\"></div>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Mycology",
+      "Respiratory",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_aspergillus_vs_mucor_1",
+    "question": "<b><i>Aspergillus</i> (Neutropenia):</b><ul class=\"micro-bullets\"><li>Markers: {{c1::β-D-Glucan &amp; Galactomannan}}</li><li>Hyphae: {{c2::Narrow acute-angle (45°) dichotomous septate}}</li><li>Drug of choice: {{c3::Voriconazole}}</li></ul>",
+    "answer": "<b>LPCB vesicles:</b> 1/3rd = <i>A. fumigatus</i>; 2/3rd = <i>A. flavus</i>; Complete = <i>A. niger</i>. Rhizoids: Nodal = <i>Rhizopus</i>; Internodal = <i>Absidia</i>; None = <i>Mucor</i>.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th>Aspergillus</th><th>Mucorales (Rhizopus/Mucor)</th></tr></thead><tbody><tr><td>Risk Factor</td><td>Neutropenia</td><td>DKA, ↑ iron, post-COVID</td></tr><tr><td>Clinical / Antigen</td><td>β-D-Glucan &amp; Galactomannan +ve</td><td>Rhinocerebral black eschar lesions</td></tr><tr><td>Hyphae (LPCB)</td><td>Narrow septate, acute-angle dichotomous (45°)</td><td>Broad aseptate ribbon, obtuse/right-angle (90°)</td></tr><tr><td>Subspecies Clue</td><td>Vesicles: 1/3 <i>A. fumigatus</i>, 2/3 <i>A. flavus</i>, Complete <i>A. niger</i></td><td>Rhizoids: Nodal <i>Rhizopus</i>, Internodal <i>Absidia</i>, None <i>Mucor</i></td></tr><tr><td>Treatment</td><td>Voriconazole</td><td>Surgery + Liposomal Amp-B / Posaconazole</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p51_3.jpg\"></div>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Mycology",
+      "Respiratory",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_aspergillus_vs_mucor_2",
+    "question": "<b><i>Mucorales</i> (DKA / ↑ iron / post-COVID):</b><ul class=\"micro-bullets\"><li>Classic presentation: {{c1::Rhinocerebral black eschar lesions}}</li><li>Hyphae: {{c2::Broad obtuse / right-angle (90°) aseptate ribbon}}</li><li>Treatment: {{c3::Surgical debridement + Liposomal Amp-B / Posaconazole}}</li></ul>",
+    "answer": "<b>LPCB vesicles:</b> 1/3rd = <i>A. fumigatus</i>; 2/3rd = <i>A. flavus</i>; Complete = <i>A. niger</i>. Rhizoids: Nodal = <i>Rhizopus</i>; Internodal = <i>Absidia</i>; None = <i>Mucor</i>.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th>Aspergillus</th><th>Mucorales (Rhizopus/Mucor)</th></tr></thead><tbody><tr><td>Risk Factor</td><td>Neutropenia</td><td>DKA, ↑ iron, post-COVID</td></tr><tr><td>Clinical / Antigen</td><td>β-D-Glucan &amp; Galactomannan +ve</td><td>Rhinocerebral black eschar lesions</td></tr><tr><td>Hyphae (LPCB)</td><td>Narrow septate, acute-angle dichotomous (45°)</td><td>Broad aseptate ribbon, obtuse/right-angle (90°)</td></tr><tr><td>Subspecies Clue</td><td>Vesicles: 1/3 <i>A. fumigatus</i>, 2/3 <i>A. flavus</i>, Complete <i>A. niger</i></td><td>Rhizoids: Nodal <i>Rhizopus</i>, Internodal <i>Absidia</i>, None <i>Mucor</i></td></tr><tr><td>Treatment</td><td>Voriconazole</td><td>Surgery + Liposomal Amp-B / Posaconazole</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p51_3.jpg\"></div>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Mycology",
+      "Respiratory",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_aspergillus_vs_mucor_3",
+    "question": "<b>Aspergillus &amp; Mucorales Microscopy:</b><ul class=\"micro-bullets\"><li>LPCB vesicles: 1/3rd = {{c1::<i>A. fumigatus</i>}}; 2/3rd = {{c2::<i>A. flavus</i>}}; Complete = {{c3::<i>A. niger</i>}}</li><li>Rhizoids: Nodal = {{c4::<i>Rhizopus</i>}}; Internodal = {{c5::<i>Absidia</i>}}; None = {{c6::<i>Mucor</i>}}</li></ul>",
+    "answer": "<table class=\"word-table\"><thead><tr><th>Feature</th><th>Aspergillus</th><th>Mucorales (Rhizopus/Mucor)</th></tr></thead><tbody><tr><td>Risk Factor</td><td>Neutropenia</td><td>DKA, ↑ iron, post-COVID</td></tr><tr><td>Clinical / Antigen</td><td>β-D-Glucan &amp; Galactomannan +ve</td><td>Rhinocerebral black eschar lesions</td></tr><tr><td>Hyphae (LPCB)</td><td>Narrow septate, acute-angle dichotomous (45°)</td><td>Broad aseptate ribbon, obtuse/right-angle (90°)</td></tr><tr><td>Subspecies Clue</td><td>Vesicles: 1/3 <i>A. fumigatus</i>, 2/3 <i>A. flavus</i>, Complete <i>A. niger</i></td><td>Rhizoids: Nodal <i>Rhizopus</i>, Internodal <i>Absidia</i>, None <i>Mucor</i></td></tr><tr><td>Treatment</td><td>Voriconazole</td><td>Surgery + Liposomal Amp-B / Posaconazole</td></tr></tbody></table><div class=\"card-img-wrapper\"><br><img src=\"micro_p51_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2776,8 +2836,8 @@
   },
   {
     "id": "micro_pdf_pneumocystis_gms",
-    "question": "{{c1::Pneumocystis jirovecii}} (atypical fungus, CD4 < 200): BAL > sputum; {{c2::GMS stain}} shows {{c3::crushed ping-pong ball / black cysts}}; β-DG +ve; Rx {{c4::Cotrimoxazole}}.",
-    "answer": "<b>Note:</b> Non-cultivable.<div class=\"card-img-wrapper\"><br><img src=\"micro_p52_2.jpg\"></div>",
+    "question": "{{c1::Pneumocystis jirovecii}} (atypical fungus, CD4 < 200): BAL > sputum, {{c2::GMS stain}} shows {{c3::crushed ping-pong ball / black cysts}}, Rx {{c4::Cotrimoxazole}}.",
+    "answer": "<b>Note:</b> Non-cultivable.<br><b>Note:</b> β-DG +ve<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p52_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2805,7 +2865,7 @@
   },
   {
     "id": "micro_pdf_bacterial_ge_toxins",
-    "question": "Pre-formed toxins (<6h): {{c1::S. aureus}} (milk, enterotoxin), {{c2::Bacillus cereus}} (fried rice, emetic toxin); >16h: {{c3::C. botulinum}} (canned food). Post-formed (>6h): {{c4::Vibrio cholerae}} (rice-watery), {{c5::EHEC O157:H7}} & {{c6::Shigella}} (dysentery & HUS).",
+    "question": "<ul class=\"micro-bullets\"><li>Pre-formed toxins (<6h): {{c1::S. aureus}} (milk, enterotoxin), {{c2::Bacillus cereus}} (fried rice, emetic toxin)</li><li>>16h: {{c3::C. botulinum}} (canned food). Post-formed (>6h): {{c4::Vibrio cholerae}} (rice-watery), {{c5::EHEC O157:H7}} & {{c6::Shigella}} (dysentery & HUS).</li></ul>",
     "answer": "<b>Salmonella carriers:</b> Screening = Vi antibody; Confirmatory = Urine/stool culture.",
     "explanation": "",
     "clinical_pearl": "",
@@ -2819,9 +2879,24 @@
     "is_io": false
   },
   {
-    "id": "micro_pdf_vibrio_cholerae_vs_para",
-    "question": "{{c1::Vibrio cholerae}} (darting motility/fish-in-stream, {{c2::yellow colonies}} on TCBS, String +ve, Cholera red +ve) vs {{c3::V. parahaemolyticus}} ({{c4::green colonies}} on TCBS, {{c5::Kanagawa phenomenon}} on Wagatsuma agar, String -ve). Rx: {{c6::Doxycycline}}.",
-    "answer": "<b>Campylobacter:</b> S-shaped, Skirrow's media, Urease -ve. <b>Salmonella:</b> Wilson-Blair media, Widal +ve.",
+    "id": "micro_pdf_vibrio_1",
+    "question": "<b><i>Vibrio cholerae</i>:</b> motility, TCBS colony color, and String / Cholera red test?<br>{{c1::Darting (fish-in-stream); yellow colonies on TCBS; String +ve; Cholera red +ve}}",
+    "answer": "<b>Campylobacter:</b> S-shaped, Skirrow's media, Urease -ve. <b>Salmonella:</b> Wilson-Blair media, Widal +ve.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th><i>Vibrio cholerae</i></th><th><i>V. parahaemolyticus</i></th></tr></thead><tbody><tr><td>Motility / Virulence</td><td>Darting (fish-in-stream)</td><td>Halophilic (salt-loving)</td></tr><tr><td>TCBS Agar Colonies</td><td>Yellow (sucrose fermenter)</td><td>Green (non-sucrose fermenter)</td></tr><tr><td>Special Tests</td><td>String test +ve; Cholera red +ve</td><td>Kanagawa phenomenon (Wagatsuma agar); String −ve</td></tr><tr><td>Treatment</td><td>Doxycycline + Rehydration</td><td>Supportive / Doxycycline</td></tr></tbody></table>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Bacteriology",
+      "GIT",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_vibrio_2",
+    "question": "<b><i>Vibrio parahaemolyticus</i>:</b> TCBS colony color, Kanagawa agar, and String test?<br>{{c1::Green colonies on TCBS; Kanagawa phenomenon on Wagatsuma agar; String −ve}}",
+    "answer": "<b>Campylobacter:</b> S-shaped, Skirrow's media, Urease -ve. <b>Salmonella:</b> Wilson-Blair media, Widal +ve.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th><i>Vibrio cholerae</i></th><th><i>V. parahaemolyticus</i></th></tr></thead><tbody><tr><td>Motility / Virulence</td><td>Darting (fish-in-stream)</td><td>Halophilic (salt-loving)</td></tr><tr><td>TCBS Agar Colonies</td><td>Yellow (sucrose fermenter)</td><td>Green (non-sucrose fermenter)</td></tr><tr><td>Special Tests</td><td>String test +ve; Cholera red +ve</td><td>Kanagawa phenomenon (Wagatsuma agar); String −ve</td></tr><tr><td>Treatment</td><td>Doxycycline + Rehydration</td><td>Supportive / Doxycycline</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2835,7 +2910,7 @@
   },
   {
     "id": "micro_pdf_viral_ge_rotavirus",
-    "question": "Viral GE: {{c1::Rotavirus}} (M/C in <2 yrs, {{c2::11-segment dsRNA}}, stool Ag ELISA, live oral vaccine), {{c3::Norovirus}} (M/C in adults), Adenovirus 40/41, Astrovirus.",
+    "question": "<b>Viral GE:</b><ul class=\"micro-bullets\"><li>{{c1::Rotavirus}} (M/C in <2 yrs, {{c2::11-segment dsRNA}}, stool Ag ELISA, live oral vaccine)</li><li>{{c3::Norovirus}} (M/C in adults)</li><li>Adenovirus 40/41</li><li>Astrovirus.</li></ul>",
     "answer": "<b>Structure:</b> Wheel-like Reoviridae.<div class=\"card-img-wrapper\"><br><img src=\"micro_p54_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2850,7 +2925,7 @@
   },
   {
     "id": "micro_pdf_protozoal_ge_non_acidfast",
-    "question": "Non-acid-fast protozoal GE: {{c1::Balantidium coli}} (cilia, round cyst 2 nuclei, Rx Tetracycline), {{c2::Entamoeba histolytica}} (pseudopodia/RBCs, flask-shaped ulcer, round cyst 4 nuclei, Rx Metronidazole + Diloxanide), {{c3::Giardia lamblia}} (falling-leaf motility, 2 suckers, 8 flagella, oval cyst 4 nuclei).",
+    "question": "<b>Non-acid-fast protozoal GE:</b><ul class=\"micro-bullets\"><li>{{c1::Balantidium coli}} (cilia, round cyst 2 nuclei, Rx Tetracycline)</li><li>{{c2::Entamoeba histolytica}} (pseudopodia/RBCs, flask-shaped ulcer, round cyst 4 nuclei, Rx Metronidazole + Diloxanide)</li><li>{{c3::Giardia lamblia}} (falling-leaf motility, 2 suckers, 8 flagella, oval cyst 4 nuclei).</li></ul>",
     "answer": "<b>Giardia:</b> Steatorrhea & malabsorption.<div class=\"card-img-wrapper\"><br><img src=\"micro_p55_4.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2865,7 +2940,7 @@
   },
   {
     "id": "micro_pdf_protozoal_ge_acidfast",
-    "question": "Acid-fast protozoal GE: {{c1::Cryptosporidium}} (round 4–5 μm, autoinfection, Rx {{c2::Nitazoxanide}}), {{c3::Cyclospora}} (round 8–10 μm, Rx Cotrimoxazole), {{c4::Cystoisospora}} (oval 15–30 μm, Rx Cotrimoxazole).",
+    "question": "<b>Acid-fast protozoal GE:</b><ul class=\"micro-bullets\"><li>{{c1::Cryptosporidium}} (round 4–5 μm, autoinfection, Rx {{c2::Nitazoxanide}})</li><li>{{c3::Cyclospora}} (round 8–10 μm, Rx Cotrimoxazole)</li><li>{{c4::Cystoisospora}} (oval 15–30 μm, Rx Cotrimoxazole).</li></ul>",
     "answer": "<b>Key size rule:</b> Crypto (4–5) < Cyclo (8–10) < Cysto (15–30).<div class=\"card-img-wrapper\"><br><img src=\"micro_p55_6.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2880,8 +2955,8 @@
   },
   {
     "id": "micro_pdf_cestodes_eggs",
-    "question": "Cestode eggs (Rx Praziquantel): {{c1::Taenia solium}} (non-acid-fast embryophore; causes neurocysticercosis → Rx Steroids + Albendazole), {{c2::T. saginata}} (acid-fast), {{c3::H. nana}} (polar filaments), {{c4::D. latum}} (operculum + knob; megaloblastic anemia).",
-    "answer": "<b>Fasciola buski:</b> Intestinal fluke with large operculated egg.<div class=\"card-img-wrapper\"><br><img src=\"micro_p56_3.jpg\"></div>",
+    "question": "<b>Cestode eggs (Rx Praziquantel):</b><ul class=\"micro-bullets\"><li>{{c1::Taenia solium}} (non-acid-fast embryophore; causes neurocysticercosis → Rx Steroids + Albendazole), {{c2::T. saginata}} (acid-fast), {{c3::H. nana}} (polar filaments), {{c4::D. latum}} (operculum + knob</li></ul>",
+    "answer": "<b>Fasciola buski:</b> Intestinal fluke with large operculated egg.<br><b>Note:</b> megaloblastic anemia).<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p56_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2895,7 +2970,7 @@
   },
   {
     "id": "micro_pdf_nematodes_ge_eggs",
-    "question": "GI Nematodes: {{c1::Strongyloides}} (parthenogenic, larva in stool, hyperinfection, Rx Ivermectin), {{c2::Hookworm}} (segmented blastomeres, IDA), {{c3::Ascaris}} (mammillated/semilunar chitin sheath, intestinal obstruction), {{c4::Enterobius}} (D-shaped planoconvex egg, perianal itching), {{c5::Trichuris}} (barrel-shaped with bipolar mucus plugs, rectal prolapse).",
+    "question": "<b>GI Nematodes:</b><ul class=\"micro-bullets\"><li>{{c1::Strongyloides}} (parthenogenic, larva in stool, hyperinfection, Rx Ivermectin)</li><li>{{c2::Hookworm}} (segmented blastomeres, IDA)</li><li>{{c3::Ascaris}} (mammillated/semilunar chitin sheath, intestinal obstruction)</li><li>{{c4::Enterobius}} (D-shaped planoconvex egg, perianal itching)</li><li>{{c5::Trichuris}} (barrel-shaped with bipolar mucus plugs, rectal prolapse).</li></ul>",
     "answer": "<b>Loeffler's pulmonary eosinophilia:</b> Seen with Strongyloides, Hookworm, Ascaris.<div class=\"card-img-wrapper\"><br><img src=\"micro_p57_5.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2910,7 +2985,7 @@
   },
   {
     "id": "micro_pdf_viral_parasitic_hepatitis",
-    "question": "Viral Hepatitis: {{c1::HAV & HEV}} (feco-oral, IgM ELISA, HEV high mortality in pregnancy); {{c2::HBV}} (HBsAg, Anti-HBc IgM acute vs IgG chronic, HBeAg infectivity, Rx Tenofovir, subunit vaccine); {{c3::HCV}} (PCR confirmatory, Sofosbuvir + Velpatasvir); {{c4::HDV}} (coinfection IgM HBV vs superinfection IgG HBV).",
+    "question": "<b>Viral Hepatitis:</b><ul class=\"micro-bullets\"><li>{{c1::HAV & HEV}} (feco-oral, IgM ELISA, HEV high mortality in pregnancy)</li><li>{{c2::HBV}} (HBsAg, Anti-HBc IgM acute vs IgG chronic, HBeAg infectivity, Rx Tenofovir, subunit vaccine)</li><li>{{c3::HCV}} (PCR confirmatory, Sofosbuvir + Velpatasvir)</li><li>{{c4::HDV}} (coinfection IgM HBV vs superinfection IgG HBV).</li></ul>",
     "answer": "<b>Liver flukes:</b> <i>Fasciola hepatica</i> (Rx Triclabendazole); <i>Opisthorchis/Clonorchis</i> (cholangiocarcinoma).<div class=\"card-img-wrapper\"><br><img src=\"micro_p58_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2926,8 +3001,8 @@
   },
   {
     "id": "micro_pdf_hydatid_cyst",
-    "question": "Hydatid cyst ({{c1::Echinococcus granulosus}}, dog tapeworm): Liver (M/c) > lung; USG/CT shows {{c2::Water lily sign}}; confirmatory Antibody ELISA; Rx {{c3::PAIR}} (Puncture-Aspiration-Injection-Reaspiration) + {{c4::Albendazole}}.",
-    "answer": "<b>Multilocular/alveolar cyst:</b> <i>E. multilocularis</i>.",
+    "question": "<b>Hydatid cyst ({{c1::Echinococcus granulosus}}, dog tapeworm):</b><ul class=\"micro-bullets\"><li>Liver (M/c) > lung</li><li>USG/CT shows {{c2::Water lily sign}}</li><li>Rx {{c3::PAIR}} (Puncture-Aspiration-Injection-Reaspiration) + {{c4::Albendazole}}.</li></ul>",
+    "answer": "<b>Multilocular/alveolar cyst:</b> <i>E. multilocularis</i>.<br><b>Note:</b> confirmatory Antibody ELISA",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2941,7 +3016,7 @@
   },
   {
     "id": "micro_pdf_genital_ulcers",
-    "question": "Genital ulcers: {{c1::Donovanosis}} (<i>K. granulomatis</i>, painless, pseudobuboes, Donovan bodies in macrophage, Azithromycin); {{c2::Chancroid}} (<i>H. ducreyi</i>, painful ulcer & bubos, Azithromycin); {{c3::Syphilis}} (<i>T. pallidum</i>, painless, dark-field spirochetes, Penicillin); {{c4::LGV}} (<i>C. trachomatis</i>, painless ulcer + painful bubos).",
+    "question": "<b>Genital ulcers:</b><ul class=\"micro-bullets\"><li>{{c1::Donovanosis}} (<i>K. granulomatis</i>, painless, pseudobuboes, Donovan bodies in macrophage, Azithromycin)</li><li>{{c2::Chancroid}} (<i>H. ducreyi</i>, painful ulcer & bubos, Azithromycin)</li><li>{{c3::Syphilis}} (<i>T. pallidum</i>, painless, dark-field spirochetes, Penicillin)</li><li>{{c4::LGV}} (<i>C. trachomatis</i>, painless ulcer + painful bubos).</li></ul>",
     "answer": "<b>Key:</b> Only Chancroid has BOTH painful ulcer & painful bubo.<div class=\"card-img-wrapper\"><br><img src=\"micro_p59_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2956,7 +3031,7 @@
   },
   {
     "id": "micro_pdf_vaginitis_comparison",
-    "question": "Vaginitis: {{c1::Trichomonas vaginalis}} (yellow-green fishy discharge, 5 flagella, jerky motility, Metronidazole); {{c2::Gardnerella vaginalis}} (white fishy discharge, {{c3::Clue cells}}, Metronidazole); {{c4::Candida albicans}} (curdy-white discharge, severe itching, pseudohyphae, Fluconazole).",
+    "question": "<b>Vaginitis:</b><ul class=\"micro-bullets\"><li>{{c1::Trichomonas vaginalis}} (yellow-green fishy discharge, 5 flagella, jerky motility, Metronidazole)</li><li>{{c2::Gardnerella vaginalis}} (white fishy discharge, {{c3::Clue cells}}, Metronidazole)</li><li>{{c4::Candida albicans}} (curdy-white discharge, severe itching, pseudohyphae, Fluconazole).</li></ul>",
     "answer": "<b>Gardnerella:</b> Vaginal epithelial cells coated with coccobacilli.<div class=\"card-img-wrapper\"><br><img src=\"micro_p59_5.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -2971,9 +3046,9 @@
     "is_io": false
   },
   {
-    "id": "micro_pdf_urethritis_gonococcal",
-    "question": "{{c1::Gonococcal urethritis}} (<1 wk, purulent discharge, {{c2::kidney-shaped GNC in pairs inside neutrophils}}, Thayer-Martin, non-maltose fermenter, Rx {{c3::Ceftriaxone}}) vs {{c4::Non-gonococcal urethritis}} (>1 wk, M/C = <i>Chlamydia trachomatis</i>).",
-    "answer": "<b>Differentiation from Meningococcus:</b> Gonococcus does NOT ferment maltose.<div class=\"card-img-wrapper\"><br><img src=\"micro_p60_1.jpg\"></div>",
+    "id": "micro_pdf_urethritis_1",
+    "question": "<b>Gonococcal urethritis:</b> onset, Gram stain inside neutrophils, selective media, and sugar fermentation?<br>{{c1::&lt;1 wk purulent; kidney-shaped GNC in pairs; Thayer-Martin; does NOT ferment maltose; Rx Ceftriaxone}}",
+    "answer": "<b>Differentiation from Meningococcus:</b> Gonococcus does NOT ferment maltose.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th>Gonococcal Urethritis</th><th>Non-Gonococcal (NGU)</th></tr></thead><tbody><tr><td>Incubation / Onset</td><td>&lt; 1 week, profuse purulent discharge</td><td>&gt; 1 week, mucoid / scant discharge</td></tr><tr><td>Most Common Organism</td><td><i>Neisseria gonorrhoeae</i> (kidney-shaped GNC in PMNs)</td><td><i>Chlamydia trachomatis</i> (intracellular)</td></tr><tr><td>Media / Sugar Test</td><td>Thayer-Martin agar; Glucose +ve, Maltose −ve</td><td>McCoy cell line / NAAT</td></tr><tr><td>Treatment</td><td>Inj. Ceftriaxone (+ Azithromycin/Doxy)</td><td>Doxycycline / Azithromycin</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p60_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -2986,9 +3061,24 @@
     "is_io": false
   },
   {
-    "id": "micro_pdf_skin_gram_positive_cocci",
-    "question": "{{c1::S. aureus}} (clusters, β-hemolysis large colonies, Coagulase +ve; MSSA Penicillin, MRSA Vancomycin, VRSA Daptomycin/Linezolid) vs {{c2::S. pyogenes}} (chains, β-hemolysis pin-point, {{c3::Bacitracin sensitive}}) vs {{c4::S. agalactiae}} ({{c5::CAMP test +ve}}).",
-    "answer": "<b>S. aureus M/C:</b> Abscess, burn wound, native IE, HAP, osteomyelitis.<div class=\"card-img-wrapper\"><br><img src=\"micro_p61_3.jpg\"></div>",
+    "id": "micro_pdf_urethritis_2",
+    "question": "<b>Non-gonococcal urethritis (&gt;1 wk):</b> most common causative organism and Rx?<br>{{c1::<i>Chlamydia trachomatis</i>; Doxycycline / Azithromycin}}",
+    "answer": "<b>Differentiation from Meningococcus:</b> Gonococcus does NOT ferment maltose.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th>Gonococcal Urethritis</th><th>Non-Gonococcal (NGU)</th></tr></thead><tbody><tr><td>Incubation / Onset</td><td>&lt; 1 week, profuse purulent discharge</td><td>&gt; 1 week, mucoid / scant discharge</td></tr><tr><td>Most Common Organism</td><td><i>Neisseria gonorrhoeae</i> (kidney-shaped GNC in PMNs)</td><td><i>Chlamydia trachomatis</i> (intracellular)</td></tr><tr><td>Media / Sugar Test</td><td>Thayer-Martin agar; Glucose +ve, Maltose −ve</td><td>McCoy cell line / NAAT</td></tr><tr><td>Treatment</td><td>Inj. Ceftriaxone (+ Azithromycin/Doxy)</td><td>Doxycycline / Azithromycin</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p60_1.jpg\"></div>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Bacteriology",
+      "Genitourinary",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_gpc_1",
+    "question": "<b><i>S. aureus</i>:</b> arrangement, hemolysis, Coagulase, and MSSA/MRSA/VRSA Rx?<br>{{c1::Clusters, large β-hemolysis, Coagulase +ve; MSSA Penicillin, MRSA Vancomycin, VRSA Daptomycin/Linezolid}}",
+    "answer": "<b>S. aureus M/C:</b> Abscess, burn wound, native IE, HAP, osteomyelitis.<br><table class=\"word-table\"><thead><tr><th>Organism</th><th>Arrangement &amp; Hemolysis</th><th>Key Diagnostic Test &amp; Rx</th></tr></thead><tbody><tr><td><i>S. aureus</i></td><td>Clusters; large β-hemolytic colonies</td><td>Catalase +ve, Coagulase +ve (MSSA: Penicillin/Clox; MRSA: Vanco; VRSA: Dapto/Linezolid)</td></tr><tr><td><i>S. pyogenes</i> (GAS)</td><td>Chains; pin-point β-hemolytic</td><td>Bacitracin sensitive, PYR +ve</td></tr><tr><td><i>S. agalactiae</i> (GBS)</td><td>Chains; narrow β-hemolytic</td><td>Bacitracin resistant, CAMP test +ve, Hippurate +ve</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p61_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -3001,9 +3091,9 @@
     "is_io": false
   },
   {
-    "id": "micro_pdf_anthrax_vs_perfringens",
-    "question": "{{c1::Bacillus anthracis}} (hide porter's malignant pustule/black eschar, wool sorter's pneumonia, {{c2::bamboo stick}} non-bulging spores, medusa head/string of pearls, Ciprofloxacin) vs {{c3::Clostridium perfringens}} (gas gangrene alpha toxin, {{c4::club-shaped}} subterminal bulging spores, Nagler +ve).",
-    "answer": "<b>Anthrax toxin:</b> Increases cAMP.<div class=\"card-img-wrapper\"><br><img src=\"micro_p62_5.jpg\"></div>",
+    "id": "micro_pdf_gpc_2",
+    "question": "<b><i>S. pyogenes</i> vs <i>S. agalactiae</i>:</b> differentiating Bacitracin &amp; CAMP tests?<br>{{c1::<i>S. pyogenes</i> = Bacitracin sensitive (pin-point β-hemolysis); <i>S. agalactiae</i> = CAMP test +ve}}",
+    "answer": "<b>S. aureus M/C:</b> Abscess, burn wound, native IE, HAP, osteomyelitis.<br><table class=\"word-table\"><thead><tr><th>Organism</th><th>Arrangement &amp; Hemolysis</th><th>Key Diagnostic Test &amp; Rx</th></tr></thead><tbody><tr><td><i>S. aureus</i></td><td>Clusters; large β-hemolytic colonies</td><td>Catalase +ve, Coagulase +ve (MSSA: Penicillin/Clox; MRSA: Vanco; VRSA: Dapto/Linezolid)</td></tr><tr><td><i>S. pyogenes</i> (GAS)</td><td>Chains; pin-point β-hemolytic</td><td>Bacitracin sensitive, PYR +ve</td></tr><tr><td><i>S. agalactiae</i> (GBS)</td><td>Chains; narrow β-hemolytic</td><td>Bacitracin resistant, CAMP test +ve, Hippurate +ve</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p61_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -3016,9 +3106,54 @@
     "is_io": false
   },
   {
-    "id": "micro_pdf_actinomyces_vs_nocardia",
-    "question": "{{c1::Actinomyces}} (anaerobic, lumpy jaw with dark-yellow sulphur granules, {{c2::sunray appearance}}, {{c3::non-acid-fast}}, Rx Penicillin) vs {{c4::Nocardia}} (aerobic, Madura foot, filamentous GPB, {{c5::acid-fast}}, Rx {{c6::Welsh regimen: Amikacin + Cotrimoxazole}}).",
-    "answer": "<b>Actinomycetoma M/C:</b> World = <i>Nocardia</i>; India = <i>Actinomadura</i>.<div class=\"card-img-wrapper\"><br><img src=\"micro_p62_1.jpg\"></div>",
+    "id": "micro_pdf_anthrax_1",
+    "question": "<b><i>Bacillus anthracis</i>:</b> clinical syndromes, spore/colony appearance, and DOC?<br>{{c1::Malignant pustule / wool sorter’s pneumonia; bamboo stick non-bulging spores; medusa head / string of pearls; Ciprofloxacin}}",
+    "answer": "<b>Anthrax toxin:</b> Increases cAMP.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th><i>Bacillus anthracis</i></th><th><i>Clostridium perfringens</i></th></tr></thead><tbody><tr><td>Syndrome</td><td>Malignant pustule (black eschar), Wool sorter’s pneumonia</td><td>Gas gangrene (myonecrosis) — α-toxin (lecithinase)</td></tr><tr><td>Spore / Morphology</td><td>Bamboo stick; non-bulging central spores</td><td>Club-shaped; subterminal bulging spores</td></tr><tr><td>Key Test / Media</td><td>Medusa head (nutrient agar), String of pearls (penicillin agar)</td><td>Nagler’s reaction +ve; Stormy clot in litmus milk</td></tr><tr><td>Drug of Choice</td><td>Ciprofloxacin</td><td>Penicillin + Clindamycin + Debridement</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p62_5.jpg\"></div>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Bacteriology",
+      "SkinMSK",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_anthrax_2",
+    "question": "<b><i>Clostridium perfringens</i>:</b> toxin, spore morphology, and Nagler test?<br>{{c1::Alpha toxin (gas gangrene); club-shaped subterminal bulging spores; Nagler reaction +ve}}",
+    "answer": "<b>Anthrax toxin:</b> Increases cAMP.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th><i>Bacillus anthracis</i></th><th><i>Clostridium perfringens</i></th></tr></thead><tbody><tr><td>Syndrome</td><td>Malignant pustule (black eschar), Wool sorter’s pneumonia</td><td>Gas gangrene (myonecrosis) — α-toxin (lecithinase)</td></tr><tr><td>Spore / Morphology</td><td>Bamboo stick; non-bulging central spores</td><td>Club-shaped; subterminal bulging spores</td></tr><tr><td>Key Test / Media</td><td>Medusa head (nutrient agar), String of pearls (penicillin agar)</td><td>Nagler’s reaction +ve; Stormy clot in litmus milk</td></tr><tr><td>Drug of Choice</td><td>Ciprofloxacin</td><td>Penicillin + Clindamycin + Debridement</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p62_5.jpg\"></div>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Bacteriology",
+      "SkinMSK",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_actino_1",
+    "question": "<b><i>Actinomyces</i>:</b> O₂ requirement, jaw lesion + granules, acid-fastness, and Rx?<br>{{c1::Anaerobic; lumpy jaw with sulphur granules &amp; sunray appearance; non-acid-fast; Penicillin}}",
+    "answer": "<b>Actinomycetoma M/C:</b> World = <i>Nocardia</i>; India = <i>Actinomadura</i>.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th><i>Actinomyces</i></th><th><i>Nocardia</i></th></tr></thead><tbody><tr><td>Oxygen / Gram</td><td>Anaerobic GPB</td><td>Aerobic filamentous GPB</td></tr><tr><td>Disease &amp; Clues</td><td>Lumpy jaw; dark-yellow sulphur granules; sunray appearance</td><td>Madura foot / pulmonary mycetoma</td></tr><tr><td>Acid-Fastness</td><td>Non-acid-fast</td><td>Weakly acid-fast (1% H₂SO₄)</td></tr><tr><td>Treatment</td><td>Penicillin G</td><td>Welsh regimen (Amikacin + Cotrimoxazole)</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p62_1.jpg\"></div>",
+    "explanation": "",
+    "clinical_pearl": "",
+    "tags": [
+      "Microbiology",
+      "MarrowWOR",
+      "Bacteriology",
+      "SkinMSK",
+      "HighYield"
+    ],
+    "is_io": false
+  },
+  {
+    "id": "micro_pdf_actino_2",
+    "question": "<b><i>Nocardia</i>:</b> O₂ requirement, lesion, acid-fastness, and Rx?<br>{{c1::Aerobic filamentous GPB; Madura foot; acid-fast; Welsh regimen (Amikacin + Cotrimoxazole)}}",
+    "answer": "<b>Actinomycetoma M/C:</b> World = <i>Nocardia</i>; India = <i>Actinomadura</i>.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th><i>Actinomyces</i></th><th><i>Nocardia</i></th></tr></thead><tbody><tr><td>Oxygen / Gram</td><td>Anaerobic GPB</td><td>Aerobic filamentous GPB</td></tr><tr><td>Disease &amp; Clues</td><td>Lumpy jaw; dark-yellow sulphur granules; sunray appearance</td><td>Madura foot / pulmonary mycetoma</td></tr><tr><td>Acid-Fastness</td><td>Non-acid-fast</td><td>Weakly acid-fast (1% H₂SO₄)</td></tr><tr><td>Treatment</td><td>Penicillin G</td><td>Welsh regimen (Amikacin + Cotrimoxazole)</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p62_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -3032,7 +3167,7 @@
   },
   {
     "id": "micro_pdf_leprosy_lepra_reactions",
-    "question": "{{c1::Mycobacterium leprae}} (non-cultivable, slit skin smear, {{c2::cigar bundle}} acid-fast, mice/armadillo; Rx Rifampicin + Dapsone + Clofazimine). Paucibacillary (≤5 patches, 0 nerves) vs Multibacillary (>5 patches, ≥1 nerve). {{c3::Type 1 lepra}} = Type 4 HSR; {{c4::Type 2 (ENL)}} = Type 3 HSR.",
+    "question": "{{c1::Mycobacterium leprae}} (non-cultivable, slit skin smear, {{c2::cigar bundle}} acid-fast, mice/armadillo; Rx Rifampicin + Dapsone + Clofazimine). Paucibacillary (≤5 patches, 0 nerves) vs Multibacillary (>5 patches, ≥1 nerve). {{c3::Type 1 lepra}} = Type 4 HSR, {{c4::Type 2 (ENL)}} = Type 3 HSR.",
     "answer": "<b>Lepra reaction Rx:</b> Continue MDT + start steroids.<div class=\"card-img-wrapper\"><br><img src=\"micro_p63_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3047,7 +3182,7 @@
   },
   {
     "id": "micro_pdf_hhv_1_to_8",
-    "question": "HHV-1/2/3 vesicles show {{c1::multinucleated Tzanck giant cells}}. {{c2::HHV-4 (EBV)}} (IMN, Burkitt's, NPC), {{c3::HHV-5 (CMV)}} (post-transplant <3 mo), {{c4::BK virus}} (post-transplant nephropathy >3 mo), {{c5::HHV-8}} (Kaposi sarcoma).",
+    "question": "HHV-1/2/3 vesicles show {{c1::multinucleated Tzanck giant cells}}. {{c2::HHV-4 (EBV)}} (IMN, Burkitt's, NPC); {{c3::HHV-5 (CMV)}} (post-transplant <3 mo); {{c4::BK virus}} (post-transplant nephropathy >3 mo); {{c5::HHV-8}} (Kaposi sarcoma).",
     "answer": "<b>HSV-2:</b> Genital herpes & neonatal Mollaret's meningitis.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3062,8 +3197,8 @@
   },
   {
     "id": "micro_pdf_pox_hpv_parvo",
-    "question": "{{c1::Molluscum contagiosum}} (umbilicated papules, no vaccine). {{c2::HPV}} low-risk {{c3::6, 11}} (warts) vs high-risk {{c4::16, 18}} (E6 inhibits p53, E7 inhibits Rb; Gardasil-9). {{c5::Parvovirus B19}}: children = slapped cheek; sickle cell = {{c6::aplastic crisis}}; congenital = hydrops.",
-    "answer": "<b>RNA exanthems:</b> Measles (Koplik spots, Edmonston-Zagreb), Rubella (Forchheimer spots, RA 27/3), Coxsackie A16/EV71 (HFMD).",
+    "question": "{{c1::Molluscum contagiosum}} (umbilicated papules, no vaccine). {{c2::HPV}} low-risk {{c3::6, 11}} (warts) vs high-risk {{c4::16, 18}} (E6 inhibits p53, E7 inhibits Rb; Gardasil-9). {{c5::Parvovirus B19}}: children = slapped cheek, sickle cell = {{c6::aplastic crisis}}",
+    "answer": "<b>RNA exanthems:</b> Measles (Koplik spots, Edmonston-Zagreb), Rubella (Forchheimer spots, RA 27/3), Coxsackie A16/EV71 (HFMD).<br><b>Note:</b> congenital = hydrops.",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -3077,8 +3212,8 @@
   },
   {
     "id": "micro_pdf_malassezia_versicolor",
-    "question": "{{c1::Malassezia globosa}} (M/C) > <i>furfur</i> causes {{c2::Tinea/Pityriasis versicolor}} (hypo/hyperpigmented patches on upper trunk). Wood's lamp = {{c3::golden yellow fluorescence}}; KOH mount = {{c4::spaghetti & meatball appearance}}; Urease +ve.",
-    "answer": "<b>Rx:</b> Topical Ketoconazole/Clotrimazole; Oral Itraconazole/Fluconazole.<div class=\"card-img-wrapper\"><br><img src=\"micro_p65_1.jpg\"></div>",
+    "question": "{{c1::Malassezia globosa}} (M/C) > <i>furfur</i> causes {{c2::Tinea/Pityriasis versicolor}} (hypo/hyperpigmented patches on upper trunk). Wood's lamp = {{c3::golden yellow fluorescence}}, KOH mount = {{c4::spaghetti & meatball appearance}}",
+    "answer": "<b>Rx:</b> Topical Ketoconazole/Clotrimazole; Oral Itraconazole/Fluconazole.<br><b>Note:</b> Urease +ve.<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p65_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -3092,7 +3227,7 @@
   },
   {
     "id": "micro_pdf_dermatophytes_capitis_conidia",
-    "question": "Tinea capitis (Wood's lamp = {{c1::apple green}}): {{c2::Kerion}} (boggy, <i>T. verrucosum</i>), {{c3::Favus}} (scutula crusts, <i>T. schoenleinii</i>), {{c4::Ectothrix}} (<i>M. canis</i>), {{c5::Endothrix}} (black dots, <i>T. tonsurans</i>). Macroconidia: {{c6::Trichophyton}} (pencil), {{c7::Microsporum}} (boat), {{c8::Epidermophyton}} (club).",
+    "question": "<b>Tinea capitis (Wood's lamp = {{c1::apple green}}):</b><ul class=\"micro-bullets\"><li>{{c2::Kerion}} (boggy, <i>T. verrucosum</i>)</li><li>{{c3::Favus}} (scutula crusts, <i>T. schoenleinii</i>)</li><li>{{c4::Ectothrix}} (<i>M. canis</i>)</li><li>{{c5::Endothrix}} (black dots, <i>T. tonsurans</i>). Macroconidia: {{c6::Trichophyton}} (pencil)</li><li>{{c7::Microsporum}} (boat)</li><li>{{c8::Epidermophyton}} (club).</li></ul>",
     "answer": "<b>Rx:</b> Scalp = Oral Griseofulvin; Other sites = Itraconazole/Fluconazole. Hair perforation +ve = <i>T. mentagrophytes</i>.<div class=\"card-img-wrapper\"><br><img src=\"micro_p66_6.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3122,7 +3257,7 @@
   },
   {
     "id": "micro_pdf_trichinella_dracunculus",
-    "question": "Viviparous skin/MSK nematodes: {{c1::Trichinella spiralis}} (man/pig, myalgia & myocarditis, muscle biopsy {{c2::spiral larva}}, Bachman test +ve, Rx Albendazole) and {{c3::Dracunculus medinensis}} (man/cyclops, adult worm from {{c4::ruptured skin blister}}, Rx worm removal).",
+    "question": "<b>Viviparous Skin / MSK Nematodes:</b><ul class=\"micro-bullets\"><li>{{c1::<i>Trichinella spiralis</i>}} — man/pig, myalgia &amp; myocarditis, muscle biopsy {{c2::spiral larva}}, Bachman test</li><li>{{c3::<i>Dracunculus medinensis</i>}} (Guinea worm) — water flea (<i>Cyclops</i>), skin blister → winding around matchstick</li></ul>",
     "answer": "<b>Filarial worm:</b> Also viviparous (lymphatic & subcutaneous tissue).<div class=\"card-img-wrapper\"><br><img src=\"micro_p67_6.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -3137,7 +3272,7 @@
   },
   {
     "id": "micro_pdf_bacterial_toxins_moa",
-    "question": "Bacterial toxin MOA: {{c1::↑cAMP}} (Anthrax toxin, Cholera toxin via GM1); {{c2::- Rho-GTPase}} (<i>C. difficile</i> A & B); {{c3::- EF-2}} (Diphtheria toxin, <i>Pseudomonas</i> Exotoxin A); {{c4::- Ribosomes}} (EHEC verocytotoxin, Shiga toxin).",
+    "question": "<b>Bacterial toxin MOA:</b><ul class=\"micro-bullets\"><li>{{c1::↑cAMP}} (Anthrax toxin, Cholera toxin via GM1)</li><li>{{c2::- Rho-GTPase}} (<i>C. difficile</i> A & B)</li><li>{{c3::- EF-2}} (Diphtheria toxin, <i>Pseudomonas</i> Exotoxin A)</li><li>{{c4::- Ribosomes}} (EHEC verocytotoxin, Shiga toxin).</li></ul>",
     "answer": "<b>C. difficile trigger:</b> Prolonged Ceftriaxone/Ampicillin/Clindamycin; Rx Fidaxomicin.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3167,7 +3302,7 @@
   },
   {
     "id": "micro_pdf_torch_congenital",
-    "question": "Congenital TORCH: {{c1::CMV}} (M/C overall, periventricular calcifications), {{c2::Rubella}} (M/C in 1st trimester; cataract, SNHL, PDA), {{c3::Toxoplasma}} (diffuse calcifications, chorioretinitis, hydrocephalus), {{c4::Syphilis}} (keratitis, SNHL, Hutchinson teeth), {{c5::Zika}} (microcephaly), {{c6::VZV}} (cicatrization, limb hypoplasia).",
+    "question": "<b>Congenital TORCH:</b><ul class=\"micro-bullets\"><li>{{c1::CMV}} (M/C overall, periventricular calcifications), {{c2::Rubella}} (M/C in 1st trimester; cataract, SNHL, PDA), {{c3::Toxoplasma}} (diffuse calcifications, chorioretinitis, hydrocephalus), {{c4::Syphilis}} (keratitis, SNHL, Hutchinson teeth), {{c5::Zika}} (microcephaly), {{c6::VZV}} (cicatrization, limb hypoplasia).</li></ul>",
     "answer": "<b>Parvovirus B19:</b> Non-immune fetal hydrops.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3182,7 +3317,7 @@
   },
   {
     "id": "micro_pdf_prion_bioterrorism_bsl",
-    "question": "{{c1::Prion (CJD)}}: misfolding of PrPC → PrPSc → amyloid plaques & spongiform encephalopathy; EEG = {{c2::triphasic high-voltage discharges}}; MRI = {{c3::cortical ribboning}}; confirmatory CSF ELISA. Bioterrorism Cat A: {{c4::Anthrax, Botulism, Plague (BSL-3)}} and {{c5::Smallpox, Ebola, Marburg (BSL-4)}}.",
+    "question": "{{c1::Prion (CJD)}}: misfolding of PrPC → PrPSc → amyloid plaques & spongiform encephalopathy, EEG = {{c2::triphasic high-voltage discharges}}, MRI = {{c3::cortical ribboning}}, confirmatory CSF ELISA. Bioterrorism Cat A: {{c4::Anthrax, Botulism, Plague (BSL-3)}} and {{c5::Smallpox, Ebola, Marburg (BSL-4)}}.",
     "answer": "<b>BSL-2:</b> Gastroenteritis bacteria (Cat B); <b>BSL-3:</b> Nipah, H1N1, Corona, M.tb (Cat C).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3238,7 +3373,7 @@
   },
   {
     "id": "micro_exp_sci_other",
-    "question": "Match the pioneers: {{c1::Joseph Lister}} (antiseptic surgery), {{c2::Antonie van Leeuwenhoek}} (simple light microscope), {{c3::Ernst Ruska}} (electron microscope), {{c4::Edward Jenner}} (smallpox vaccine), {{c5::Kary B. Mullis}} (PCR).",
+    "question": "<b>Match the pioneers:</b><ul class=\"micro-bullets\"><li>{{c1::Joseph Lister}} (antiseptic surgery)</li><li>{{c2::Antonie van Leeuwenhoek}} (simple light microscope)</li><li>{{c3::Ernst Ruska}} (electron microscope)</li><li>{{c4::Edward Jenner}} (smallpox vaccine)</li><li>{{c5::Kary B. Mullis}} (PCR).</li></ul>",
     "answer": "<b>Also:</b> Eva Engvall & Peter Perlman developed ELISA.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3552,7 +3687,7 @@
   },
   {
     "id": "micro_exp_enrichment_broths",
-    "question": "Match enrichment media colors: {{c1::Selenite F broth}} = light brown; {{c2::Tetrathionate broth}} = bluish-green; {{c3::Alkaline peptone water}} = straw-colored (for <i>Vibrio</i>).",
+    "question": "<b>Match enrichment media colors:</b><ul class=\"micro-bullets\"><li>{{c1::Selenite F broth}} = light brown</li><li>{{c2::Tetrathionate broth}} = bluish-green</li><li>{{c3::Alkaline peptone water}} = straw-colored (for <i>Vibrio</i>).</li></ul>",
     "answer": "<b>Function:</b> Suppresses commensals in stool samples.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3647,7 +3782,7 @@
   },
   {
     "id": "micro_exp_pcr_modifications",
-    "question": "Match PCR types: {{c1::Conventional PCR}} (DNA only), {{c2::Real-time RT-PCR}} (DNA & RNA via reverse transcriptase), {{c3::Multiplex RT-PCR}} (multiple organisms / syndromic), {{c4::CBNAAT / TrueNAT}} (automated cartridge/chip).",
+    "question": "<b>Match PCR types:</b><ul class=\"micro-bullets\"><li>{{c1::Conventional PCR}} (DNA only)</li><li>{{c2::Real-time RT-PCR}} (DNA & RNA via reverse transcriptase)</li><li>{{c3::Multiplex RT-PCR}} (multiple organisms / syndromic)</li><li>{{c4::CBNAAT / TrueNAT}} (automated cartridge/chip).</li></ul>",
     "answer": "<b>CT value:</b> Inversely proportional to organism load.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3805,7 +3940,7 @@
   },
   {
     "id": "micro_exp_asexual_spores",
-    "question": "Match asexual fungal spores: {{c1::Arthrospores}} (Dermatophyte, Coccidioides, Trichosporon), {{c2::Blastospores}} (Yeast & yeast-like), {{c3::Chlamydospores}} (Candida), {{c4::Conidiospores}} (Septate mould), {{c5::Sporangiospores}} (Aseptate mould).",
+    "question": "<b>Match asexual fungal spores:</b><ul class=\"micro-bullets\"><li>{{c1::Arthrospores}} (Dermatophyte, Coccidioides, Trichosporon)</li><li>{{c2::Blastospores}} (Yeast & yeast-like)</li><li>{{c3::Chlamydospores}} (Candida)</li><li>{{c4::Conidiospores}} (Septate mould)</li><li>{{c5::Sporangiospores}} (Aseptate mould).</li></ul>",
     "answer": "<b>Invasive markers:</b> β-D-glucan (Candida, Aspergillus, Pneumocystis); Galactomannan (Aspergillus).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3907,7 +4042,7 @@
   },
   {
     "id": "micro_exp_inclusion_bodies",
-    "question": "Intranuclear inclusions: {{c1::HSV}} (Cowdry type A / Lipschütz), {{c2::CMV}} (Owl-eye), {{c3::Yellow Fever}} (Torres / Councilman bodies). Intracytoplasmic inclusion: {{c4::Rabies}} (Negri bodies).",
+    "question": "<b>Intranuclear inclusions:</b><ul class=\"micro-bullets\"><li>{{c1::HSV}} (Cowdry type A / Lipschütz)</li><li>{{c2::CMV}} (Owl-eye)</li><li>{{c3::Yellow Fever}} (Torres / Councilman bodies). Intracytoplasmic inclusion: {{c4::Rabies}} (Negri bodies).</li></ul>",
     "answer": "<b>Culture ID:</b> Direct Fluorescent Antibody (DFA) is M/C.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3936,7 +4071,7 @@
   },
   {
     "id": "micro_exp_protozoa_immuno_tests",
-    "question": "Match protozoal immunological tests: {{c1::Leishmania}} = Rapid test detecting Ab against {{c2::rK39 Ag}}; {{c3::P. vivax}} = pLDH Ag; {{c4::P. falciparum}} = pLDH + {{c5::HRP-2 Ag}}; {{c6::Toxoplasma}} = {{c7::Sabin-Feldman dye test}} (IgG).",
+    "question": "<b>Match protozoal immunological tests:</b><ul class=\"micro-bullets\"><li>{{c1::Leishmania}} = Rapid test detecting Ab against {{c2::rK39 Ag}}</li><li>{{c3::P. vivax}} = pLDH Ag</li><li>{{c4::P. falciparum}} = pLDH + {{c5::HRP-2 Ag}}</li><li>{{c6::Toxoplasma}} = {{c7::Sabin-Feldman dye test}} (IgG).</li></ul>",
     "answer": "<b>Sample:</b> Intestinal = stool; Free-living = CSF; Blood/tissue = PBS/biopsy.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3951,7 +4086,7 @@
   },
   {
     "id": "micro_exp_helminth_hosts",
-    "question": "Match cestodes & intermediate/definitive hosts: {{c1::T. solium}} (Pork), {{c2::T. saginata}} (Beef), {{c3::H. nana}} (Dwarf, only man), {{c4::D. latum}} (Fish/cyclops), {{c5::Echinococcus granulosus}} (Dog).",
+    "question": "<b>Match cestodes & intermediate/definitive hosts:</b><ul class=\"micro-bullets\"><li>{{c1::T. solium}} (Pork)</li><li>{{c2::T. saginata}} (Beef)</li><li>{{c3::H. nana}} (Dwarf, only man)</li><li>{{c4::D. latum}} (Fish/cyclops)</li><li>{{c5::Echinococcus granulosus}} (Dog).</li></ul>",
     "answer": "<b>Tissue flukes:</b> <i>Schistosoma</i> (blood), <i>Fasciola/Clonorchis</i> (liver), <i>Paragonimus</i> (lung).",
     "explanation": "",
     "clinical_pearl": "",
@@ -3980,7 +4115,7 @@
   },
   {
     "id": "micro_exp_larva_migrans",
-    "question": "Visceral Larva Migrans: Human = {{c1::Ascaris lumbricoides}}, Animal (M/C) = {{c2::Toxocara canis}}. Cutaneous Larva Migrans: Human = {{c3::Strongyloides (Larva currens) & Ancylostoma duodenale}}, Animal (M/C) = {{c4::Ancylostoma braziliense / caninum}}.",
+    "question": "<b>Visceral Larva Migrans:</b><ul class=\"micro-bullets\"><li>Human = {{c1::Ascaris lumbricoides}}</li><li>Animal (M/C) = {{c2::Toxocara canis}}. Cutaneous Larva Migrans: Human = {{c3::Strongyloides (Larva currens) & Ancylostoma duodenale}}</li><li>Animal (M/C) = {{c4::Ancylostoma braziliense / caninum}}.</li></ul>",
     "answer": "<b>Loeffler's pulmonary eosinophilia:</b> Human > Animal nematodes.",
     "explanation": "",
     "clinical_pearl": "",
@@ -3995,7 +4130,7 @@
   },
   {
     "id": "micro_exp_who_hand_hygiene_steps",
-    "question": "List the 6 WHO steps of hand hygiene: (1) Palm to palm, (2) {{c1::Back of hand with interlaced fingers}}, (3) {{c2::Palm to palm interlaced}}, (4) {{c3::Backs of fingers/knuckles to opposing palms}}, (5) {{c4::Thumb rotational}}, (6) {{c5::Tips of fingers circularly on palm}}.",
+    "question": "<b>List the 6 WHO steps of hand hygiene:</b><ul class=\"micro-bullets\"><li>(1) Palm to palm</li><li>(2) {{c1::Back of hand with interlaced fingers}}</li><li>(3) {{c2::Palm to palm interlaced}}</li><li>(4) {{c3::Backs of fingers/knuckles to opposing palms}}</li><li>(5) {{c4::Thumb rotational}}</li><li>(6) {{c5::Tips of fingers circularly on palm}}.</li></ul>",
     "answer": "<b>Duration:</b> Handwash = 40–60s; Handrub = 20–30s.<div class=\"card-img-wrapper\"><br><img src=\"micro_p21_4.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4035,7 +4170,7 @@
   },
   {
     "id": "micro_exp_materials_sterilized",
-    "question": "Match sterilization methods: Surgical instruments & rigid endoscopes = {{c1::Autoclave > H2O2 > ETO}}; Glass & sharps = {{c2::Autoclave > Hot air oven}}; Oily/powdery materials = {{c3::Hot air oven}}; Serum/Egg culture media (Loeffler's, LJ) = {{c4::Inspissation > Tyndallization}}.",
+    "question": "<b>Match sterilization methods:</b><ul class=\"micro-bullets\"><li>Surgical instruments & rigid endoscopes = {{c1::Autoclave > H2O2 > ETO}}</li><li>Glass & sharps = {{c2::Autoclave > Hot air oven}}</li><li>Oily/powdery materials = {{c3::Hot air oven}}</li><li>Serum/Egg culture media (Loeffler's, LJ) = {{c4::Inspissation > Tyndallization}}.</li></ul>",
     "answer": "<b>Plastic/rubber:</b> Autoclave > Ionising radiation.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4049,8 +4184,8 @@
   },
   {
     "id": "micro_exp_disinfectant_levels",
-    "question": "High-level disinfectant (kills some spores): {{c1::Aldehyde (Glutaraldehyde > OPA)}}. Intermediate-level (kills <i>M. tuberculosis</i>): {{c2::1% Na hypochlorite, alcohol}}. Low-level (does NOT kill <i>M. tb</i>): {{c3::Benzalkonium chloride}}.",
-    "answer": "<b>Flexible endoscopes:</b> Glutaraldehyde > OPA > H2O2 > ETO. <b>Blood spill:</b> 1% Na hypochlorite.",
+    "question": "<b>Disinfectant Levels:</b><ul class=\"micro-bullets\"><li>High-level (kills some spores): {{c1::Aldehydes (Glutaraldehyde &gt; OPA)}}</li><li>Intermediate-level (kills <i>M. tuberculosis</i>): {{c2::1% Hypochlorite / 70% Alcohol}}</li><li>Low-level: {{c3::Quaternary ammonium compounds}}</li></ul>",
+    "answer": "<b>Flexible endoscopes:</b> Glutaraldehyde > OPA > H2O2 > ETO. <b>Blood spill:</b> 1% Na hypochlorite.<br><table class=\"word-table\"><thead><tr><th>Level</th><th>Kills</th><th>Agents</th></tr></thead><tbody><tr><td>High-level</td><td>Vegetative + Some Spores</td><td>Glutaraldehyde, OPA (Orthophthalaldehyde), H₂O₂</td></tr><tr><td>Intermediate-level</td><td>Kills <i>M. tuberculosis</i></td><td>1% Hypochlorite, 70% Alcohol, Povidone-iodine</td></tr><tr><td>Low-level</td><td>Vegetative bacteria &amp; enveloped viruses</td><td>Quaternary ammonium compounds (QAC)</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -4063,7 +4198,7 @@
   },
   {
     "id": "micro_exp_disinfectant_efficacy_tests",
-    "question": "Match disinfectant efficacy tests: {{c1::Chick-Martin}} (in presence of organic matter), {{c2::Rideal-Walker}} (in absence of organic matter), {{c3::Kelsey-Sykes}} (capacity test), {{c4::Maurer's In-use}} (contamination).",
+    "question": "<b>Match disinfectant efficacy tests:</b><ul class=\"micro-bullets\"><li>{{c1::Chick-Martin}} (in presence of organic matter)</li><li>{{c2::Rideal-Walker}} (in absence of organic matter)</li><li>{{c3::Kelsey-Sykes}} (capacity test)</li><li>{{c4::Maurer's In-use}} (contamination).</li></ul>",
     "answer": "<b>Mnemonic:</b> Chickens (Chick-Martin) live in organic matter.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4077,8 +4212,8 @@
   },
   {
     "id": "micro_exp_acquired_immunity_types",
-    "question": "Active acquired immunity (antigen entry → antibody production): {{c1::Infection & Vaccination}}. Passive acquired immunity (antibodies directly received): {{c2::Maternal IgG, Post-exposure prophylaxis IgG, Blood transfusion IgG}}.",
-    "answer": "<b>Timeline:</b> Innate = 3–4 hrs (PRR); Acquired = 5–7 days (APC).",
+    "question": "<b>Active vs Passive Acquired Immunity:</b><ul class=\"micro-bullets\"><li>Active (Ag entry → own Ab): {{c1::Natural infection &amp; Vaccination}}</li><li>Passive (pre-formed Ab): {{c2::Maternal IgG, Breast milk IgA, IVIG / Antitoxin}}</li></ul>",
+    "answer": "<b>Timeline:</b> Innate = 3–4 hrs (PRR); Acquired = 5–7 days (APC).<br><table class=\"word-table\"><thead><tr><th>Type</th><th>Source / Mechanism</th><th>Examples</th></tr></thead><tbody><tr><td>Active Immunity</td><td>Host makes own antibodies (memory +ve)</td><td>Natural infection, Vaccination</td></tr><tr><td>Passive Immunity</td><td>Pre-formed antibodies transferred (no memory)</td><td>Breast milk IgA, Maternal IgG, Antitoxin/IVIG</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -4090,7 +4225,7 @@
   },
   {
     "id": "micro_exp_t_cell_activation_signals",
-    "question": "T-cell activation requires 3 signals: (1) Ag presentation ({{c1::MHC-I to CD8 TCR}} or {{c2::MHC-II to CD4 TCR}}), (2) Co-stimulatory ({{c3::B7 on APC to CD28 on T-cell}}), (3) Cytokine ({{c4::IL-1 / IL-2}}).",
+    "question": "<b>T-cell activation requires 3 signals:</b><ul class=\"micro-bullets\"><li>(1) Ag presentation ({{c1::MHC-I to CD8 TCR}} or {{c2::MHC-II to CD4 TCR}})</li><li>(2) Co-stimulatory ({{c3::B7 on APC to CD28 on T-cell}})</li><li>(3) Cytokine ({{c4::IL-1 / IL-2}}).</li></ul>",
     "answer": "<b>Cytolysis:</b> CD8 T-cells release perforins & granzymes.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4131,7 +4266,7 @@
   },
   {
     "id": "micro_exp_antibody_ig_g_subclasses",
-    "question": "Which immunoglobulin has the highest serum concentration, persists for years, and crosses the placenta? {{c1::IgG}} (Subclass {{c2::IgG1}} is M/C; {{c3::IgG2}} acts against capsulated organisms).",
+    "question": "<ul class=\"micro-bullets\"><li>Which immunoglobulin has the highest serum concentration, persists for years, and crosses the placenta? {{c1::IgG}} (Subclass {{c2::IgG1}} is M/C; {{c3::IgG2}} acts against capsulated organisms).</li></ul>",
     "answer": "<b>IgM:</b> Pentamer, highest molecular weight, fixes complement.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4172,7 +4307,7 @@
   },
   {
     "id": "micro_exp_hvgd_graft_rejection",
-    "question": "In Host-vs-Graft Disease (allograft rejection): Hyperacute (hours) = {{c1::Humoral / Type 2 HSR}}; Acute (months) & Chronic (years) = {{c2::Cell-mediated / Type 4 HSR}}.",
+    "question": "<b>In Host-vs-Graft Disease (allograft rejection):</b><ul class=\"micro-bullets\"><li>Hyperacute (hours) = {{c1::Humoral / Type 2 HSR}}</li><li>Acute (months) & Chronic (years) = {{c2::Cell-mediated / Type 4 HSR}}.</li></ul>",
     "answer": "<b>GVHD:</b> Seen with bone marrow or thymus allografts (Type 4 CMI).",
     "explanation": "",
     "clinical_pearl": "",
@@ -4185,7 +4320,7 @@
   },
   {
     "id": "micro_exp_idd_combined",
-    "question": "Combined IDD: {{c1::SCID}} (X-linked IL-R gene M/C; AR ADA deficiency), {{c2::Wiskott-Aldrich}} (X-linked, WAS gene), {{c3::Ataxia telangiectasia}} (AR, ATM DNA repair defect).",
+    "question": "<b>Combined IDD:</b><ul class=\"micro-bullets\"><li>{{c1::SCID}} (X-linked IL-R gene M/C; AR ADA deficiency), {{c2::Wiskott-Aldrich}} (X-linked, WAS gene), {{c3::Ataxia telangiectasia}} (AR, ATM DNA repair defect).</li></ul>",
     "answer": "<b>Cellular IDD:</b> DiGeorge syndrome (22q11 deletion → CATCH defects).",
     "explanation": "",
     "clinical_pearl": "",
@@ -4199,8 +4334,8 @@
   },
   {
     "id": "micro_exp_cgd_vs_chediak",
-    "question": "Compare phagocytic IDDs: {{c1::CGD}} (X-linked Phox/NADPH oxidase defect, ↑catalase +ve <i>S. aureus</i> infections, NBT & DHR +ve) vs {{c2::Chediak-Higashi}} (AR LYST defect in phagosome-lysosome fusion, albinism + peroxidase +ve giant granules).",
-    "answer": "<b>Humoral IDD:</b> Bruton's agammaglobulinemia (X-linked BTK mutation).",
+    "question": "<b>Compare phagocytic immunodeficiencies:</b><ul class=\"micro-bullets\"><li>{{c1::CGD}}: X-linked NADPH oxidase defect, catalase +ve infections, NBT &amp; DHR +ve</li><li>{{c2::Chediak-Higashi}}: AR LYST phagosome-lysosome defect, albinism + giant granules</li></ul>",
+    "answer": "<b>Humoral IDD:</b> Bruton's agammaglobulinemia (X-linked BTK mutation).<br><table class=\"word-table\"><thead><tr><th>Phagocytic IDD</th><th>Defect &amp; Enzyme</th><th>Organisms &amp; Screening Test</th></tr></thead><tbody><tr><td>Chronic Granulomatous Disease (CGD)</td><td>X-linked Phox / NADPH oxidase defect</td><td>Catalase +ve (<i>S. aureus</i>); NBT &amp; DHR +ve</td></tr><tr><td>Chediak-Higashi Syndrome</td><td>AR LYST gene defect (phagosome-lysosome fusion)</td><td>Oculocutaneous albinism + peroxidase +ve giant granules</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -4213,7 +4348,7 @@
   },
   {
     "id": "micro_exp_complement_deficiencies",
-    "question": "Complement deficiencies: {{c1::C1, C4, C2}} → SLE; {{c2::C3}} → Glomerulonephritis; {{c3::C5b–C9 (MAC)}} → Disseminated <i>Neisseria</i>; {{c4::C1 esterase inhibitor}} → Hereditary angioneurotic edema; {{c5::DAF}} → PNH; {{c6::Factor I/H}} → Immune complex diseases.",
+    "question": "<b>Complement deficiencies:</b><ul class=\"micro-bullets\"><li>{{c1::C1, C4, C2}} → SLE</li><li>{{c2::C3}} → Glomerulonephritis</li><li>{{c3::C5b–C9 (MAC)}} → Disseminated <i>Neisseria</i></li><li>{{c4::C1 esterase inhibitor}} → Hereditary angioneurotic edema</li><li>{{c5::DAF}} → PNH</li><li>{{c6::Factor I/H}} → Immune complex diseases.</li></ul>",
     "answer": "<b>Mnemonic:</b> Late complement (C5–C9) = <i>Neisseria</i>.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4242,7 +4377,7 @@
   },
   {
     "id": "micro_exp_abm_organisms_age",
-    "question": "Acute bacterial meningitis M/C causes: Adults = {{c1::Pneumococcus}} (Meningococcus causes bleeding rashes in North India); Children = {{c2::H. influenzae b}}; Neonates = {{c3::Group B Strep}} (world) / {{c4::E. coli}} (India) / {{c5::Listeria}}.",
+    "question": "<b>Acute bacterial meningitis M/C causes:</b><ul class=\"micro-bullets\"><li>Adults = {{c1::Pneumococcus}} (Meningococcus causes bleeding rashes in North India)</li><li>Children = {{c2::H. influenzae b}}</li><li>Neonates = {{c3::Group B Strep}} (world) / {{c4::E. coli}} (India) / {{c5::Listeria}}.</li></ul>",
     "answer": "<b>CSF in ABM:</b> ↑↑↑Neutrophils & ↓↓↓Glucose.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4332,7 +4467,7 @@
   },
   {
     "id": "micro_exp_hsv_jc_encephalitis",
-    "question": "DNA viral encephalitis: {{c1::HSV-1}} causes M/C sporadic {{c2::temporal lobe encephalitis}} (Rx Acyclovir); {{c3::JC virus}} causes {{c4::PML (white brain disease)}} in immunocompromised patients.",
+    "question": "<b>DNA viral encephalitis:</b><ul class=\"micro-bullets\"><li>{{c1::HSV-1}} causes M/C sporadic {{c2::temporal lobe encephalitis}} (Rx Acyclovir)</li><li>{{c3::JC virus}} causes {{c4::PML (white brain disease)}} in immunocompromised patients.</li></ul>",
     "answer": "<b>Diagnosis:</b> CSF PCR.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4347,7 +4482,7 @@
   },
   {
     "id": "micro_exp_je_nipah_encephalitis",
-    "question": "RNA viral encephalitis: {{c1::Japanese Encephalitis}} (M/C, children 5–15 yrs, Northern India, {{c2::Culex mosquito}}, live SA-14-14-2 / killed Kolar vaccine) and {{c3::Nipah virus}} (West Bengal/Kerala, {{c4::Fruit bat}}).",
+    "question": "<b>RNA Viral Encephalitis (India):</b><ul class=\"micro-bullets\"><li>{{c1::Japanese Encephalitis}} — M/C in children 5–15 yrs (N. India), {{c2::<i>Culex</i> mosquito}}, SA-14-14-2 / JENVAC vaccine</li><li>{{c3::Nipah virus}} — fruit bats (<i>Pteropus</i>), Kerala outbreaks, acute encephalitis + respiratory distress</li></ul>",
     "answer": "<b>JE Ix:</b> Antibody detection; <b>Nipah Ix:</b> PCR.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4363,7 +4498,7 @@
   {
     "id": "micro_exp_rabies_dx_pep",
     "question": "Rabies (100% mortality, hydrophobia; World vector = Bat, India = Dog): Best diagnostic test = {{c1::PCR on Saliva > CSF}} or {{c2::DFA on skin (nape of neck) > cornea}}.",
-    "answer": "<b>PEP (4 steps):</b> (1) Wash soap & water, (2) Antiseptics, (3) Ig, (4) Killed vaccine in deltoid.",
+    "answer": "<b>PEP (4 steps):</b> (1) Wash soap & water, (2) Antiseptics, (3) Ig, (4) Killed vaccine in deltoid.<br><b>Note:</b> Rabies (100% mortality, hydrophobia",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -4436,7 +4571,7 @@
   },
   {
     "id": "micro_exp_tetanus_pep",
-    "question": "Tetanus PEP: If ≥3 previous TT doses: clean wound needs Td if last dose ≥{{c1::10 years}}, dirty wound if ≥{{c2::5 years}}. If <3/unknown doses: clean needs complete Td; dirty needs {{c3::complete Td + Immunoglobulins}}.",
+    "question": "<b>Tetanus PEP:</b><ul class=\"micro-bullets\"><li>If ≥3 previous TT doses: clean wound needs Td if last dose ≥{{c1::10 years}}, dirty wound if ≥{{c2::5 years}}. If <3/unknown doses: clean needs complete Td</li><li>dirty needs {{c3::complete Td + Immunoglobulins}}.</li></ul>",
     "answer": "<b>Toxin:</b> Tetanospasmin inhibits Glycine & GABA → spastic paralysis.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4496,7 +4631,7 @@
   },
   {
     "id": "micro_exp_modified_dukes_major",
-    "question": "Updated Modified Duke's Major Criteria (3): (1) Positive blood culture (≥2 typical, ≥3 atypical, or {{c1::1 Coxiella}}), (2) {{c2::Coxiella/Bartonella PCR or IgG ≥ 1:800}}, (3) Imaging ({{c3::ECHO/CT vegetation/dehiscence}} or {{c4::FDG PET/CT > 3 months}}), plus surgical evidence.",
+    "question": "<b>Updated Modified Duke's Major Criteria (3):</b><ul class=\"micro-bullets\"><li>(1) Positive blood culture (≥2 typical, ≥3 atypical, or {{c1::1 Coxiella}})</li><li>(2) {{c2::Coxiella/Bartonella PCR or IgG ≥ 1:800}}</li><li>(3) Imaging ({{c3::ECHO/CT vegetation/dehiscence}} or {{c4::FDG PET/CT > 3 months}})</li><li>plus surgical evidence.</li></ul>",
     "answer": "<b>Minor criteria:</b> Fever >38°C, FDG PET/CT <3 mo, predisposing factors, Janeway, Osler/Roth, new murmur.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4511,7 +4646,7 @@
   },
   {
     "id": "micro_exp_ie_treatment",
-    "question": "Empirical/standard IE treatment: {{c1::Penicillin + Gentamicin + Rifampicin}} (or {{c2::Vancomycin}} if penicillin-allergic); duration is {{c3::4–6 weeks}} for native valve and {{c4::6 weeks}} for prosthetic valve.",
+    "question": "<b>Empirical/standard IE treatment:</b><ul class=\"micro-bullets\"><li>{{c1::Penicillin + Gentamicin + Rifampicin}} (or {{c2::Vancomycin}} if penicillin-allergic)</li><li>duration is {{c3::4–6 weeks}} for native valve and {{c4::6 weeks}} for prosthetic valve.</li></ul>",
     "answer": "<b>Note:</b> <i>S. epidermidis</i> is M/C early prosthetic IE.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4525,7 +4660,7 @@
   },
   {
     "id": "micro_exp_modified_jones_risk",
-    "question": "In Modified Jones criteria for ARF: High-risk populations count {{c1::monoarthritis}} (major), fever {{c2::≥ 38°C}}, monoarthralgia, and ESR {{c3::≥ 30 mm/hr}}; Low-risk requires {{c4::polyarthritis}}, fever ≥ 38.5°C, polyarthralgia, ESR ≥ 60 mm/hr.",
+    "question": "<b>In Modified Jones criteria for ARF:</b><ul class=\"micro-bullets\"><li>High-risk populations count {{c1::monoarthritis}} (major), fever {{c2::≥ 38°C}}, monoarthralgia, and ESR {{c3::≥ 30 mm/hr}}</li><li>Low-risk requires {{c4::polyarthritis}}, fever ≥ 38.5°C, polyarthralgia, ESR ≥ 60 mm/hr.</li></ul>",
     "answer": "<b>Both:</b> CRP ≥ 3 mg/dL, prolonged PR interval.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4540,7 +4675,7 @@
   },
   {
     "id": "micro_exp_hiv_structure_diagram",
-    "question": "In the HIV virion: {{c1::env}} encodes gp120 & gp41 (glycosylated envelope complex); {{c2::gag}} encodes p24 capsid; {{c3::pol}} encodes reverse transcriptase, integrase, and protease.",
+    "question": "<b>In the HIV virion:</b><ul class=\"micro-bullets\"><li>{{c1::env}} encodes gp120 & gp41 (glycosylated envelope complex)</li><li>{{c2::gag}} encodes p24 capsid</li><li>{{c3::pol}} encodes reverse transcriptase, integrase, and protease.</li></ul>",
     "answer": "<b>Genome:</b> 2 identical ssRNA copies.<div class=\"card-img-wrapper\"><br><img src=\"micro_p37_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4555,8 +4690,8 @@
   },
   {
     "id": "micro_exp_hiv_who_stages",
-    "question": "HIV WHO Staging: Stage 1 = asymptomatic/PGL; Stage 2 = aphthous ulcers/herpes zoster; Stage 3 = {{c1::oral candidiasis/hairy leukoplakia, pulmonary TB, >1 mo fever/diarrhoea}}; Stage 4 (AIDS) = {{c2::oesophageal candidiasis, wasting, extrapulmonary TB, Kaposi's sarcoma}}.",
-    "answer": "<b>Oral test:</b> Scrapes off = <i>Candida</i>; Not removed = Oral hairy leukoplakia (EBV).",
+    "question": "Stage 3 = {{c1::oral candidiasis/hairy leukoplakia, pulmonary TB, >1 mo fever/diarrhoea}}; Stage 4 (AIDS) = {{c2::oesophageal candidiasis, wasting, extrapulmonary TB, Kaposi's sarcoma}}.",
+    "answer": "<b>Oral test:</b> Scrapes off = <i>Candida</i>; Not removed = Oral hairy leukoplakia (EBV).<br><b>Note:</b> HIV WHO Staging: Stage 1 = asymptomatic/PGL; Stage 2 = aphthous ulcers/herpes zoster",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -4570,7 +4705,7 @@
   },
   {
     "id": "micro_exp_hiv_naco_congenital",
-    "question": "NACO adult HIV diagnosis (post 3 wk–3 mo window): 3 rapid/ELISA tests — {{c1::2 +ve}} if symptomatic, {{c2::3 +ve}} if asymptomatic. Congenital HIV: {{c3::Dried blood spot PCR}} at {{c4::6 wks, 6 mo, 12 mo}} → Ab at {{c5::18 months}}.",
+    "question": "<b>HIV Diagnosis (NACO &amp; Congenital):</b><ul class=\"micro-bullets\"><li>NACO adult (3 rapid/ELISA tests): {{c1::2 +ve}} if symptomatic vs {{c2::3 +ve}} if asymptomatic</li><li>Congenital HIV (&lt;18 mo): {{c3::Dried blood spot (DNA) PCR}} at 6 wks, 6 mo, 12 mo → Ab at 18 mo</li></ul>",
     "answer": "<b>PrEP:</b> Tenofovir + Emtricitabine (TE > TL) for 20 days.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4600,7 +4735,7 @@
   },
   {
     "id": "micro_exp_other_vhf_cchf_ebola",
-    "question": "Compare VHF: {{c1::Lassa & Hanta}} cause VHF + pneumonia (absent in India); {{c2::CCHF}} is transmitted by {{c3::Ixodid tick}} (seen in Gujarat); {{c4::Ebola & Marburg}} have {{c5::fruit bat}} reservoir and cause VHF + septic shock.",
+    "question": "<b>Compare VHF:</b><ul class=\"micro-bullets\"><li>{{c1::Lassa & Hanta}} cause VHF + pneumonia (absent in India)</li><li>{{c2::CCHF}} is transmitted by {{c3::Ixodid tick}} (seen in Gujarat)</li><li>{{c4::Ebola & Marburg}} have {{c5::fruit bat}} reservoir and cause VHF + septic shock.</li></ul>",
     "answer": "<b>Diagnosis:</b> PCR; <b>Rx:</b> Supportive.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4674,8 +4809,8 @@
   },
   {
     "id": "micro_exp_malaria_rx_pregnancy",
-    "question": "Drug-resistant <i>P. falciparum</i> Rx: Artesunate + Sulfadoxine-Pyrimethamine + Primaquine (kills gametocytes); North-East India = {{c1::Artemether + Lumefantrine}}; Pregnancy 1st tri = {{c2::Quinine}}, 2nd/3rd tri = {{c3::Artesunate}}.",
-    "answer": "<b><i>P. vivax</i> in pregnancy:</b> Chloroquine.",
+    "question": "North-East India = {{c1::Artemether + Lumefantrine}}; Pregnancy 1st tri = {{c2::Quinine}}, 2nd/3rd tri = {{c3::Artesunate}}.",
+    "answer": "<b><i>P. vivax</i> in pregnancy:</b> Chloroquine.<br><b>Note:</b> Drug-resistant <i>P. falciparum</i> Rx: Artesunate + Sulfadoxine-Pyrimethamine + Primaquine (kills gametocytes)",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -4824,7 +4959,7 @@
   },
   {
     "id": "micro_exp_bordetella_stages_vaccine",
-    "question": "Pertussis stages: {{c1::Catarrhal}} (maximum infectivity), {{c2::Paroxysmal}} (whoop cough), Convalescent. Acellular vaccine components: {{c3::FHA, PT, Agglutinogens, Pertactin}}.",
+    "question": "<b>Pertussis stages:</b><ul class=\"micro-bullets\"><li>{{c1::Catarrhal}} (maximum infectivity)</li><li>{{c2::Paroxysmal}} (whoop cough)</li><li>Convalescent. Acellular vaccine components: {{c3::FHA, PT, Agglutinogens, Pertactin}}.</li></ul>",
     "answer": "<b>Toxin:</b> Pertussis toxin increases cAMP.",
     "explanation": "",
     "clinical_pearl": "",
@@ -4853,8 +4988,8 @@
   },
   {
     "id": "micro_exp_pseudomonas_vs_acinetobacter",
-    "question": "Compare HAP/VAP Gram-negative bugs: {{c1::Pseudomonas}} (Gram -ve bacilli, Cetrimide agar) vs {{c2::Acinetobacter}} (Gram -ve coccobacilli, M/C cause of VAP, Blood agar). Rx: {{c3::Ceftazidime / Meropenem}}.",
-    "answer": "<b>Pseudomonas CF:</b> M/C cause of pneumonia in adults with cystic fibrosis.",
+    "question": "<b>Compare HAP / VAP Gram-negative bugs (Rx: Ceftazidime / Meropenem):</b><ul class=\"micro-bullets\"><li>{{c1::<i>Pseudomonas</i>}}: Gram −ve bacilli, Cetrimide agar</li><li>{{c2::<i>Acinetobacter</i>}}: Gram −ve coccobacilli, M/C cause of VAP, Blood agar</li></ul>",
+    "answer": "<b>Pseudomonas CF:</b> M/C cause of pneumonia in adults with cystic fibrosis.<br><table class=\"word-table\"><thead><tr><th>HAP/VAP Bug</th><th>Morphology</th><th>Culture Agar &amp; Key Pearl</th></tr></thead><tbody><tr><td><i>Pseudomonas aeruginosa</i></td><td>Gram −ve bacilli (motile, oxidase +ve)</td><td>Cetrimide agar (pyocyanin blue-green); M/C CF adult pneumonia</td></tr><tr><td><i>Acinetobacter baumannii</i></td><td>Gram −ve coccobacilli (non-motile, oxidase −ve)</td><td>Blood agar; M/C cause of VAP</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -4883,7 +5018,7 @@
   },
   {
     "id": "micro_exp_influenza_ha_na",
-    "question": "In Influenza A/B (8 segmented RNA): Receptor (1) {{c1::Hemagglutinin (HA)}} and (2) {{c2::Neuraminidase (NA)}}. Pandemic = {{c3::Antigenic shift}} (genetic reassortment); Epidemic = {{c4::Antigenic drift}} (point mutation). Rx: {{c5::Oseltamivir}}.",
+    "question": "<b>In Influenza A/B (8 segmented RNA):</b><ul class=\"micro-bullets\"><li>Receptor (1) {{c1::Hemagglutinin (HA)}} and (2) {{c2::Neuraminidase (NA)}}. Pandemic = {{c3::Antigenic shift}} (genetic reassortment)</li><li>Epidemic = {{c4::Antigenic drift}} (point mutation). Rx: {{c5::Oseltamivir}}.</li></ul>",
     "answer": "<b>Vaccines:</b> Live inhalational; Killed IM (advised).<div class=\"card-img-wrapper\"><br><img src=\"micro_p49_8.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -4972,7 +5107,7 @@
   },
   {
     "id": "micro_exp_talaromyces_marneffei",
-    "question": "Identify the dimorphic fungus producing {{c1::red pigment on SDA}}, {{c2::oval yeast with central septum}}, and {{c3::bottle-brush appearance}}: {{c4::Talaromyces (Penicillium) marneffei}}.",
+    "question": "Identify the dimorphic fungus producing {{c1::red pigment on SDA}}; {{c2::oval yeast with central septum}}; {{c3::bottle-brush appearance}}: {{c4::Talaromyces (Penicillium) marneffei}}.",
     "answer": "<b>Geography:</b> Southeast Asia; opportunistic in HIV.<div class=\"card-img-wrapper\"><br><img src=\"micro_p50_5.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5076,7 +5211,7 @@
   },
   {
     "id": "micro_exp_campylobacter_jejuni",
-    "question": "Which curved Gram-negative {{c1::S-shaped}} rod causes gastroenteritis, grows on {{c2::Skirrow's media}}, and is {{c3::Urease-negative}} (differentiating it from <i>H. pylori</i>)? {{c4::Campylobacter jejuni}}",
+    "question": "Which curved Gram-negative {{c1::S-shaped}} rod causes gastroenteritis; grows on {{c2::Skirrow's media}}; is {{c3::Urease-negative}} (differentiating it from <i>H. pylori</i>)? {{c4::Campylobacter jejuni}}",
     "answer": "<b>Complication:</b> Guillain-Barré syndrome.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5107,7 +5242,7 @@
   {
     "id": "micro_exp_entamoeba_histolytica_cyst",
     "question": "Identify the stool cyst shown (round shape with {{c1::4 nuclei}}): {{c2::Entamoeba histolytica}} (causes flask-shaped colonic ulcers; Rx Metronidazole + Diloxanide furoate / Paromomycin).",
-    "answer": "<b>Trophozoite:</b> Pseudopodia + ingested RBCs.<div class=\"card-img-wrapper\"><br><img src=\"micro_p55_4.jpg\"></div>",
+    "answer": "<b>Trophozoite:</b> Pseudopodia + ingested RBCs.<br><b>Note:</b> Rx Metronidazole + Diloxanide furoate / Paromomycin).<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p55_4.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5121,8 +5256,8 @@
   },
   {
     "id": "micro_exp_giardia_lamblia_troph",
-    "question": "Identify the flagellate causing steatorrhea with {{c1::falling-leaf motility, 2 suckers, and 8 flagella}}: {{c2::Giardia lamblia}} (oval cyst with 4 nuclei; Rx Metronidazole).",
-    "answer": "<b>Clinical:</b> Foul-smelling fatty diarrhoea (steatorrhea).<div class=\"card-img-wrapper\"><br><img src=\"micro_p55_2.jpg\"></div>",
+    "question": "Identify the flagellate causing steatorrhea with {{c1::falling-leaf motility; 2 suckers; 8 flagella}}: {{c2::Giardia lamblia}} (oval cyst with 4 nuclei; Rx Metronidazole).",
+    "answer": "<b>Clinical:</b> Foul-smelling fatty diarrhoea (steatorrhea).<br><b>Note:</b> Rx Metronidazole).<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p55_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5136,7 +5271,7 @@
   },
   {
     "id": "micro_exp_cyclospora_cystoisospora",
-    "question": "Compare acid-fast oocysts: {{c1::Cryptosporidium}} (round, 4–5 μm, Nitazoxanide), {{c2::Cyclospora}} (round, 8–10 μm, Cotrimoxazole), {{c3::Cystoisospora}} (oval, 15–30 μm, Cotrimoxazole).",
+    "question": "<b>Compare acid-fast oocysts:</b><ul class=\"micro-bullets\"><li>{{c1::Cryptosporidium}} (round, 4–5 μm, Nitazoxanide)</li><li>{{c2::Cyclospora}} (round, 8–10 μm, Cotrimoxazole)</li><li>{{c3::Cystoisospora}} (oval, 15–30 μm, Cotrimoxazole).</li></ul>",
     "answer": "<b>Autoinfection:</b> Seen with <i>Cryptosporidium</i>.<div class=\"card-img-wrapper\"><br><img src=\"micro_p55_8.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5151,8 +5286,8 @@
   },
   {
     "id": "micro_exp_taenia_solium_vs_saginata",
-    "question": "Compare <i>Taenia</i> eggs: {{c1::T. solium}} (pork tapeworm, {{c2::non-acid-fast}} embryophore, causes {{c3::neurocysticercosis}} → Rx Steroids + Albendazole) vs {{c4::T. saginata}} (beef tapeworm, {{c5::acid-fast}} embryophore).",
-    "answer": "<b>Taeniasis Rx:</b> Praziquantel.<div class=\"card-img-wrapper\"><br><img src=\"micro_p56_1.jpg\"></div>",
+    "question": "<b>Compare <i>Taenia</i> eggs:</b><ul class=\"micro-bullets\"><li>{{c1::<i>T. solium</i>}} (pork): {{c2::non-acid-fast}} embryophore → {{c3::neurocysticercosis}} (Rx Steroids + Albendazole)</li><li>{{c4::<i>T. saginata</i>}} (beef): {{c5::acid-fast}} embryophore</li></ul>",
+    "answer": "<b>Taeniasis Rx:</b> Praziquantel.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th><i>Taenia solium</i></th><th><i>Taenia saginata</i></th></tr></thead><tbody><tr><td>Host</td><td>Pork tapeworm</td><td>Beef tapeworm</td></tr><tr><td>Egg Acid-Fastness</td><td>Non-acid-fast embryophore</td><td>Acid-fast embryophore</td></tr><tr><td>Major Complication / Rx</td><td>Neurocysticercosis → Steroids + Albendazole</td><td>Taeniasis only (no NCC) → Praziquantel</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p56_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5181,7 +5316,7 @@
   },
   {
     "id": "micro_exp_strongyloides_larva",
-    "question": "Identify the parthenogenic, ovoviviparous nematode diagnosed by finding {{c1::larvae in stool}} (never eggs) and causing {{c2::hyperinfection syndrome}} in immunocompromised hosts: {{c3::Strongyloides stercoralis}} (Rx {{c4::Ivermectin}}).",
+    "question": "Parthenogenic ovoviviparous nematode diagnosed by {{c1::larvae in stool}} (never eggs), causing {{c2::hyperinfection syndrome}} in immunocompromised hosts?<br><b>Rx:</b> {{c3::Ivermectin}}",
     "answer": "<b>Cutaneous LM:</b> Larva currens.<div class=\"card-img-wrapper\"><br><img src=\"micro_p57_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5197,7 +5332,7 @@
   {
     "id": "micro_exp_hookworm_egg",
     "question": "Identify the nematode egg showing {{c1::segmented blastomeres}} inside a thin hyaline shell: {{c2::Hookworm (Ancylostoma / Necator)}} (non-bile stained, floats in salt solution; causes iron deficiency anemia).",
-    "answer": "<b>Rx:</b> Albendazole.<div class=\"card-img-wrapper\"><br><img src=\"micro_p57_2.jpg\"></div>",
+    "answer": "<b>Rx:</b> Albendazole.<br><b>Note:</b> causes iron deficiency anemia).<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p57_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5256,7 +5391,7 @@
   },
   {
     "id": "micro_exp_hepatitis_a_e",
-    "question": "Compare feco-oral {{c1::HAV & HEV}}: both cause acute hepatitis (diagnosed by {{c2::IgM ELISA}}), have no specific vaccine/Rx in routine tables, and {{c3::HEV}} carries {{c4::high mortality in pregnancy}}.",
+    "question": "<b>Compare feco-oral {{c1::HAV & HEV}}:</b><ul class=\"micro-bullets\"><li>both cause acute hepatitis (diagnosed by {{c2::IgM ELISA}})</li><li>have no specific vaccine/Rx in routine tables</li><li>{{c3::HEV}} carries {{c4::high mortality in pregnancy}}.</li></ul>",
     "answer": "<b>Transmission:</b> Feco-oral.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5270,7 +5405,7 @@
   },
   {
     "id": "micro_exp_hepatitis_b_serology",
-    "question": "HBV serology: {{c1::HBsAg +ve}} = infection; {{c2::Anti-HBc IgM}} = acute vs {{c3::IgG}} = chronic; {{c4::HBeAg +ve}} = high infectivity. Rx: {{c5::Tenofovir > 1 yr}}; Vaccine: {{c6::Subunit (HBsAg)}}.",
+    "question": "<b>HBV serology:</b><ul class=\"micro-bullets\"><li>{{c1::HBsAg +ve}} = infection</li><li>{{c2::Anti-HBc IgM}} = acute vs {{c3::IgG}} = chronic</li><li>{{c4::HBeAg +ve}} = high infectivity. Rx: {{c5::Tenofovir > 1 yr}}</li><li>Vaccine: {{c6::Subunit (HBsAg)}}.</li></ul>",
     "answer": "<b>HCV:</b> IgM HCV 1st test → PCR confirmatory; Rx Sofosbuvir + Velpatasvir.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5330,7 +5465,7 @@
   },
   {
     "id": "micro_exp_spirochetes_motility_prepladder",
-    "question": "Compare Spirochete morphology & motility: {{c1::Treponema}} (tight coils, {{c2::corkscrew motility}}), {{c3::Borrelia}} (loose spirals, {{c4::lashing motility}}), {{c5::Leptospira}} (hooked ends, lashing/rotational motility). All use {{c6::endoflagella (axial filaments)}}.",
+    "question": "<b>Compare Spirochete morphology & motility:</b><ul class=\"micro-bullets\"><li>{{c1::Treponema}} (tight coils, {{c2::corkscrew motility}})</li><li>{{c3::Borrelia}} (loose spirals, {{c4::lashing motility}})</li><li>{{c5::Leptospira}} (hooked ends, lashing/rotational motility). All use {{c6::endoflagella (axial filaments)}}.</li></ul>",
     "answer": "<b>Gram stain:</b> Spirochetes are NOT seen on routine Gram stain.<div class=\"card-img-wrapper\"><br><img src=\"micro2_spirochetes.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5344,7 +5479,7 @@
   },
   {
     "id": "micro_exp_brucella_prepladder",
-    "question": "<i>Brucella</i> (zoonotic, {{c1::COU +ve}}: Catalase, Oxidase, Urease) causes triad of night sweats, arthritis, and hepatosplenomegaly. {{c2::SAT + 2-mercaptoethanol}} destroys IgM to detect IgG; animal test = {{c3::Milk ring test}} (purple ring on top).",
+    "question": "<ul class=\"micro-bullets\"><li><i>Brucella</i> (zoonotic, {{c1::COU +ve}}: Catalase, Oxidase, Urease) causes triad of night sweats, arthritis, and hepatosplenomegaly. {{c2::SAT + 2-mercaptoethanol}} destroys IgM to detect IgG</li><li>animal test = {{c3::Milk ring test}} (purple ring on top).</li></ul>",
     "answer": "<b>Rx:</b> Doxycycline × 45 days + Streptomycin IM × 14 days.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5359,7 +5494,7 @@
   },
   {
     "id": "micro_exp_trichomonas_vaginitis",
-    "question": "Identify the pear-shaped vaginal trophozoite with {{c1::5 flagella, 1 sucker, and jerky/twitching motility}} causing yellow-green fishy discharge: {{c2::Trichomonas vaginalis}} (Rx Metronidazole).",
+    "question": "Identify the pear-shaped vaginal trophozoite with {{c1::5 flagella; 1 sucker; jerky/twitching motility}} causing yellow-green fishy discharge: {{c2::Trichomonas vaginalis}} (Rx Metronidazole).",
     "answer": "<b>Note:</b> Exists only as trophozoite (no cyst).<div class=\"card-img-wrapper\"><br><img src=\"micro_p59_4.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5389,8 +5524,8 @@
   },
   {
     "id": "micro_exp_staph_vs_strep_hemolysis",
-    "question": "Compare Gram-positive cocci: {{c1::S. aureus}} (clusters, large β-hemolytic colonies, Coagulase +ve) vs {{c2::S. pyogenes}} (chains, {{c3::pin-point β-hemolytic colonies}}, Bacitracin sensitive) vs {{c4::S. agalactiae}} (CAMP +ve).",
-    "answer": "<b><i>S. pyogenes</i> complications:</b> Cellulitis → PSGN; Pharyngitis → ARF.<div class=\"card-img-wrapper\"><br><img src=\"micro_p61_2.jpg\"></div>",
+    "question": "<b>Compare <i>S. aureus</i> vs <i>S. pyogenes</i>:</b><ul class=\"micro-bullets\"><li>{{c1::<i>S. aureus</i>}} — clusters, large β-hemolytic colonies, Coagulase +ve</li><li>{{c2::<i>S. pyogenes</i>}} — chains, {{c3::pin-point β-hemolytic}}, Bacitracin sensitive</li></ul>",
+    "answer": "<b><i>S. pyogenes</i> complications:</b> Cellulitis → PSGN; Pharyngitis → ARF.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th><i>Staphylococcus aureus</i></th><th><i>Streptococcus pyogenes</i> (GAS)</th></tr></thead><tbody><tr><td>Gram &amp; Catalase</td><td>GPC in clusters; Catalase +ve</td><td>GPC in chains; Catalase −ve</td></tr><tr><td>Colonies &amp; Hemolysis</td><td>Large golden-yellow β-hemolytic</td><td>Pin-point β-hemolytic</td></tr><tr><td>Discriminating Tests</td><td>Coagulase +ve</td><td>Bacitracin sensitive, PYR +ve</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p61_2.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5405,7 +5540,7 @@
   {
     "id": "micro_exp_clostridium_perfringens_club",
     "question": "Identify the anaerobic Gram-positive bacilli with {{c1::subterminal bulging spores (club-shaped)}} causing gas gangrene (myonecrosis): {{c2::Clostridium perfringens}} (Nagler +ve; Rx Penicillin + Clindamycin).",
-    "answer": "<b>Toxin:</b> Alpha toxin (lecithinase).<div class=\"card-img-wrapper\"><br><img src=\"micro_p62_6.jpg\"></div>",
+    "answer": "<b>Toxin:</b> Alpha toxin (lecithinase).<br><b>Note:</b> Rx Penicillin + Clindamycin).<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p62_6.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5419,7 +5554,7 @@
   },
   {
     "id": "micro_exp_nocardia_acid_fast",
-    "question": "Identify the Gram-positive filamentous branching bacilli that are {{c1::acid-fast}} and cause {{c2::Actinomycetoma (Madura foot)}} with whitish-yellow granules: {{c3::Nocardia}} (Rx {{c4::Welsh regimen: Amikacin + Cotrimoxazole}}).",
+    "question": "Gram-positive filamentous branching bacilli that are {{c1::acid-fast}} and cause {{c2::Actinomycetoma (Madura foot)}} with white/yellow granules?<br><b>Rx:</b> {{c3::Welsh regimen (Amikacin + Cotrimoxazole)}}",
     "answer": "<b><i>Actinomyces</i>:</b> Anaerobic, lumpy jaw, non-acid-fast, sunray appearance, Rx Penicillin.<div class=\"card-img-wrapper\"><br><img src=\"micro_p62_4.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5449,7 +5584,7 @@
   },
   {
     "id": "micro_exp_hpv_e6_e7",
-    "question": "High-risk HPV serotypes ({{c1::16, 18, 31, 33, 45, 52, 58}}) cause oropharyngeal & urogenital cancers via oncogenes {{c2::E6 (inhibits p53)}} and {{c3::E7 (inhibits Rb)}}. Vaccine: {{c4::Gardasil-9 (L1 Ag, age 9–26 yrs)}}.",
+    "question": "High-risk HPV serotypes ({{c1::16; 18; 31; 33; 45; 52; 58}}) cause oropharyngeal & urogenital cancers via oncogenes {{c2::E6 (inhibits p53)}} and {{c3::E7 (inhibits Rb)}}. Vaccine: {{c4::Gardasil-9 (L1 Ag, age 9–26 yrs)}}.",
     "answer": "<b>Low-risk HPV:</b> 6, 11 (Condyloma acuminata).",
     "explanation": "",
     "clinical_pearl": "",
@@ -5464,7 +5599,7 @@
   },
   {
     "id": "micro_exp_parvovirus_b19",
-    "question": "Parvovirus B19 presentations: Children = {{c1::Slapped cheek}}; Adults = {{c2::Arthralgia}}; Sickle cell = {{c3::Aplastic crisis}}; Immunocompromised = {{c4::Pure red cell aplasia}}; Congenital = {{c5::Non-immune fetal hydrops}}.",
+    "question": "<b>Parvovirus B19 presentations:</b><ul class=\"micro-bullets\"><li>Children = {{c1::Slapped cheek}}</li><li>Adults = {{c2::Arthralgia}}</li><li>Sickle cell = {{c3::Aplastic crisis}}</li><li>Immunocompromised = {{c4::Pure red cell aplasia}}</li><li>Congenital = {{c5::Non-immune fetal hydrops}}.</li></ul>",
     "answer": "<b>Smallest ssDNA virus.</b>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5479,8 +5614,8 @@
   },
   {
     "id": "micro_exp_rna_viral_rashes",
-    "question": "Compare RNA viral rashes: {{c1::Measles}} (Koplik spots, SSPE, Edmonston-Zagreb), {{c2::Rubella}} (Forchheimer spots on uvula/hard palate, RA 27/3), {{c3::Coxsackie A16 / EV71}} (HFMD). Also: Coxsackie A24/EV70 = acute hemorrhagic conjunctivitis; Coxsackie B3 = myocarditis/Bornholm.",
-    "answer": "<b>Diagnosis:</b> Measles = Ab ELISA; Rubella & HFMD = PCR.",
+    "question": "<b>Compare RNA viral rashes:</b><ul class=\"micro-bullets\"><li>{{c1::Measles}} (Koplik spots, SSPE, Edmonston-Zagreb)</li><li>{{c2::Rubella}} (Forchheimer spots on uvula/hard palate, RA 27/3)</li><li>{{c3::Coxsackie A16 / EV71}} (HFMD). Also: Coxsackie A24/EV70 = acute hemorrhagic conjunctivitis; Coxsackie B3 = myocarditis/Bornholm.</li></ul>",
+    "answer": "<b>Diagnosis:</b> Measles = Ab ELISA; Rubella & HFMD = PCR.<br><b>Note:</b> Coxsackie B3 = myocarditis/Bornholm.",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5494,8 +5629,8 @@
   },
   {
     "id": "micro_exp_tinea_capitis_kerion_favus",
-    "question": "Compare Tinea capitis: {{c1::Kerion}} (boggy inflammatory lesion, <i>T. verrucosum</i>) vs {{c2::Favus}} (cup-like scutula crusts, <i>T. schoenleinii</i>) vs {{c3::Ectothrix}} (<i>M. canis</i>) vs {{c4::Endothrix}} (black dots, <i>T. tonsurans</i>).",
-    "answer": "<b>Wood's lamp:</b> Apple-green fluorescence; <b>Rx:</b> Oral Griseofulvin.<div class=\"card-img-wrapper\"><br><img src=\"micro_p66_1.jpg\"></div>",
+    "question": "<b>Compare Tinea capitis types:</b><ul class=\"micro-bullets\"><li>{{c1::Kerion}} — boggy inflammatory lesion (<i>T. verrucosum</i>)</li><li>{{c2::Favus}} — cup-like scutula crusts (<i>T. schoenleinii</i>)</li><li>{{c3::Ectothrix}} — <i>M. canis</i> | {{c4::Endothrix}} — black dots (<i>T. tonsurans</i>)</li></ul>",
+    "answer": "<b>Wood's lamp:</b> Apple-green fluorescence; <b>Rx:</b> Oral Griseofulvin.<br><table class=\"word-table\"><thead><tr><th>Tinea Capitis Variant</th><th>Classic Lesion</th><th>Causative Organism</th></tr></thead><tbody><tr><td>Kerion</td><td>Boggy painful inflammatory mass</td><td><i>T. verrucosum</i> (T. mentagrophytes)</td></tr><tr><td>Favus</td><td>Cup-like yellow scutula crusts</td><td><i>T. schoenleinii</i></td></tr><tr><td>Ectothrix</td><td>Arthroconidia outside hair shaft</td><td><i>Microsporum canis</i></td></tr><tr><td>Endothrix</td><td>Black dot alopecia (inside shaft)</td><td><i>Trichophyton tonsurans</i></td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p66_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5569,7 +5704,7 @@
   },
   {
     "id": "micro_exp_c_difficile_toxins",
-    "question": "Prolonged antibiotics (Ceftriaxone/Ampicillin/Clindamycin) allow pathogenic <i>Clostridium difficile</i> to produce {{c1::Exotoxin A & B}}, which inhibit {{c2::Rho-GTPase}} → {{c3::Pseudomembranous colitis}} (Rx {{c4::Fidaxomicin}}).",
+    "question": "Post-antibiotic pseudomembranous colitis: <i>Clostridium difficile</i> produces {{c1::Exotoxin A &amp; B}} → watery diarrhoea.<br><b>Rx:</b> {{c2::Oral Vancomycin / Fidaxomicin}}",
     "answer": "<b>Note:</b> <i>C. difficile</i> can be a normal intestinal commensal.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5599,7 +5734,7 @@
   },
   {
     "id": "micro_exp_vector_louse_ticks_mite",
-    "question": "Match vectors shown: {{c1::Louse}} (Epidemic typhus, Epidemic relapsing fever, Trench fever), {{c2::Hard tick}} (Lyme's, RMSF), {{c3::Soft tick}} (Endemic relapsing fever, Q fever), {{c4::Mite}} (Scrub typhus, Rickettsial pox).",
+    "question": "<b>Match vectors shown:</b><ul class=\"micro-bullets\"><li>{{c1::Louse}} (Epidemic typhus, Epidemic relapsing fever, Trench fever)</li><li>{{c2::Hard tick}} (Lyme's, RMSF)</li><li>{{c3::Soft tick}} (Endemic relapsing fever, Q fever)</li><li>{{c4::Mite}} (Scrub typhus, Rickettsial pox).</li></ul>",
     "answer": "<b>DOC for rickettsial/vector diseases:</b> Doxycycline (except Plague = Streptomycin > Doxycycline).<div class=\"card-img-wrapper\"><br><img src=\"micro_p70_4.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -5614,7 +5749,7 @@
   },
   {
     "id": "micro_exp_leptospirosis_zoonotic",
-    "question": "Which rat-borne zoonotic spirochete causes {{c1::hepatosplenomegaly, calf tenderness, and conjunctival suffusion}}? {{c2::Leptospira}} (Rx {{c3::Doxycycline / Penicillin}}).",
+    "question": "Which rat-borne zoonotic spirochete causes {{c1::hepatosplenomegaly; calf tenderness; conjunctival suffusion}}? {{c2::Leptospira}} (Rx {{c3::Doxycycline / Penicillin}}).",
     "answer": "<b>Lab test:</b> Microscopic Agglutination Test (MAT).",
     "explanation": "",
     "clinical_pearl": "",
@@ -5629,7 +5764,7 @@
   },
   {
     "id": "micro_exp_torch_cmv_rubella_syphilis",
-    "question": "Congenital TORCH triads: {{c1::Rubella}} (cataract, SNHL, PDA — M/C in 1st tri); {{c2::Syphilis}} (keratitis, SNHL, Hutchinson's teeth); {{c3::CMV}} (M/C overall, periventricular calcifications); {{c4::Zika}} (microcephaly, subcortical calcifications).",
+    "question": "<b>Congenital TORCH triads:</b><ul class=\"micro-bullets\"><li>{{c1::Rubella}} (cataract, SNHL, PDA — M/C in 1st tri)</li><li>{{c2::Syphilis}} (keratitis, SNHL, Hutchinson's teeth)</li><li>{{c3::CMV}} (M/C overall, periventricular calcifications)</li><li>{{c4::Zika}} (microcephaly, subcortical calcifications).</li></ul>",
     "answer": "<b>VZV:</b> Cicatrization & limb hypoplasia.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5644,7 +5779,7 @@
   },
   {
     "id": "micro_exp_bioterrorism_bsl",
-    "question": "Bioterrorism & BSL: Category A bacteria ({{c1::Anthrax, Botulism, Plague}}) = {{c2::BSL-3}}; Category A viruses ({{c3::Smallpox, Ebola, Marburg}}) = {{c4::BSL-4}}; Category B (gastroenteritis bacteria) = {{c5::BSL-2}}; Category C (Nipah, H1N1, Corona, M.tb) = {{c6::BSL-3}}.",
+    "question": "<b>Bioterrorism & BSL:</b><ul class=\"micro-bullets\"><li>Category A bacteria ({{c1::Anthrax, Botulism, Plague}}) = {{c2::BSL-3}}</li><li>Category A viruses ({{c3::Smallpox, Ebola, Marburg}}) = {{c4::BSL-4}}</li><li>Category B (gastroenteritis bacteria) = {{c5::BSL-2}}</li><li>Category C (Nipah, H1N1, Corona, M.tb) = {{c6::BSL-3}}.</li></ul>",
     "answer": "<b>BSL-1:</b> Non-pathogenic organisms.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5714,7 +5849,7 @@
   },
   {
     "id": "micro_exp_autoclave_params",
-    "question": "What are the standard operating parameters and biological control for an Autoclave (moist heat)? {{c1::121°C for 15 min under 15 psi}}; control = {{c2::Bacillus stearothermophilus}}.",
+    "question": "<ul class=\"micro-bullets\"><li>What are the standard operating parameters and biological control for an Autoclave (moist heat)? {{c1::121°C for 15 min under 15 psi}}</li><li>control = {{c2::Bacillus stearothermophilus}}.</li></ul>",
     "answer": "<b>Same control:</b> H2O2 / Plasma sterilization.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5728,7 +5863,7 @@
   },
   {
     "id": "micro_exp_hot_air_oven_params",
-    "question": "What are the standard operating parameters and biological control for a Hot Air Oven (dry heat)? {{c1::160°C for 2 hours}}; control = {{c2::Bacillus subtilis / Bacillus atrophaeus}}.",
+    "question": "<ul class=\"micro-bullets\"><li>What are the standard operating parameters and biological control for a Hot Air Oven (dry heat)? {{c1::160°C for 2 hours}}</li><li>control = {{c2::Bacillus subtilis / Bacillus atrophaeus}}.</li></ul>",
     "answer": "<b>Used for:</b> Glassware, sharps, oily & powdery materials (liquid paraffin, glove powder).",
     "explanation": "",
     "clinical_pearl": "",
@@ -5904,8 +6039,8 @@
   },
   {
     "id": "micro_exp_opv_vs_fipv",
-    "question": "Compare Polio vaccines: {{c1::OPV}} (Live, Sabin, birth/6,10,14w/16-24m; complications {{c2::VDPV Type 2 & VAPP Type 3}}) vs {{c3::fIPV}} (Killed, Salk, 6w, 14w, 9m).",
-    "answer": "<b>Iceberg phenomenon:</b> 99% asymptomatic, 1% meningitis, 0.1% AFP.",
+    "question": "<b>Compare Polio vaccines:</b><ul class=\"micro-bullets\"><li>{{c1::OPV}} (Live, Sabin): birth/6,10,14w/16-24m; risk {{c2::VDPV Type 2 &amp; VAPP Type 3}}</li><li>{{c3::fIPV}} (Killed, Salk): 6w, 14w, 9m</li></ul>",
+    "answer": "<b>Iceberg phenomenon:</b> 99% asymptomatic, 1% meningitis, 0.1% AFP.<br><table class=\"word-table\"><thead><tr><th>Feature</th><th>OPV (Sabin)</th><th>fIPV (Salk)</th></tr></thead><tbody><tr><td>Type</td><td>Live attenuated oral</td><td>Killed / Inactivated intradermal</td></tr><tr><td>Schedule</td><td>Birth, 6w, 10w, 14w, 16–24m</td><td>6w, 14w, 9m</td></tr><tr><td>Complications / Note</td><td>VDPV Type 2 &amp; VAPP Type 3</td><td>Safe in immunocompromised (no shedding)</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -5949,7 +6084,7 @@
   },
   {
     "id": "micro_exp_hiv_pep_prep",
-    "question": "HIV treatment regimens: Lifelong ART = {{c1::TLD (Tenofovir + Lamivudine + Dolutegravir)}}; Post-exposure prophylaxis = {{c2::TLD for 28 days}}; PrEP = {{c3::TE (Tenofovir + Emtricitabine) for 20 days}}.",
+    "question": "<b>HIV treatment regimens:</b><ul class=\"micro-bullets\"><li>Lifelong ART = {{c1::TLD (Tenofovir + Lamivudine + Dolutegravir)}}</li><li>Post-exposure prophylaxis = {{c2::TLD for 28 days}}</li><li>PrEP = {{c3::TE (Tenofovir + Emtricitabine) for 20 days}}.</li></ul>",
     "answer": "<b>TLD:</b> Preferred 1st-line NACO regimen.",
     "explanation": "",
     "clinical_pearl": "",
@@ -5993,7 +6128,7 @@
   },
   {
     "id": "micro_exp_hiv_cd4_100_50",
-    "question": "HIV opportunistic infections: CD4 < 100 = {{c1::Toxoplasmosis & Histoplasmosis}}; CD4 < 50 = {{c2::MAC (M. avium-intracellulare), Cryptococcosis, and CMV infection}}.",
+    "question": "<b>HIV opportunistic infections:</b><ul class=\"micro-bullets\"><li>CD4 < 100 = {{c1::Toxoplasmosis & Histoplasmosis}}</li><li>CD4 < 50 = {{c2::MAC (M. avium-intracellulare), Cryptococcosis, and CMV infection}}.</li></ul>",
     "answer": "<b>CMV:</b> Retinitis ('pizza pie' fundus), colitis.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6037,7 +6172,7 @@
   },
   {
     "id": "micro_exp_leishmania_species",
-    "question": "Match <i>Leishmania</i> presentations: {{c1::L. tropica}} = Cutaneous (Oriental sore / Delhi boil); {{c2::L. braziliensis}} = Mucocutaneous (Espundia); {{c3::L. donovani}} = Visceral (Kala-azar → PKDL nodules on face).",
+    "question": "<ul class=\"micro-bullets\"><li>Match <i>Leishmania</i> presentations: {{c1::L. tropica}} = Cutaneous (Oriental sore / Delhi boil)</li><li>{{c2::L. braziliensis}} = Mucocutaneous (Espundia)</li><li>{{c3::L. donovani}} = Visceral (Kala-azar → PKDL nodules on face).</li></ul>",
     "answer": "<b>Endemic in India:</b> Bihar.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6051,7 +6186,7 @@
   },
   {
     "id": "micro_exp_malaria_complications",
-    "question": "Match malaria complications: {{c1::Cerebral malaria}} (seizures), {{c2::Blackwater fever}} (black urine), {{c3::Algid malaria}} (hypotension), {{c4::ATN}} (<i>P. falciparum</i>), {{c5::Nephrotic syndrome}} (<i>P. malariae</i>).",
+    "question": "<b>Match malaria complications:</b><ul class=\"micro-bullets\"><li>{{c1::Cerebral malaria}} (seizures)</li><li>{{c2::Blackwater fever}} (black urine)</li><li>{{c3::Algid malaria}} (hypotension)</li><li>{{c4::ATN}} (<i>P. falciparum</i>)</li><li>{{c5::Nephrotic syndrome}} (<i>P. malariae</i>).</li></ul>",
     "answer": "<b>M/c overall:</b> <i>P. falciparum</i> > <i>P. vivax</i>.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6154,7 +6289,7 @@
   },
   {
     "id": "micro_exp_h_pylori_rx",
-    "question": "<i>H. pylori</i> regimens (2 weeks): Triple therapy = {{c1::Clarithromycin + Metronidazole/Amoxicillin + Omeprazole}}; Quadruple therapy = {{c2::Tetracycline + Metronidazole + Omeprazole + Bismuth sulphate}}.",
+    "question": "<ul class=\"micro-bullets\"><li><i>H. pylori</i> regimens (2 weeks): Triple therapy = {{c1::Clarithromycin + Metronidazole/Amoxicillin + Omeprazole}}</li><li>Quadruple therapy = {{c2::Tetracycline + Metronidazole + Omeprazole + Bismuth sulphate}}.</li></ul>",
     "answer": "<b>Dx:</b> Gram -ve comma, corkscrew motility, Urease +ve, Skirrow's media.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6183,7 +6318,7 @@
   },
   {
     "id": "micro_exp_postformed_ge_toxins",
-    "question": "Post-formed toxin GE (>6h): {{c1::Vibrio cholerae}} (seafood, rice-watery), {{c2::EHEC O157:H7}} (milk/veg, Verocytotoxin → dysentery & HUS), {{c3::Shigella}} (egg/veg, Shiga toxin → dysentery & HUS).",
+    "question": "<b>Post-formed toxin GE (>6h):</b><ul class=\"micro-bullets\"><li>{{c1::Vibrio cholerae}} (seafood, rice-watery)</li><li>{{c2::EHEC O157:H7}} (milk/veg, Verocytotoxin → dysentery & HUS)</li><li>{{c3::Shigella}} (egg/veg, Shiga toxin → dysentery & HUS).</li></ul>",
     "answer": "<b>HUS triad:</b> Microangiopathic hemolytic anemia, thrombocytopenia, AKI.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6257,8 +6392,8 @@
   },
   {
     "id": "micro_exp_lepra_reactions_rx",
-    "question": "Compare Lepra reactions: {{c1::Type 1}} (Type 4 HSR, inflammation of existing lesions) vs {{c2::Type 2 / ENL}} (Type 3 HSR, painful red nodules). Management of BOTH: {{c3::Continue MDT + Start steroids}}.",
-    "answer": "<b>Never stop anti-lepromatous therapy.</b>",
+    "question": "<b>Compare Lepra reactions (Management of BOTH: {{c3::Continue MDT + Start steroids}}):</b><ul class=\"micro-bullets\"><li>{{c1::Type 1}}: Type 4 HSR, inflammation of existing lesions</li><li>{{c2::Type 2 / ENL}}: Type 3 HSR, painful red nodules</li></ul>",
+    "answer": "<b>Never stop anti-lepromatous therapy.</b><br><table class=\"word-table\"><thead><tr><th>Feature</th><th>Type 1 Lepra Reaction</th><th>Type 2 (ENL)</th></tr></thead><tbody><tr><td>HSR Mechanism</td><td>Type 4 (Cell-mediated)</td><td>Type 3 (Immune complex)</td></tr><tr><td>Presentation</td><td>Inflammation of existing skin lesions</td><td>Tender erythematous nodules + systemic fever</td></tr><tr><td>Management</td><td>Continue MDT + Steroids</td><td>Continue MDT + Steroids (+ Thalidomide/Clofazimine)</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -6272,7 +6407,7 @@
   },
   {
     "id": "micro_exp_cjd_prion_dx",
-    "question": "Creutzfeldt-Jakob Disease (PrPC → PrPSc amyloid plaques → spongiform encephalopathy): {{c1::MRI}} shows {{c2::cortical ribboning}}; {{c3::EEG}} shows {{c4::triphasic high-voltage discharges}}; confirmatory = {{c5::CSF ELISA for PrPSc}}.",
+    "question": "<ul class=\"micro-bullets\"><li>Creutzfeldt-Jakob Disease (PrPC → PrPSc amyloid plaques → spongiform encephalopathy): {{c1::MRI}} shows {{c2::cortical ribboning}}</li><li>{{c3::EEG}} shows {{c4::triphasic high-voltage discharges}}</li><li>confirmatory = {{c5::CSF ELISA for PrPSc}}.</li></ul>",
     "answer": "<b>Clinical:</b> Rapidly progressive dementia + myoclonus.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6373,7 +6508,7 @@
   },
   {
     "id": "micro_exp_hacek_misc",
-    "question": "Miscellaneous Gram-negative bacilli: {{c1::HACEK group}} (culture-negative endocarditis), {{c2::Acinetobacter}} (VAP), and {{c3::Gardnerella vaginalis}} (bacterial vaginosis Clue cells).",
+    "question": "<b>Miscellaneous Gram-negative bacilli:</b><ul class=\"micro-bullets\"><li>{{c1::HACEK group}} (culture-negative endocarditis)</li><li>{{c2::Acinetobacter}} (VAP)</li><li>{{c3::Gardnerella vaginalis}} (bacterial vaginosis Clue cells).</li></ul>",
     "answer": "<b><i>Gardnerella</i>:</b> Gram-variable pleomorphic coccobacilli.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6387,8 +6522,8 @@
   },
   {
     "id": "micro_exp_hsv1_vs_hsv2",
-    "question": "Compare {{c1::HSV-1 (HHV-1)}} (upper body vesicles, sporadic temporal lobe encephalitis) vs {{c2::HSV-2 (HHV-2)}} (lower body vesicles, genital ulcers, neonatal Mollaret's meningitis) vs {{c3::VZV (HHV-3)}} (entire body, chickenpox/shingles).",
-    "answer": "<b>Tzanck smear:</b> Multinucleated giant cells.",
+    "question": "<b>Compare Herpesviruses:</b><ul class=\"micro-bullets\"><li>{{c1::HSV-1 (HHV-1)}} — upper body vesicles, sporadic temporal lobe encephalitis</li><li>{{c2::HSV-2 (HHV-2)}} — lower body vesicles, genital ulcers, Mollaret’s meningitis</li><li>{{c3::VZV (HHV-3)}} — entire body, chickenpox / shingles</li></ul>",
+    "answer": "<b>Tzanck smear:</b> Multinucleated giant cells.<br><table class=\"word-table\"><thead><tr><th>Virus</th><th>Distribution &amp; Vesicles</th><th>Classic CNS / Clinical Association</th></tr></thead><tbody><tr><td>HSV-1 (HHV-1)</td><td>Upper body (oral/labial)</td><td>Sporadic temporal lobe encephalitis</td></tr><tr><td>HSV-2 (HHV-2)</td><td>Lower body (genital ulcers)</td><td>Neonatal HSV, Mollaret’s meningitis</td></tr><tr><td>VZV (HHV-3)</td><td>Entire body (dew-drop on rose petal)</td><td>Chickenpox &amp; Shingles (Herpes zoster)</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -6401,7 +6536,7 @@
   },
   {
     "id": "micro_exp_hhv_4_5_8",
-    "question": "Match HHV diseases: {{c1::HHV-4 (EBV)}} = IMN, Burkitt's & Hodgkin's lymphoma, nasopharyngeal/gastric Ca; {{c2::HHV-5 (CMV)}} = IMN, post-transplant <3 mo; {{c3::HHV-8}} = Kaposi's sarcoma (M/C cancer in HIV).",
+    "question": "<b>Match HHV diseases:</b><ul class=\"micro-bullets\"><li>{{c1::HHV-4 (EBV)}} = IMN, Burkitt's & Hodgkin's lymphoma, nasopharyngeal/gastric Ca</li><li>{{c2::HHV-5 (CMV)}} = IMN, post-transplant <3 mo</li><li>{{c3::HHV-8}} = Kaposi's sarcoma (M/C cancer in HIV).</li></ul>",
     "answer": "<b>EBV & CMV Dx:</b> ELISA (exception among HHVs, which use PCR).",
     "explanation": "",
     "clinical_pearl": "",
@@ -6416,7 +6551,7 @@
   },
   {
     "id": "micro_exp_pox_severity",
-    "question": "Compare Poxviruses: {{c1::Smallpox}} (severe septic shock, live vaccine), {{c2::Monkeypox}} (moderate), {{c3::Vaccinia}} (mild), {{c4::Molluscum contagiosum}} (mild, ALL papules umbilicated, NO vaccine).",
+    "question": "<b>Compare Poxviruses:</b><ul class=\"micro-bullets\"><li>{{c1::Smallpox}} (severe septic shock, live vaccine)</li><li>{{c2::Monkeypox}} (moderate)</li><li>{{c3::Vaccinia}} (mild)</li><li>{{c4::Molluscum contagiosum}} (mild, ALL papules umbilicated, NO vaccine).</li></ul>",
     "answer": "<b>Shape:</b> Box/brick-shaped.",
     "explanation": "",
     "clinical_pearl": "",
@@ -6460,8 +6595,8 @@
   },
   {
     "id": "micro_exp_fasciola_hepatica",
-    "question": "Identify the liver fluke egg shown (operculated, in stool): {{c1::Fasciola hepatica}} (hosts: man, snail, aquatic plants; causes hepatitis & cholangitis; Rx {{c2::Triclabendazole}}).",
-    "answer": "<b><i>Opisthorchis / Clonorchis</i>:</b> Cause cholangiocarcinoma.<div class=\"card-img-wrapper\"><br><img src=\"micro_p58_1.jpg\"></div>",
+    "question": "<ul class=\"micro-bullets\"><li>Identify the liver fluke egg shown (operculated, in stool): {{c1::Fasciola hepatica}} (hosts: man, snail, aquatic plants; Rx {{c2::Triclabendazole}}).</li></ul>",
+    "answer": "<b><i>Opisthorchis / Clonorchis</i>:</b> Cause cholangiocarcinoma.<br><b>Note:</b> causes hepatitis & cholangitis<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p58_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -6534,8 +6669,8 @@
   },
   {
     "id": "micro_exp_eumycetoma_vs_actino",
-    "question": "Compare Madura foot: {{c1::Eumycetoma (Madurella mycetomatis)}} has {{c2::black granules}} (fungal, Rx Itraconazole), whereas {{c3::Actinomycetoma (Nocardia/Actinomadura)}} has {{c4::whitish-yellow granules}} (bacterial, Rx Welsh regimen).",
-    "answer": "<b>Lumpy jaw:</b> <i>Actinomyces</i> (dark-yellow sulphur granules).<div class=\"card-img-wrapper\"><br><img src=\"micro_p67_1.jpg\"></div>",
+    "question": "<b>Madura Foot (Eumycetoma vs Actinomycetoma):</b><ul class=\"micro-bullets\"><li>{{c1::Eumycetoma (<i>Madurella mycetomatis</i>)}} — {{c2::black granules}} (fungal, Rx Itraconazole)</li><li>{{c3::Actinomycetoma (<i>Nocardia / Actinomadura</i>)}} — {{c4::white/yellow granules}} (bacterial, Rx Welsh regimen)</li></ul>",
+    "answer": "<b>Lumpy jaw:</b> <i>Actinomyces</i> (dark-yellow sulphur granules).<br><table class=\"word-table\"><thead><tr><th>Feature</th><th>Eumycetoma (Fungal)</th><th>Actinomycetoma (Bacterial)</th></tr></thead><tbody><tr><td>M/C Cause</td><td><i>Madurella mycetomatis</i></td><td><i>Nocardia</i> (World) / <i>Actinomadura</i> (India)</td></tr><tr><td>Granules</td><td>Black granules</td><td>White / yellow / red granules</td></tr><tr><td>Treatment</td><td>Itraconazole + Excision</td><td>Welsh regimen (Amikacin + Cotrimoxazole)</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p67_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -6714,7 +6849,7 @@
   {
     "id": "micro_exp_trypanosoma_pbs",
     "question": "Identify the PBS showing {{c1::spindle-shaped trypomastigotes with folded undulating flagella}}: {{c2::Trypanosoma}} (<i>T. cruzi</i> = Chagas; <i>T. brucei</i> = Sleeping sickness).",
-    "answer": "<b>Vectors:</b> Reduviid bug (Chagas); Tse-tse fly (Sleeping sickness).<div class=\"card-img-wrapper\"><br><img src=\"micro_p41_1.jpg\"></div>",
+    "answer": "<b>Vectors:</b> Reduviid bug (Chagas); Tse-tse fly (Sleeping sickness).<br><b>Note:</b> <i>T. brucei</i> = Sleeping sickness).<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p41_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -6920,7 +7055,7 @@
   },
   {
     "id": "micro_exp_dermatophyte_wood_hair",
-    "question": "Dermatophyte investigations: Wood's lamp = {{c1::apple-green fluorescence}}; Hair perforation test +ve = {{c2::Trichophyton mentagrophytes}}; M/C skin/nail species = {{c3::T. rubrum (red pigment on SDA)}}.",
+    "question": "<b>Dermatophyte investigations:</b><ul class=\"micro-bullets\"><li>Wood's lamp = {{c1::apple-green fluorescence}}</li><li>Hair perforation test +ve = {{c2::Trichophyton mentagrophytes}}</li><li>M/C skin/nail species = {{c3::T. rubrum (red pigment on SDA)}}.</li></ul>",
     "answer": "<b>M/C Tinea capitis overall:</b> <i>Microsporum canis</i>.",
     "explanation": "",
     "clinical_pearl": "",
@@ -7022,7 +7157,7 @@
   },
   {
     "id": "micro_exp_stool_vs_other_parasites",
-    "question": "Diagnostic samples in Helminthology: Adult worm from ruptured blister = {{c1::Dracunculus medinensis}}; Larvae in PBS/muscle biopsy = {{c2::Filaria / Trichinella}}; Larvae in stool = {{c3::Strongyloides}}.",
+    "question": "<b>Diagnostic samples in Helminthology:</b><ul class=\"micro-bullets\"><li>Adult worm from ruptured blister = {{c1::Dracunculus medinensis}}</li><li>Larvae in PBS/muscle biopsy = {{c2::Filaria / Trichinella}}</li><li>Larvae in stool = {{c3::Strongyloides}}.</li></ul>",
     "answer": "<b>Oviparous helminths:</b> Diagnosed by eggs in stool.",
     "explanation": "",
     "clinical_pearl": "",
@@ -7065,7 +7200,7 @@
   },
   {
     "id": "micro_exp_cpe_measles_adeno_hsv_entero",
-    "question": "Match viral Cytopathic Effects (CPE): Measles = {{c1::Syncytium}}; Adenovirus = {{c2::Granular clumping / bunch of grapes}}; HSV = {{c3::Ballooning}}; Enterovirus = {{c4::Crenation}}.",
+    "question": "<b>Match viral Cytopathic Effects (CPE):</b><ul class=\"micro-bullets\"><li>Measles = {{c1::Syncytium}}</li><li>Adenovirus = {{c2::Granular clumping / bunch of grapes}}</li><li>HSV = {{c3::Ballooning}}</li><li>Enterovirus = {{c4::Crenation}}.</li></ul>",
     "answer": "<b>Live cells required</b> for all viral cultures.",
     "explanation": "",
     "clinical_pearl": "",
@@ -7108,7 +7243,7 @@
   },
   {
     "id": "micro_exp_enveloped_rna_2",
-    "question": "Enveloped RNA viruses (Part 2): Arena ({{c1::Lassa}}), Bunya ({{c2::Hanta, CCHF}}), Orthomyxo ({{c3::Influenza}}), Paramyxo ({{c4::Parainfluenza, Measles, Nipah, Mumps}}), Pneumo ({{c5::RSV, hMPV}}).",
+    "question": "<b>Enveloped RNA viruses (Part 2):</b><ul class=\"micro-bullets\"><li>Arena ({{c1::Lassa}})</li><li>Bunya ({{c2::Hanta, CCHF}})</li><li>Orthomyxo ({{c3::Influenza}})</li><li>Paramyxo ({{c4::Parainfluenza, Measles, Nipah, Mumps}})</li><li>Pneumo ({{c5::RSV, hMPV}}).</li></ul>",
     "answer": "<b>Plus:</b> Rhabdo (Rabies), Filo (Ebola, Marburg), Delta (HDV), Corona.",
     "explanation": "",
     "clinical_pearl": "",
@@ -7167,7 +7302,7 @@
   },
   {
     "id": "micro_exp_widal_sat_mat",
-    "question": "Match agglutination tests: {{c1::Widal}} = <i>Salmonella</i>; {{c2::SAT (Standard Agglutination Test)}} = <i>Brucella</i>; {{c3::MAT (Microscopic Agglutination Test)}} = <i>Leptospira</i>.",
+    "question": "<b>Match agglutination tests:</b><ul class=\"micro-bullets\"><li>{{c1::Widal}} = <i>Salmonella</i></li><li>{{c2::SAT (Standard Agglutination Test)}} = <i>Brucella</i></li><li>{{c3::MAT (Microscopic Agglutination Test)}} = <i>Leptospira</i>.</li></ul>",
     "answer": "<b>Type:</b> All detect antibodies.",
     "explanation": "",
     "clinical_pearl": "",
@@ -7255,7 +7390,7 @@
   },
   {
     "id": "micro_exp_beta_d_glucan_vs_gm",
-    "question": "Compare invasive fungal serum markers: {{c1::β-D-Glucan}} is positive in <i>Candida, Aspergillus, Pneumocystis</i>, whereas {{c2::Galactomannan}} is specific for {{c3::Aspergillus}}.",
+    "question": "<b>Compare invasive fungal serum markers:</b><ul class=\"micro-bullets\"><li>{{c1::β-D-Glucan}} is positive in <i>Candida</li><li>Aspergillus</li><li>Pneumocystis</i></li><li>whereas {{c2::Galactomannan}} is specific for {{c3::Aspergillus}}.</li></ul>",
     "answer": "<b>Negative in:</b> Mucorales & <i>Cryptococcus</i>.",
     "explanation": "",
     "clinical_pearl": "",
@@ -7299,7 +7434,7 @@
   },
   {
     "id": "micro_exp_chagas_vs_sleeping",
-    "question": "Compare Trypanosomiasis: {{c1::Chagas (T. cruzi)}} → Reduviid bug, mega-esophagus/heart/colon, Romana's sign, Rx Benznidazole; {{c2::Sleeping sickness (T. brucei)}} → Tse-tse fly, Winterbottom sign, Rx Suramin.",
+    "question": "<b>Compare Trypanosomiasis:</b><ul class=\"micro-bullets\"><li>{{c1::Chagas (T. cruzi)}} → Reduviid bug, mega-esophagus/heart/colon, Romana's sign, Rx Benznidazole</li><li>{{c2::Sleeping sickness (T. brucei)}} → Tse-tse fly, Winterbottom sign, Rx Suramin.</li></ul>",
     "answer": "<b>Winterbottom sign:</b> Posterior triangle cervical lymphadenopathy.",
     "explanation": "",
     "clinical_pearl": "",
@@ -7960,7 +8095,7 @@
   },
   {
     "id": "micro_top_conjugation_f_hfr",
-    "question": "In bacterial conjugation: {{c1::F+ × F-}} transfers the F plasmid making the recipient F+; {{c2::Hfr × F-}} transfers chromosomal DNA (high-frequency recombination) while the recipient usually stays {{c3::F-}}.",
+    "question": "<b>In bacterial conjugation:</b><ul class=\"micro-bullets\"><li>{{c1::F+ × F-}} transfers the F plasmid making the recipient F+</li><li>{{c2::Hfr × F-}} transfers chromosomal DNA (high-frequency recombination) while the recipient usually stays {{c3::F-}}.</li></ul>",
     "answer": "<b>R-factor transfer:</b> M/C mechanism of multidrug resistance in Enterobacteriaceae.<div class=\"card-img-wrapper\"><br><img src=\"micro2_gene_transfer.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -7989,7 +8124,7 @@
   },
   {
     "id": "micro_top_gram_stain_steps",
-    "question": "Gram stain reagents in order: (1) Primary = {{c1::Crystal violet}}, (2) Mordant = {{c2::Gram's iodine}}, (3) Decolorizer = {{c3::Acetone / Alcohol}}, (4) Counterstain = {{c4::Safranin / Carbol fuchsin}}.",
+    "question": "<b>Gram stain reagents in order:</b><ul class=\"micro-bullets\"><li>(1) Primary = {{c1::Crystal violet}}</li><li>(2) Mordant = {{c2::Gram's iodine}}</li><li>(3) Decolorizer = {{c3::Acetone / Alcohol}}</li><li>(4) Counterstain = {{c4::Safranin / Carbol fuchsin}}.</li></ul>",
     "answer": "<b>GPB:</b> Purple/violet; <b>GNB:</b> Pink/red.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8003,7 +8138,7 @@
   },
   {
     "id": "micro_top_zn_stain_acid_conc",
-    "question": "Modified Ziehl-Neelsen H2SO4 decolorizer concentrations: <i>M. tuberculosis</i> = {{c1::20%}}; <i>M. leprae</i> = {{c2::5%}}; <i>Nocardia</i> = {{c3::1%}}; <i>Cryptosporidium/Cyclospora</i> = {{c4::0.5–1%}}.",
+    "question": "<b>Modified Ziehl-Neelsen H2SO4 decolorizer concentrations:</b><ul class=\"micro-bullets\"><li><i>M. tuberculosis</i> = {{c1::20%}}</li><li><i>M. leprae</i> = {{c2::5%}}</li><li><i>Nocardia</i> = {{c3::1%}}</li><li><i>Cryptosporidium/Cyclospora</i> = {{c4::0.5–1%}}.</li></ul>",
     "answer": "<b>Mnemonic:</b> TB 20 → Leprae 5 → Nocardia 1.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8018,8 +8153,8 @@
   },
   {
     "id": "micro_top_tyndallization_vs_inspissation",
-    "question": "Compare fractional sterilization: {{c1::Tyndallization}} (100°C steam × 20 min for 3 consecutive days; for sugar/gelatin media) vs {{c2::Inspissation}} (80–85°C × 30 min for 3 days; for {{c3::LJ & Loeffler's serum slope}}).",
-    "answer": "<b>Note:</b> Neither uses 121°C autoclave pressure.",
+    "question": "<b>Compare fractional sterilization:</b><ul class=\"micro-bullets\"><li>{{c1::Tyndallization}}: 100°C steam × 20 min × 3 days (sugar/gelatin)</li><li>{{c2::Inspissation}}: 80–85°C × 30 min × 3 days ({{c3::LJ &amp; Loeffler’s serum slope}})</li></ul>",
+    "answer": "<b>Note:</b> Neither uses 121°C autoclave pressure.<br><table class=\"word-table\"><thead><tr><th>Method</th><th>Temp &amp; Schedule</th><th>Used For Media</th></tr></thead><tbody><tr><td>Tyndallization</td><td>100°C steam × 20 min × 3 consecutive days</td><td>Sugar &amp; gelatin media</td></tr><tr><td>Inspissation</td><td>80–85°C × 30 min × 3 consecutive days</td><td>Egg/serum media (LJ slope &amp; Loeffler’s serum)</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -8032,7 +8167,7 @@
   },
   {
     "id": "micro_top_vdrl_rpr_vs_tpha",
-    "question": "Syphilis serology: Non-treponemal screening & treatment-monitoring tests = {{c1::VDRL / RPR}} (becomes negative after Rx); Specific confirmatory treponemal tests = {{c2::TPHA / FTA-ABS}} (remain lifelong +ve).",
+    "question": "<b>Syphilis serology:</b><ul class=\"micro-bullets\"><li>Non-treponemal screening & treatment-monitoring tests = {{c1::VDRL / RPR}} (becomes negative after Rx)</li><li>Specific confirmatory treponemal tests = {{c2::TPHA / FTA-ABS}} (remain lifelong +ve).</li></ul>",
     "answer": "<b>Biological false-positive VDRL:</b> SLE, pregnancy, leprosy, malaria.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8047,7 +8182,7 @@
   },
   {
     "id": "micro_top_chlamydia_serotypes",
-    "question": "Match <i>Chlamydia trachomatis</i> serotypes: {{c1::A, B, Ba, C}} = Trachoma (blindness); {{c2::D–K}} = Non-gonococcal urethritis / inclusion conjunctivitis; {{c3::L1, L2, L3}} = {{c4::LGV (Lymphogranuloma venereum)}}.",
+    "question": "<ul class=\"micro-bullets\"><li>Match <i>Chlamydia trachomatis</i> serotypes: {{c1::A, B, Ba, C}} = Trachoma (blindness)</li><li>{{c2::D–K}} = Non-gonococcal urethritis / inclusion conjunctivitis</li><li>{{c3::L1, L2, L3}} = {{c4::LGV (Lymphogranuloma venereum)}}.</li></ul>",
     "answer": "<b>Diagnostic stain:</b> Halberstaedter-Prowazek inclusion bodies.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8062,8 +8197,8 @@
   },
   {
     "id": "micro_top_ecoli_pathotypes",
-    "question": "Match <i>E. coli</i> diarrheal pathotypes: {{c1::ETEC}} (LT/ST toxins, traveller's watery diarrhoea), {{c2::EPEC}} (effacement, infants), {{c3::EIEC}} (dysentery, Sereny +ve), {{c4::EHEC O157:H7}} (Shiga-like toxin, HUS, sorbitol-MacConkey pale), {{c5::EAEC}} (stacked-brick adherence).",
-    "answer": "<b>EHEC:</b> Does NOT ferment sorbitol.",
+    "question": "<b><i>E. coli</i> Diarrheal Pathotypes:</b><ul class=\"micro-bullets\"><li>{{c1::ETEC}} — LT/ST toxins, traveller’s watery diarrhoea</li><li>{{c2::EPEC}} — attaching &amp; effacing in infants</li><li>{{c3::EHEC (O157:H7)}} — Shiga-like toxin → hemorrhagic colitis &amp; HUS</li><li>{{c4::EIEC}} — dysentery | {{c5::EAEC}} — stacked-brick persistent diarrhoea</li></ul>",
+    "answer": "<b>EHEC:</b> Does NOT ferment sorbitol.<br><table class=\"word-table\"><thead><tr><th><i>E. coli</i> Pathotype</th><th>Mechanism / Virulence</th><th>Clinical Picture</th></tr></thead><tbody><tr><td>ETEC</td><td>Heat-labile (↑ cAMP) &amp; Heat-stable (↑ cGMP)</td><td>Traveller’s watery diarrhoea</td></tr><tr><td>EPEC</td><td>Attaching &amp; effacing (loss of microvilli)</td><td>Infantile watery diarrhoea</td></tr><tr><td>EHEC (O157:H7)</td><td>Shiga-like verocytotoxin; Sorbitol MacConkey −ve</td><td>Bloody diarrhoea + HUS</td></tr><tr><td>EIEC / EAEC</td><td>Invasion (dysentery) / Aggregative (stacked brick)</td><td>Bloody dysentery / Persistent diarrhoea</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -8077,7 +8212,7 @@
   },
   {
     "id": "micro_top_shigella_species",
-    "question": "Match <i>Shigella</i> species (non-motile, non-lactose fermenting, mannite fermentation): Group A = {{c1::S. dysenteriae}} (M/C severe, Shiga toxin, HUS); Group B = {{c2::S. flexneri}}; Group C = {{c3::S. boydii}}; Group D = {{c4::S. sonnei}} (late lactose fermenter).",
+    "question": "<ul class=\"micro-bullets\"><li>Match <i>Shigella</i> species (non-motile, non-lactose fermenting, mannite fermentation): Group A = {{c1::S. dysenteriae}} (M/C severe, Shiga toxin, HUS)</li><li>Group B = {{c2::S. flexneri}}</li><li>Group C = {{c3::S. boydii}}</li><li>Group D = {{c4::S. sonnei}} (late lactose fermenter).</li></ul>",
     "answer": "<b>Infective dose:</b> Very low (10–100 bacilli).",
     "explanation": "",
     "clinical_pearl": "",
@@ -8092,7 +8227,7 @@
   },
   {
     "id": "micro_top_salmonella_typhi_culture",
-    "question": "Typhoid fever culture timeline (BASU): Week 1 = {{c1::Blood culture}}; Week 2 = {{c2::Antibodies (Widal)}}; Week 3 = {{c3::Stool culture}}; Week 4 = {{c4::Urine culture}}.",
+    "question": "<b>Typhoid fever culture timeline (BASU):</b><ul class=\"micro-bullets\"><li>Week 1 = {{c1::Blood culture}}</li><li>Week 2 = {{c2::Antibodies (Widal)}}</li><li>Week 3 = {{c3::Stool culture}}</li><li>Week 4 = {{c4::Urine culture}}.</li></ul>",
     "answer": "<b>Bone marrow culture:</b> Remains positive even after antibiotics.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8107,7 +8242,7 @@
   },
   {
     "id": "micro_top_vibrio_classical_vs_eltor",
-    "question": "Compare <i>Vibrio cholerae</i> biotypes: {{c1::El Tor}} (causes current 7th pandemic) is {{c2::Polymyxin B (50U) resistant}}, VP +ve, Chick RBC agglutination +ve; {{c3::Classical}} is Polymyxin B sensitive, VP -ve.",
+    "question": "<ul class=\"micro-bullets\"><li>Compare <i>Vibrio cholerae</i> biotypes: {{c1::El Tor}} (causes current 7th pandemic) is {{c2::Polymyxin B (50U) resistant}}, VP +ve, Chick RBC agglutination +ve</li><li>{{c3::Classical}} is Polymyxin B sensitive, VP -ve.</li></ul>",
     "answer": "<b>Motility:</b> Darting / shooting-star motility.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8182,7 +8317,7 @@
   },
   {
     "id": "micro_top_staph_toxins",
-    "question": "Match <i>Staphylococcus aureus</i> toxins: {{c1::Exfoliatin (ET-A/B)}} → Scalded skin syndrome (SSSS); {{c2::TSST-1}} → Toxic shock syndrome; {{c3::Enterotoxin}} → Food poisoning (<6 hrs); {{c4::Panton-Valentine Leukocidin (PVL)}} → Necrotizing pneumonia / MRSA.",
+    "question": "<ul class=\"micro-bullets\"><li>Match <i>Staphylococcus aureus</i> toxins: {{c1::Exfoliatin (ET-A/B)}} → Scalded skin syndrome (SSSS)</li><li>{{c2::TSST-1}} → Toxic shock syndrome</li><li>{{c3::Enterotoxin}} → Food poisoning (<6 hrs)</li><li>{{c4::Panton-Valentine Leukocidin (PVL)}} → Necrotizing pneumonia / MRSA.</li></ul>",
     "answer": "<b>Protein A:</b> Binds Fc region of IgG (coagglutination).",
     "explanation": "",
     "clinical_pearl": "",
@@ -8197,7 +8332,7 @@
   },
   {
     "id": "micro_top_strep_aso_streptolysin",
-    "question": "Compare Streptolysins of <i>S. pyogenes</i>: {{c1::Streptolysin O}} is oxygen-labile and {{c2::antigenic (ASO titre)}} (used to diagnose ARF); {{c3::Streptolysin S}} is oxygen-stable and non-antigenic.",
+    "question": "<ul class=\"micro-bullets\"><li>Compare Streptolysins of <i>S. pyogenes</i>: {{c1::Streptolysin O}} is oxygen-labile and {{c2::antigenic (ASO titre)}} (used to diagnose ARF)</li><li>{{c3::Streptolysin S}} is oxygen-stable and non-antigenic.</li></ul>",
     "answer": "<b>PYR test:</b> Positive in <i>S. pyogenes</i> and <i>Enterococcus</i>.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8255,7 +8390,7 @@
   },
   {
     "id": "micro_top_ntm_runyon_groups",
-    "question": "Runyon classification of Non-Tuberculous Mycobacteria: Group I Photochromogens ({{c1::M. marinum, M. kansasii}}), Group II Scotochromogens ({{c2::M. scrofulaceum}}), Group III Non-photochromogens ({{c3::MAC}}), Group IV Rapid growers ({{c4::M. fortuitum, M. chelonae, M. abscessus}}).",
+    "question": "<b>Runyon classification of Non-Tuberculous Mycobacteria:</b><ul class=\"micro-bullets\"><li>Group I Photochromogens ({{c1::M. marinum, M. kansasii}})</li><li>Group II Scotochromogens ({{c2::M. scrofulaceum}})</li><li>Group III Non-photochromogens ({{c3::MAC}})</li><li>Group IV Rapid growers ({{c4::M. fortuitum, M. chelonae, M. abscessus}}).</li></ul>",
     "answer": "<b><i>M. marinum</i>:</b> Fish tank granuloma.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8270,7 +8405,7 @@
   {
     "id": "micro_top_leprosy_dapsone_armadillo",
     "question": "<i>Mycobacterium leprae</i> cannot be grown in vitro; it is grown in {{c1::mouse footpad}} or {{c2::nine-banded armadillo}} and shows {{c3::cigar-bundle / globi}} appearance inside Virchow's lepra cells.",
-    "answer": "<b>Lepromin test:</b> Prognostic (NOT diagnostic); positive in tuberculoid leprosy.<div class=\"card-img-wrapper\"><br><img src=\"micro_p63_1.jpg\"></div>",
+    "answer": "<b>Lepromin test:</b> Prognostic (NOT diagnostic); positive in tuberculoid leprosy.<br><b>Note:</b> <i>Mycobacterium leprae</i> cannot be grown in vitro<br><div class=\"card-img-wrapper\"><br><img src=\"micro_p63_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -8313,7 +8448,7 @@
   },
   {
     "id": "micro_top_rickettsia_vectors_summary",
-    "question": "Match Rickettsial diseases: {{c1::Epidemic typhus}} (<i>R. prowazekii</i>, Louse, Brill-Zinsser); {{c2::Endemic typhus}} (<i>R. typhi</i>, Flea); {{c3::Scrub typhus}} (<i>Orientia tsutsugamushi</i>, Mite/chigger, eschar); {{c4::RMSF}} (<i>R. rickettsii</i>, Hard tick).",
+    "question": "<b>Match Rickettsial diseases:</b><ul class=\"micro-bullets\"><li>{{c1::Epidemic typhus}} (<i>R. prowazekii</i>, Louse, Brill-Zinsser)</li><li>{{c2::Endemic typhus}} (<i>R. typhi</i>, Flea)</li><li>{{c3::Scrub typhus}} (<i>Orientia tsutsugamushi</i>, Mite/chigger, eschar)</li><li>{{c4::RMSF}} (<i>R. rickettsii</i>, Hard tick).</li></ul>",
     "answer": "<b>DOC:</b> Doxycycline.<div class=\"card-img-wrapper\"><br><img src=\"micro_p70_5.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -8432,8 +8567,8 @@
   },
   {
     "id": "micro_top_influenza_shift_vs_drift",
-    "question": "Compare Influenza variations: {{c1::Antigenic shift}} (major sudden change via genetic reassortment → {{c2::Pandemics}}, Influenza A only) vs {{c3::Antigenic drift}} (minor gradual point mutations → {{c4::Epidemics}}, Influenza A & B).",
-    "answer": "<b>8 ssRNA segments.</b><div class=\"card-img-wrapper\"><br><img src=\"micro_p49_8.jpg\"></div>",
+    "question": "<b>Compare Influenza antigenic variations:</b><ul class=\"micro-bullets\"><li>{{c1::Antigenic shift}} — major sudden genetic reassortment (Influenza A) → {{c2::Pandemics}}</li><li>{{c3::Antigenic drift}} — minor gradual point mutations (A &amp; B) → {{c4::Epidemics}}</li></ul>",
+    "answer": "<b>8 ssRNA segments.</b><br><table class=\"word-table\"><thead><tr><th>Variation</th><th>Mechanism &amp; Virus</th><th>Epidemiology</th></tr></thead><tbody><tr><td>Antigenic Shift</td><td>Major sudden change via genetic reassortment (Influenza A only)</td><td>Causes Pandemics</td></tr><tr><td>Antigenic Drift</td><td>Minor gradual point mutations (Influenza A &amp; B)</td><td>Causes Epidemics</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p49_8.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -8551,7 +8686,7 @@
   },
   {
     "id": "micro_top_taenia_neurocysticercosis",
-    "question": "Human cysticercosis / Neurocysticercosis is acquired by ingesting {{c1::eggs of Taenia solium}} (NOT undercooked pork, which causes intestinal taeniasis); CT shows {{c2::starry-sky / scolex cysts}}.",
+    "question": "<ul class=\"micro-bullets\"><li>Human cysticercosis / Neurocysticercosis is acquired by ingesting {{c1::eggs of Taenia solium}} (NOT undercooked pork, which causes intestinal taeniasis)</li><li>CT shows {{c2::starry-sky / scolex cysts}}.</li></ul>",
     "answer": "<b>Rx:</b> Albendazole + Corticosteroids (to prevent cerebral edema).<div class=\"card-img-wrapper\"><br><img src=\"micro_p56_1.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -8566,7 +8701,7 @@
   },
   {
     "id": "micro_top_echinococcus_casoni_waterlily",
-    "question": "Hydatid cyst (<i>Echinococcus granulosus</i>): Definitive host = {{c1::Dog}}; Accidental dead-end host = {{c2::Man}}; Imaging shows {{c3::Water-lily sign}} (detached endocyst) / Cartwheel appearance.",
+    "question": "<ul class=\"micro-bullets\"><li>Hydatid cyst (<i>Echinococcus granulosus</i>): Definitive host = {{c1::Dog}}</li><li>Accidental dead-end host = {{c2::Man}}</li><li>Imaging shows {{c3::Water-lily sign}} (detached endocyst) / Cartwheel appearance.</li></ul>",
     "answer": "<b>Never aspirate blindly</b> without albendazole cover (anaphylactic shock risk).",
     "explanation": "",
     "clinical_pearl": "",
@@ -8611,7 +8746,7 @@
   },
   {
     "id": "micro_top_enterobius_nih_swab",
-    "question": "<i>Enterobius vermicularis</i> (Pinworm) lays {{c1::planoconvex (D-shaped)}} eggs on perianal skin at night; diagnosed by {{c2::NIH swab / cellophane tape test}} (NOT routine stool exam).",
+    "question": "<ul class=\"micro-bullets\"><li><i>Enterobius vermicularis</i> (Pinworm) lays {{c1::planoconvex (D-shaped)}} eggs on perianal skin at night</li><li>diagnosed by {{c2::NIH swab / cellophane tape test}} (NOT routine stool exam).</li></ul>",
     "answer": "<b>Rx:</b> Albendazole / Mebendazole (treat whole family).<div class=\"card-img-wrapper\"><br><img src=\"micro_p57_4.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -8626,8 +8761,8 @@
   },
   {
     "id": "micro_top_aspergillus_abpa_aspergilloma",
-    "question": "<i>Aspergillus</i> clinical spectrum: {{c1::ABPA}} (asthma + central bronchiectasis + ↑IgE, Type 1 & 3 HSR), {{c2::Aspergilloma}} (fungus ball in old TB cavity with {{c3::Monod's air-crescent sign}}), and {{c4::Invasive aspergillosis}} in neutropenia.",
-    "answer": "<b>DOC for invasive:</b> Voriconazole.<div class=\"card-img-wrapper\"><br><img src=\"micro_p51_3.jpg\"></div>",
+    "question": "<b><i>Aspergillus</i> Clinical Spectrum:</b><ul class=\"micro-bullets\"><li>{{c1::ABPA}} — asthma + central bronchiectasis + ↑ IgE (Type 1 &amp; 3 HSR)</li><li>{{c2::Aspergilloma}} — fungus ball in old TB cavity (Air-crescent / Monad’s sign)</li><li>{{c3::Invasive aspergillosis}} — neutropenia, Halo sign (Rx Voriconazole)</li></ul>",
+    "answer": "<b>DOC for invasive:</b> Voriconazole.<br><table class=\"word-table\"><thead><tr><th>Entity</th><th>Pathogenesis &amp; Host</th><th>Key Radiology / Finding</th></tr></thead><tbody><tr><td>ABPA</td><td>Type 1 &amp; 3 HSR in Asthma / Cystic Fibrosis</td><td>Central bronchiectasis, ↑↑ IgE, eosinophilia</td></tr><tr><td>Aspergilloma</td><td>Fungal colonization of pre-existing TB cavity</td><td>Monad’s / Air-crescent sign (mobile fungus ball)</td></tr><tr><td>Invasive Aspergillosis</td><td>Angioinvasion in severe neutropenia</td><td>Halo sign; Galactomannan +ve; Rx Voriconazole</td></tr></tbody></table><br><div class=\"card-img-wrapper\"><br><img src=\"micro_p51_3.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -8656,7 +8791,7 @@
   },
   {
     "id": "micro_top_cryptococcus_india_ink_csf",
-    "question": "In HIV patients with meningitis, {{c1::Cryptococcus neoformans}} shows a clear halo on {{c2::India ink / Nigrosin}} stain, capsular Ag by {{c3::Latex agglutination}}, and brown colonies on {{c4::Bird seed agar}}.",
+    "question": "In HIV patients with meningitis, {{c1::Cryptococcus neoformans}} shows a clear halo on {{c2::India ink / Nigrosin}} stain; capsular Ag by {{c3::Latex agglutination}}; brown colonies on {{c4::Bird seed agar}}.",
     "answer": "<b>Rx:</b> Liposomal Amp-B + Flucytosine → Fluconazole consolidation.<div class=\"card-img-wrapper\"><br><img src=\"micro_p50_10.jpg\"></div>",
     "explanation": "",
     "clinical_pearl": "",
@@ -8686,7 +8821,7 @@
   },
   {
     "id": "micro_top_t_cell_th1_th2_cytokines",
-    "question": "Cytokine polarization: {{c1::IL-12}} drives naive CD4 T-cells to {{c2::Th1 (IFN-γ → macrophage activation / CMI)}}; {{c3::IL-4}} drives {{c4::Th2 (IL-4, IL-5 → B-cell Ab & eosinophils / Humoral)}}.",
+    "question": "<b>Cytokine polarization:</b><ul class=\"micro-bullets\"><li>{{c1::IL-12}} drives naive CD4 T-cells to {{c2::Th1 (IFN-γ → macrophage activation / CMI)}}</li><li>{{c3::IL-4}} drives {{c4::Th2 (IL-4, IL-5 → B-cell Ab & eosinophils / Humoral)}}.</li></ul>",
     "answer": "<b>Treg cytokines:</b> IL-10 & TGF-β.",
     "explanation": "",
     "clinical_pearl": "",
@@ -8700,8 +8835,8 @@
   },
   {
     "id": "micro_top_mhc1_vs_mhc2",
-    "question": "Compare MHC classes: {{c1::MHC Class I}} (all nucleated cells + platelets; binds {{c2::CD8}}; presents endogenous/viral peptides); {{c3::MHC Class II}} (APCs: dendritic, macrophage, B-cell; binds {{c4::CD4}}; presents exogenous peptides).",
-    "answer": "<b>Gene locus:</b> Short arm of Chromosome 6 (6p).",
+    "question": "<b>Compare MHC classes:</b><ul class=\"micro-bullets\"><li>{{c1::MHC Class I}} (all nucleated cells + platelets</li><li>binds {{c2::CD8}}</li><li>{{c3::MHC Class II}} (APCs: dendritic, macrophage, B-cell</li><li>binds {{c4::CD4}}</li></ul>",
+    "answer": "<b>Gene locus:</b> Short arm of Chromosome 6 (6p).<br><b>Note:</b> presents endogenous/viral peptides); presents exogenous peptides).",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -8727,8 +8862,8 @@
   },
   {
     "id": "micro_top_transplant_hyperacute_gvhd",
-    "question": "Hyperacute graft rejection (minutes–hours) is due to {{c1::pre-formed recipient antibodies (Type 2 HSR)}} causing fibrinoid necrosis. GVHD occurs when {{c2::donor T-cells in bone marrow/thymus graft}} attack host skin, liver, and gut.",
-    "answer": "<b>Chronic rejection:</b> Obliterative arteritis / fibrosis.",
+    "question": "<b>Transplant Rejection &amp; GVHD:</b><ul class=\"micro-bullets\"><li>Hyperacute (min–hrs): {{c1::pre-formed recipient Ab (Type 2 HSR)}} → fibrinoid necrosis</li><li>Acute / Chronic: {{c2::T-cell mediated (Type 4 HSR)}}</li><li>GVHD: {{c3::donor T-lymphocytes}} attacking host skin, gut &amp; liver</li></ul>",
+    "answer": "<b>Chronic rejection:</b> Obliterative arteritis / fibrosis.<br><table class=\"word-table\"><thead><tr><th>Rejection / Reaction</th><th>Timing &amp; Mechanism</th><th>Histology / Clues</th></tr></thead><tbody><tr><td>Hyperacute</td><td>Minutes–hours; pre-formed recipient Ab (Type 2 HSR)</td><td>Fibrinoid necrosis &amp; thrombosis</td></tr><tr><td>Acute</td><td>Weeks–months; T-cell (Type 4) or Ab (Type 2)</td><td>Endothelialitis, lymphocytic infiltrate</td></tr><tr><td>Chronic</td><td>Months–years; Type 4 + vascular fibrosis</td><td>Obliterative endarteritis, fibrosis</td></tr><tr><td>GVHD</td><td>Donor T-cells attack host (Type 4 HSR)</td><td>Maculopapular rash, diarrhoea, ↑ bilirubin</td></tr></tbody></table>",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
@@ -8756,7 +8891,7 @@
   },
   {
     "id": "micro_top_selective_media_summary",
-    "question": "High-yield selective media: <i>C. diphtheriae</i> = {{c1::Potassium tellurite BA}}; <i>Neisseria</i> = {{c2::Thayer-Martin}}; <i>Vibrio</i> = {{c3::TCBS}}; <i>M. tb</i> = {{c4::LJ medium}}; <i>Bordetella</i> = {{c5::Bordet-Gengou}}; <i>Salmonella</i> = {{c6::Wilson-Blair}}.",
+    "question": "<b>High-yield selective media:</b><ul class=\"micro-bullets\"><li><i>C. diphtheriae</i> = {{c1::Potassium tellurite BA}}</li><li><i>Neisseria</i> = {{c2::Thayer-Martin}}</li><li><i>Vibrio</i> = {{c3::TCBS}}</li><li><i>M. tb</i> = {{c4::LJ medium}}</li><li><i>Bordetella</i> = {{c5::Bordet-Gengou}}</li><li><i>Salmonella</i> = {{c6::Wilson-Blair}}.</li></ul>",
     "answer": "<b><i>Pseudomonas</i>:</b> Cetrimide agar.",
     "explanation": "",
     "clinical_pearl": "",

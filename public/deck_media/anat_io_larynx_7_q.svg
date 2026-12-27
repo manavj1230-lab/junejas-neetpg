@@ -383,7 +383,7 @@
 		<text transform="matrix(1 0 0 1 248 403.9)">thyroid cartilage</text>
 		<text transform="matrix(1 0 0 1 248 498.9)">median cricothyroid</text>
 		<text transform="matrix(1 0 0 1 248 530.1)">ligament</text>
-		<text transform="matrix(1 0 0 1 248 568.8)" fill="#dc2626" font-weight="900">[ ??? ]</text>
+		<text transform="matrix(1 0 0 1 248 568.8)" fill="#9333ea" stroke="#000000" stroke-width="1.5" paint-order="stroke" font-weight="900">?</text>
 		<text transform="matrix(1 0 0 1 248 723.7)">cricoid cartilage</text>
 		<text transform="matrix(1 0 0 1 248 783.6)">trachea</text>
 	</g>

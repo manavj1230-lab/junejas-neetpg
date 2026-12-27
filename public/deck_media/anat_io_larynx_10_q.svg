@@ -388,7 +388,7 @@
 		<text transform="matrix(1 0 0 1 248 783.6)">trachea</text>
 	</g>
 	<g id="text_right">
-		<text transform="matrix(1 0 0 1 865  41.3)" fill="#dc2626" font-weight="900">[ ??? ]</text>
+		<text transform="matrix(1 0 0 1 865  41.3)" fill="#9333ea" stroke="#000000" stroke-width="1.5" paint-order="stroke" font-weight="900">?</text>
 		<text transform="matrix(1 0 0 1 865 201.1)">lateral thyrohyoid </text>
 		<text transform="matrix(1 0 0 1 865 232.4)">ligament</text>
 		<text transform="matrix(1 0 0 1 865 281.1)">superior cornu </text>

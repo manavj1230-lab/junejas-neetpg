@@ -1,0 +1,26 @@
+# RootPrep — NEET PG & INI-CET Flashcards
+
+> RootPrep (https://rootprep.space) is a medical active-recall and spaced-repetition (Anki FSRS) flashcard platform built for Indian MBBS students preparing for NEET PG, INI-CET, and university professional exams.
+
+## Core Features
+- **FSRS Spaced Repetition:** Official Free Spaced Repetition Scheduler (FSRS) for optimal long-term retention without cramming fatigue.
+- **Active Recall Formats:** Single-blank cloze deletions, visual anatomy image occlusion decks, comparison tables (Pharmacology & Microbiology), and PYQ clinical pearls.
+- **Offline-Ready PWA:** Fast mobile-first study interface works smoothly on Android, iOS, and desktop browsers.
+
+## Active Subjects Covered
+- **1st Prof:** Anatomy, Physiology, Biochemistry
+- **2nd Prof:** Pharmacology, Microbiology
+- **3rd Prof Part 1:** Forensic Medicine
+- **Final Prof:** Orthopedics (X-ray fractures + clinical orthopedics), Dermatology
+
+## Pricing & Free Trial
+- **7-Day Free Trial:** Full access to all decks for 7 days upon sign-in (no automatic charge).
+- **Plans:** ₹99/month, ₹799/year, or ₹1,499 lifetime access via UPI.
+
+## Key URLs
+- Home / Study App: https://rootprep.space/
+- Contact & Support: https://rootprep.space/contact
+- Privacy Policy: https://rootprep.space/privacy
+- Terms & Conditions: https://rootprep.space/terms
+- Refund Policy: https://rootprep.space/refund
+- XML Sitemap: https://rootprep.space/sitemap.xml

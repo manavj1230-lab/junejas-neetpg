@@ -1,5 +1,12 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Mail, Clock, MapPin } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Contact Us',
+  description: 'Contact RootPrep support for NEET PG flashcards, UTR payment verification, and account assistance.',
+  alternates: { canonical: '/contact' },
+};
 
 export default function ContactPage() {
   return (

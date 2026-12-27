@@ -3,6 +3,6 @@
   <rect x="332" y="11" width="140" height="24" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="52" y="144" width="83" height="23" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="580" y="174" width="208" height="24" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
-  <rect x="7" y="339" width="183" height="23" rx="5" fill="#f59e0b" stroke="#dc2626" stroke-width="2.5" />
-  <text x="99" y="356" text-anchor="middle" fill="#7f1d1d" font-family="system-ui, sans-serif" font-size="14" font-weight="900">[ ? ]</text>
+  <rect x="7" y="339" width="183" height="23" rx="5" fill="#9333ea" stroke="#3b0764" stroke-width="2" />
+  <text x="98" y="357" text-anchor="middle" fill="#ffffff" stroke="#000000" stroke-width="2.5" paint-order="stroke" font-family="system-ui, sans-serif" font-size="20" font-weight="900">?</text>
 </svg>

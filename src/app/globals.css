@@ -148,3 +148,59 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Simple, classic Microsoft Word-style comparison tables (Microbiology / Answer Back) */
+.word-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: left;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+.word-table th {
+  background-color: rgba(56, 189, 248, 0.16);
+  color: #e0f2fe;
+  font-weight: 700;
+  padding: 6px 8px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  vertical-align: top;
+}
+
+.word-table td {
+  padding: 6px 8px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  color: #e2e8f0;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  vertical-align: top;
+}
+
+.word-table td:first-child {
+  font-weight: 700;
+  background-color: rgba(148, 163, 184, 0.08);
+  color: #f8fafc;
+}
+
+.word-table tbody tr:nth-child(even) {
+  background-color: rgba(15, 23, 42, 0.35);
+}
+
+/* Clean bulleted lists for Microbiology multi-organism / classification cards */
+.micro-bullets {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin-top: 0.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.micro-bullets li {
+  margin-bottom: 0.28rem;
+  line-height: 1.45;
+}

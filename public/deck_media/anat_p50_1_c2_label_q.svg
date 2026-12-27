@@ -4,8 +4,8 @@
   <rect x="166" y="9" width="248" height="24" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="106" y="30" width="91" height="21" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="341" y="146" width="54" height="42" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
-  <rect x="6" y="205" width="246" height="25" rx="5" fill="#f59e0b" stroke="#dc2626" stroke-width="2.5" />
-  <text x="129" y="223" text-anchor="middle" fill="#7f1d1d" font-family="system-ui, sans-serif" font-size="16" font-weight="900">[ ? ]</text>
+  <rect x="6" y="205" width="246" height="25" rx="5" fill="#9333ea" stroke="#3b0764" stroke-width="2" />
+  <text x="129" y="224" text-anchor="middle" fill="#ffffff" stroke="#000000" stroke-width="2.5" paint-order="stroke" font-family="system-ui, sans-serif" font-size="22" font-weight="900">?</text>
   <rect x="105" y="225" width="158" height="21" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="169" y="359" width="243" height="23" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
 </svg>

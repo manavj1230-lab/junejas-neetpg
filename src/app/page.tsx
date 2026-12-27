@@ -416,8 +416,18 @@ export default function Home() {
         return spaced;
       };
 
-      // Anki order: Learn cards first, then Due reviews, then New cards (siblings spaced apart)
-      queue.push(...learnItems, ...spaceSiblings(dueItems), ...spaceSiblings(newItems));
+      // Shuffle accumulated Due/Review cards per active deck/subdeck scope so reviews never repeat in fixed order
+      const shuffleItems = (items: StudyItem[]): StudyItem[] => {
+        const arr = [...items];
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+      };
+
+      // Anki order: Learn cards first, then randomized Due reviews, then New cards (siblings spaced apart)
+      queue.push(...learnItems, ...spaceSiblings(shuffleItems(dueItems)), ...spaceSiblings(newItems));
     };
 
     if (studyFilterDeckId === 'deck-starred') {
@@ -895,6 +905,21 @@ export default function Home() {
               ← Replay Onboarding Carousel
             </button>
           </div>
+          {/* Crawlable SEO & GEO Overview for Google Search & AI Answer Engines */}
+          <section
+            aria-label="About RootPrep NEET PG Flashcards"
+            className="mt-6 rounded-2xl bg-white/80 dark:bg-[#181e28]/80 border border-slate-200/80 dark:border-[#2a3241] p-4 text-xs text-slate-600 dark:text-slate-300 space-y-2"
+          >
+            <h1 className="text-sm font-bold text-[#111827] dark:text-[#eef2f6]">
+              RootPrep — FSRS Spaced Repetition for NEET PG &amp; INI-CET
+            </h1>
+            <p className="leading-relaxed">
+              High-yield Anki FSRS flashcards across Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Forensic Medicine, Orthopedics, and Dermatology — with image occlusion diagrams, clinical pearls, and comparison tables.
+            </p>
+            <p className="text-[11px] text-slate-500 dark:text-slate-400">
+              Includes a 7-day full free trial (₹99/mo, ₹799/yr, or ₹1,499 lifetime).
+            </p>
+          </section>
           <LegalFooter />
         </div>
       </main>
@@ -933,25 +958,35 @@ export default function Home() {
           showInstallButton={!isStandaloneMode}
         />
 
-        {/* 3-Day Free Trial Notice Banner (if active & not subscribed) */}
+        {/* 7-Day Free Trial Notice Banner (if active & not subscribed) */}
         {!profile?.is_subscribed && (
-          <div className={`mx-4 mt-3 px-3.5 py-2.5 rounded-2xl flex items-center justify-between text-xs border transition-colors ${
+          <div className={`mx-4 mt-3 px-3.5 py-2.5 rounded-2xl flex items-center justify-between gap-2 text-xs border transition-colors ${
             isTrialActive 
               ? 'bg-emerald-50 dark:bg-emerald-500/15 border-emerald-200/80 dark:border-emerald-500/30 text-emerald-800 dark:text-emerald-300' 
               : 'bg-amber-50 dark:bg-amber-500/15 border-amber-200/80 dark:border-amber-500/30 text-amber-800 dark:text-amber-300'
           }`}>
-            <div className="flex items-center gap-2">
-              <Sparkles className={`w-3.5 h-3.5 ${isTrialActive ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'}`} />
-              <span className="font-medium">
-                {isTrialActive 
-                  ? `Free Trial Active: ${daysRemaining} day${daysRemaining === 1 ? '' : 's'} left (100% Unlocked)`
-                  : 'Free Trial Expired (Study queue locked)'
-                }
-              </span>
+            <div className="flex items-center gap-2.5 min-w-0">
+              <img
+                src="/mascots/bear-1-excited.png"
+                alt="RootPrep Bear Mascot"
+                className="w-6 h-6 object-contain shrink-0"
+              />
+              <div className="min-w-0 leading-snug">
+                <p className="font-semibold truncate">
+                  {isTrialActive
+                    ? `7-Day Free Trial: ${daysRemaining}d left (100% Unlocked)`
+                    : '7-Day Free Trial Expired (Study queue locked)'}
+                </p>
+                {isTrialActive && (
+                  <p className="text-[10px] opacity-85 truncate">
+                    7 days are enough to make a daily recall habit!
+                  </p>
+                )}
+              </div>
             </div>
             <button
               onClick={() => setShowUpgradeModal(true)}
-              className="font-bold underline text-[11px] hover:opacity-80"
+              className="font-bold underline text-[11px] hover:opacity-80 shrink-0"
             >
               {isTrialActive ? 'Upgrade' : 'Unlock Now'}
             </button>

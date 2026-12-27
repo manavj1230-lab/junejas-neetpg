@@ -47,8 +47,8 @@ export function LoginModal({ onSuccess }: LoginModalProps) {
     <div className="flex flex-col items-center justify-center p-4 min-h-[520px]">
       <Card className="w-full max-w-sm border-slate-200/80 dark:border-[#2a3241] bg-white dark:bg-[#181e28] text-[#111827] dark:text-[#eef2f6] rounded-3xl shadow-[0_8px_30px_rgba(15,23,42,0.06)] dark:shadow-none">
         <CardHeader className="text-center pb-4">
-          <div className="mx-auto w-14 h-14 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200 dark:border-[#2a3241] flex items-center justify-center mb-3 overflow-hidden">
-            <img src="/icons/anki-logo.png" alt="RootPrep" className="w-9 h-9 object-contain" />
+          <div className="mx-auto w-16 h-16 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200 dark:border-[#2a3241] flex items-center justify-center mb-3 overflow-hidden shadow-sm">
+            <img src="/mascots/bear-4-icon.png" alt="RootPrep Bear Mascot" className="w-12 h-12 object-contain" />
           </div>
           <CardTitle className="text-xl font-bold tracking-tight text-[#111827] dark:text-[#eef2f6]">
             Welcome to RootPrep
@@ -59,13 +59,17 @@ export function LoginModal({ onSuccess }: LoginModalProps) {
         </CardHeader>
 
         <CardContent className="space-y-4">
-          {/* 3-Day Free Trial Callout */}
+          {/* 7-Day Free Trial Callout */}
           <div className="rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200/80 dark:border-[#2a3241] p-3.5 flex items-start gap-3">
-            <Sparkles className="w-4 h-4 text-[#111827] dark:text-[#eef2f6] shrink-0 mt-0.5" />
+            <img
+              src="/mascots/bear-1-excited.png"
+              alt="RootPrep Bear"
+              className="w-8 h-8 object-contain shrink-0 mt-0.5"
+            />
             <div className="text-xs">
-              <span className="font-semibold text-[#111827] dark:text-[#eef2f6]">3-day full free trial</span>
+              <span className="font-semibold text-[#111827] dark:text-[#eef2f6]">7-day full free trial — enough to make a habit!</span>
               <p className="text-slate-500 dark:text-slate-400 mt-0.5 leading-relaxed">
-                Full access to all curated clinical cards for 3 days (then ₹99/mo, ₹799/yr, or ₹1,499 lifetime).
+                7 days is all it takes to lock in daily recall. Full access for 7 days (then ₹99/mo, ₹799/yr, or ₹1,499 lifetime).
               </p>
             </div>
           </div>

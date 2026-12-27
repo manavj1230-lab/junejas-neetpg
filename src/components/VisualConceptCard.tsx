@@ -3,21 +3,33 @@
 import React, { useState } from 'react';
 import { Flashcard } from '@/types/database';
 import { BookOpen, ChevronDown, ChevronUp, Sparkles } from 'lucide-react';
+import { PharmaComparisonTable } from './PharmaComparisonTable';
 
 interface VisualConceptCardProps {
-  card: Pick<Flashcard, 'mnemonic_breakdown' | 'extracted_ocr_notes'>;
+  card: Pick<
+    Flashcard,
+    | 'question'
+    | 'answer'
+    | 'clinical_pearl'
+    | 'explanation'
+    | 'mnemonic_breakdown'
+    | 'extracted_ocr_notes'
+  > & { id?: string; deck_id?: string; tags?: string[] };
 }
 
 export function VisualConceptCard({ card }: VisualConceptCardProps) {
   const [expanded, setExpanded] = useState(false);
 
+  const isPharma = card.deck_id === 'deck-pharmacology';
   const hasMnemonic = Boolean(card.mnemonic_breakdown && card.mnemonic_breakdown.items.length > 0);
-  const ocrLines = (card.extracted_ocr_notes || '')
-    .split('\n')
-    .map((l) => l.trim())
-    .filter((l) => l.length > 1);
+  const ocrLines = isPharma
+    ? []
+    : (card.extracted_ocr_notes || '')
+        .split('\n')
+        .map((l) => l.trim())
+        .filter((l) => l.length > 1);
 
-  if (!hasMnemonic && ocrLines.length === 0) {
+  if (!hasMnemonic && ocrLines.length === 0 && !isPharma) {
     return null;
   }
 
@@ -49,8 +61,11 @@ export function VisualConceptCard({ card }: VisualConceptCardProps) {
         </div>
       )}
 
-      {/* 2. Copyright-Free Extracted Clinical Notes (Mechanism / Uses / Adverse Effects) */}
-      {ocrLines.length > 0 && (
+      {/* 2. Pharmacology Comparison Tables (replaces OCR concept summary in Pharma) */}
+      {isPharma && <PharmaComparisonTable card={card} />}
+
+      {/* 2b. Copyright-Free Extracted Clinical Notes (Mechanism / Uses / Adverse Effects) */}
+      {!isPharma && ocrLines.length > 0 && (
         <div className="p-4 rounded-2xl bg-slate-900/90 border border-slate-700/70 shadow-md">
           <div className="flex items-center justify-between mb-2.5">
             <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-sky-400">

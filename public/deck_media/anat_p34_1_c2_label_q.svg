@@ -10,8 +10,8 @@
   <rect x="1041" y="904" width="69" height="33" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="1464" y="904" width="73" height="33" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="1675" y="904" width="112" height="33" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
-  <rect x="1138" y="908" width="120" height="29" rx="5" fill="#f59e0b" stroke="#dc2626" stroke-width="2.5" />
-  <text x="1198" y="928" text-anchor="middle" fill="#7f1d1d" font-family="system-ui, sans-serif" font-size="16" font-weight="900">[ ? ]</text>
+  <rect x="1138" y="908" width="120" height="29" rx="5" fill="#9333ea" stroke="#3b0764" stroke-width="2" />
+  <text x="1198" y="931" text-anchor="middle" fill="#ffffff" stroke="#000000" stroke-width="2.5" paint-order="stroke" font-family="system-ui, sans-serif" font-size="25" font-weight="900">?</text>
   <rect x="1254" y="910" width="147" height="34" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="1533" y="910" width="147" height="34" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="1316" y="1504" width="101" height="33" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />

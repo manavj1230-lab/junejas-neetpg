@@ -321,7 +321,7 @@
    
    
    
-  <text x="297.55" y="323.1" id="trsvg240" fill="#dc2626" font-weight="900">[ ??? ]</text></switch>
+  <text x="297.55" y="323.1" id="trsvg240" fill="#9333ea" stroke="#000000" stroke-width="1.5" paint-order="stroke" font-weight="900">?</text></switch>
   <switch font-size="17.5" font-weight="bold" text-anchor="end" writing-mode="lr">
    
    

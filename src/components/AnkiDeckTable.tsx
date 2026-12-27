@@ -57,8 +57,16 @@ export function AnkiDeckTable({
   studiedTodayCount,
   studiedTodaySeconds,
 }: AnkiDeckTableProps) {
-  // Track which parent subject decks are expanded (+ / -)
-  const [expandedDeckIds, setExpandedDeckIds] = useState<Record<string, boolean>>({});
+  // Track which parent subject decks are expanded (+ / -) and persist across Study exits
+  const [expandedDeckIds, setExpandedDeckIds] = useState<Record<string, boolean>>(() => {
+    if (typeof window === 'undefined') return {};
+    try {
+      const saved = localStorage.getItem('rootprep_expanded_decks');
+      return saved ? JSON.parse(saved) : {};
+    } catch {
+      return {};
+    }
+  });
 
   // Deck Options Modal State
   const [optionsModalTarget, setOptionsModalTarget] = useState<{
@@ -68,10 +76,16 @@ export function AnkiDeckTable({
 
   const toggleExpand = (e: React.MouseEvent, deckId: string) => {
     e.stopPropagation();
-    setExpandedDeckIds((prev) => ({
-      ...prev,
-      [deckId]: !prev[deckId],
-    }));
+    setExpandedDeckIds((prev) => {
+      const next = {
+        ...prev,
+        [deckId]: !prev[deckId],
+      };
+      try {
+        localStorage.setItem('rootprep_expanded_decks', JSON.stringify(next));
+      } catch {}
+      return next;
+    });
   };
 
   // Build deck rows strictly filtered by selectedDeckIds and capped by daily limits
@@ -82,6 +96,7 @@ export function AnkiDeckTable({
       'deck-anatomy',
       'deck-physiology',
       'deck-biochemistry',
+      'deck-surgery',
       'deck-orthopedics',
       'deck-dermatology',
       'deck-forensic',

@@ -5,6 +5,6 @@
   <rect x="762" y="147" width="69" height="27" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="1223" y="582" width="187" height="27" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
   <rect x="90" y="603" width="137" height="26" rx="5" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
-  <rect x="981" y="1152" width="283" height="31" rx="5" fill="#f59e0b" stroke="#dc2626" stroke-width="2.5" />
-  <text x="1123" y="1174" text-anchor="middle" fill="#7f1d1d" font-family="system-ui, sans-serif" font-size="16" font-weight="900">[ ? ]</text>
+  <rect x="981" y="1152" width="283" height="31" rx="5" fill="#9333ea" stroke="#3b0764" stroke-width="2" />
+  <text x="1122" y="1176" text-anchor="middle" fill="#ffffff" stroke="#000000" stroke-width="2.5" paint-order="stroke" font-family="system-ui, sans-serif" font-size="27" font-weight="900">?</text>
 </svg>

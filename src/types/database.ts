@@ -37,6 +37,7 @@ export interface Flashcard {
   clinical_pearl: string;
   image_path: string | null;
   is_io?: boolean;
+  tags?: string[];
   extracted_ocr_notes?: string;
   mnemonic_breakdown?: MnemonicBreakdown;
 }

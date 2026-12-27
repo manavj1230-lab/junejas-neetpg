@@ -321,14 +321,18 @@ export function SubscriptionUpgradeModal({
         {step === 'select' && (
           <>
             <DialogHeader className="text-center items-center">
-              <div className="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-amber-400 mb-3">
-                <Lock className="w-7 h-7" />
+              <div className="w-20 h-20 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-3 p-1.5">
+                <img
+                  src="/mascots/bear-2-flashcard.png"
+                  alt="RootPrep Bear Mascot"
+                  className="w-full h-full object-contain drop-shadow"
+                />
               </div>
               <Badge
                 variant="outline"
                 className="text-[11px] border-amber-500/30 text-amber-300 bg-amber-500/10 px-3 py-0.5 mb-2"
               >
-                3-Day Free Trial Ended
+                7-Day Free Trial Ended
               </Badge>
               <DialogTitle className="text-2xl font-bold tracking-tight text-white">
                 Upgrade to RootPrep Pro
