@@ -6,8 +6,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::21_Exanthematous_Fever_In_Children"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::21_Exanthematous_Fever_In_Children"
     ]
   },
   {
@@ -17,8 +17,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::22_TORCH_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::22_TORCH_Infections"
     ]
   },
   {
@@ -28,8 +28,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::22_TORCH_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::22_TORCH_Infections"
     ]
   },
   {
@@ -39,8 +39,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::22_TORCH_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::22_TORCH_Infections"
     ]
   },
   {
@@ -50,8 +50,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::22_TORCH_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::22_TORCH_Infections"
     ]
   },
   {
@@ -61,8 +61,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::22_TORCH_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::22_TORCH_Infections"
     ]
   },
   {
@@ -72,8 +72,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::22_TORCH_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::22_TORCH_Infections"
     ]
   },
   {
@@ -83,8 +83,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::22_TORCH_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::22_TORCH_Infections"
     ]
   },
   {
@@ -94,8 +94,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::23_TB_&_HIV_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::23_TB_&_HIV_Infections"
     ]
   },
   {
@@ -105,8 +105,8 @@
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
-      "AnkiHub_Subdeck::MangoMedic::Paediatrics",
-      "Mangomedic::Marrow::Pediatrics::23_TB_&_HIV_Infections"
+      "RootPrep::Paediatrics",
+      "RootPrep::Pediatrics::23_TB_&_HIV_Infections"
     ]
   },
   {
@@ -1899,7 +1899,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -1913,7 +1912,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -1927,7 +1925,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -1940,7 +1937,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -1954,7 +1950,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -1967,7 +1962,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -1981,7 +1975,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -1995,7 +1988,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -2009,7 +2001,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -2023,7 +2014,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -2038,7 +2028,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -2052,7 +2041,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -2065,7 +2053,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -2078,7 +2065,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -2092,7 +2078,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -2106,7 +2091,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -2120,7 +2104,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -2134,7 +2117,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Immunology",
       "HighYield"
@@ -2149,7 +2131,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -2163,7 +2144,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -2178,7 +2158,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Mycology",
       "HighYield"
@@ -2193,7 +2172,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Mycology",
       "HighYield"
@@ -2208,7 +2186,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Virology",
       "HighYield"
@@ -2223,7 +2200,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Virology",
       "HighYield"
@@ -2238,7 +2214,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Virology"
     ],
@@ -2252,7 +2227,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Parasitology",
       "HighYield"
@@ -2267,7 +2241,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "GeneralMicrobiology",
       "Parasitology",
       "HighYield"
@@ -2282,7 +2255,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -2296,7 +2268,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -2310,7 +2281,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -2324,7 +2294,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -2338,7 +2307,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Immunology"
     ],
     "is_io": false
@@ -2351,7 +2319,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Immunology",
       "HighYield"
     ],
@@ -2365,7 +2332,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Immunology",
       "HighYield"
     ],
@@ -2379,7 +2345,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Immunology",
       "HighYield"
     ],
@@ -2393,7 +2358,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Immunology",
       "HighYield"
     ],
@@ -2407,7 +2371,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -2422,7 +2385,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "CNS"
     ],
@@ -2436,7 +2398,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -2451,7 +2412,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "CNS",
       "HighYield"
@@ -2466,7 +2426,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "CNS",
       "HighYield"
@@ -2481,7 +2440,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "CNS",
       "HighYield"
@@ -2496,7 +2454,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -2511,7 +2468,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "CVS",
       "HighYield"
@@ -2526,7 +2482,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "CVS",
       "HighYield"
@@ -2541,7 +2496,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "CVS",
       "HighYield"
@@ -2556,7 +2510,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "CVS",
       "HighYield"
@@ -2571,7 +2524,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "CVS",
       "HighYield"
@@ -2586,7 +2538,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -2601,7 +2552,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -2616,7 +2566,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -2631,7 +2580,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -2646,7 +2594,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -2661,7 +2608,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -2676,7 +2622,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -2691,7 +2636,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -2706,7 +2650,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -2721,7 +2664,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -2736,7 +2678,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "Parasitology",
       "Respiratory",
@@ -2752,7 +2693,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -2767,7 +2707,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -2782,7 +2721,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -2797,7 +2735,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -2812,7 +2749,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -2827,7 +2763,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -2842,7 +2777,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -2857,7 +2791,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "GIT"
     ],
@@ -2871,7 +2804,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -2886,7 +2818,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -2901,7 +2832,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -2916,7 +2846,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "GIT",
       "HighYield"
@@ -2931,7 +2860,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -2946,7 +2874,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -2961,7 +2888,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -2976,7 +2902,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -2991,7 +2916,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "Parasitology",
       "GIT",
@@ -3007,7 +2931,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -3022,7 +2945,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -3037,7 +2959,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "Bacteriology",
       "Genitourinary",
@@ -3053,7 +2974,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -3068,7 +2988,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -3083,7 +3002,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -3098,7 +3016,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -3113,7 +3030,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -3128,7 +3044,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -3143,7 +3058,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -3158,7 +3072,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -3173,7 +3086,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -3188,7 +3100,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -3203,7 +3114,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -3218,7 +3128,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -3233,7 +3142,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -3248,7 +3156,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -3263,7 +3170,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Parasitology",
       "SkinMSK",
       "HighYield"
@@ -3278,7 +3184,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -3293,7 +3198,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -3308,7 +3212,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "Miscellaneous",
       "HighYield"
@@ -3323,7 +3226,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowWOR",
       "Virology",
       "Miscellaneous",
       "HighYield"
@@ -3338,7 +3240,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3352,7 +3253,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3366,7 +3266,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3379,7 +3278,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3392,7 +3290,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3406,7 +3303,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3420,7 +3316,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3433,7 +3328,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3447,7 +3341,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3461,7 +3354,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3475,7 +3367,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3488,7 +3379,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3502,7 +3392,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3515,7 +3404,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3528,7 +3416,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -3543,7 +3430,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Immunology",
       "HighYield"
@@ -3558,7 +3444,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Immunology"
     ],
@@ -3572,7 +3457,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3586,7 +3470,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3599,7 +3482,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3612,7 +3494,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3625,7 +3506,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -3639,7 +3519,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3653,7 +3532,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3666,7 +3544,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3680,7 +3557,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3693,7 +3569,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3706,7 +3581,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3719,7 +3593,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3732,7 +3605,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3745,7 +3617,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -3760,7 +3631,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3774,7 +3644,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3788,7 +3657,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology"
     ],
     "is_io": false
@@ -3801,7 +3669,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Immunology",
       "HighYield"
@@ -3816,7 +3683,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3830,7 +3696,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3844,7 +3709,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -3858,7 +3722,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -3873,7 +3736,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -3887,7 +3749,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -3901,7 +3762,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -3916,7 +3776,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Mycology",
       "HighYield"
@@ -3931,7 +3790,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Mycology",
       "HighYield"
@@ -3946,7 +3804,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Mycology"
     ],
@@ -3960,7 +3817,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Virology",
       "HighYield"
@@ -3975,7 +3831,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Virology",
       "HighYield"
@@ -3990,7 +3845,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Virology",
       "HighYield"
@@ -4005,7 +3859,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Virology",
       "HighYield"
@@ -4020,7 +3873,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Virology"
     ],
@@ -4034,7 +3886,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Virology"
     ],
@@ -4048,7 +3899,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Virology",
       "HighYield"
@@ -4063,7 +3913,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Parasitology"
     ],
@@ -4077,7 +3926,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Parasitology",
       "HighYield"
@@ -4092,7 +3940,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Parasitology"
     ],
@@ -4106,7 +3953,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Parasitology",
       "HighYield"
@@ -4121,7 +3967,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Parasitology",
       "HighYield"
@@ -4136,7 +3981,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -4149,7 +3993,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -4163,7 +4006,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -4176,7 +4018,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -4190,7 +4031,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -4204,7 +4044,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -4218,7 +4057,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -4231,7 +4069,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -4245,7 +4082,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -4259,7 +4095,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -4272,7 +4107,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -4286,7 +4120,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -4299,7 +4132,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -4313,7 +4145,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -4326,7 +4157,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -4340,7 +4170,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -4354,7 +4183,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -4368,7 +4196,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -4383,7 +4210,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -4398,7 +4224,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -4413,7 +4238,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -4428,7 +4252,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -4443,7 +4266,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -4458,7 +4280,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -4473,7 +4294,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CNS",
       "HighYield"
@@ -4488,7 +4308,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CNS",
       "HighYield"
@@ -4503,7 +4322,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CNS",
       "HighYield"
@@ -4518,7 +4336,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CNS",
       "HighYield"
@@ -4533,7 +4350,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CNS",
       "HighYield"
@@ -4548,7 +4364,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CNS",
       "HighYield"
@@ -4563,7 +4378,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CNS"
     ],
@@ -4577,7 +4391,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -4592,7 +4405,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CVS",
       "HighYield"
@@ -4607,7 +4419,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CVS",
       "HighYield"
@@ -4622,7 +4433,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CVS",
       "HighYield"
@@ -4637,7 +4447,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CVS",
       "HighYield"
@@ -4652,7 +4461,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CVS"
     ],
@@ -4666,7 +4474,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CVS",
       "HighYield"
@@ -4681,7 +4488,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -4696,7 +4502,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -4711,7 +4516,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -4726,7 +4530,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -4741,7 +4544,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS"
     ],
@@ -4755,7 +4557,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4770,7 +4571,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4785,7 +4585,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4800,7 +4599,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4815,7 +4613,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4830,7 +4627,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4845,7 +4641,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4860,7 +4655,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4875,7 +4669,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4890,7 +4683,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4905,7 +4697,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4920,7 +4711,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -4935,7 +4725,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -4950,7 +4739,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -4965,7 +4753,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -4980,7 +4767,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -4994,7 +4780,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -5009,7 +4794,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -5024,7 +4808,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Respiratory",
       "HighYield"
@@ -5039,7 +4822,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Respiratory"
     ],
@@ -5053,7 +4835,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5068,7 +4849,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5083,7 +4863,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5098,7 +4877,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5113,7 +4891,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5128,7 +4905,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5143,7 +4919,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory"
     ],
@@ -5157,7 +4932,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5172,7 +4946,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5187,7 +4960,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -5202,7 +4974,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -5217,7 +4988,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -5232,7 +5002,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5247,7 +5016,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5262,7 +5030,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5277,7 +5044,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5292,7 +5058,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5307,7 +5072,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5322,7 +5086,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5337,7 +5100,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5352,7 +5114,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5367,7 +5128,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5382,7 +5142,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -5397,7 +5156,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GIT"
     ],
@@ -5411,7 +5169,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GIT",
       "HighYield"
@@ -5426,7 +5183,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GIT",
       "HighYield"
@@ -5441,7 +5197,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -5456,7 +5211,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -5471,7 +5225,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "HighYield"
     ],
@@ -5485,7 +5238,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -5500,7 +5252,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "Genitourinary",
       "HighYield"
@@ -5515,7 +5266,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -5530,7 +5280,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -5545,7 +5294,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -5560,7 +5308,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -5575,7 +5322,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -5590,7 +5336,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -5605,7 +5350,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -5620,7 +5364,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -5635,7 +5378,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -5650,7 +5392,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -5665,7 +5406,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -5680,7 +5420,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -5695,7 +5434,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "SkinMSK",
       "HighYield"
@@ -5710,7 +5448,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -5725,7 +5462,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -5740,7 +5476,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -5755,7 +5490,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -5770,7 +5504,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Miscellaneous",
       "HighYield"
@@ -5785,7 +5518,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Miscellaneous",
       "HighYield"
@@ -5800,7 +5532,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -5814,7 +5545,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -5828,7 +5558,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -5842,7 +5571,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -5855,7 +5583,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -5869,7 +5596,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -5883,7 +5609,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -5897,7 +5622,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -5910,7 +5634,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -5924,7 +5647,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -5937,7 +5659,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -5950,7 +5671,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -5963,7 +5683,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -5977,7 +5696,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -5991,7 +5709,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -6005,7 +5722,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -6019,7 +5735,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -6032,7 +5747,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -6045,7 +5759,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CNS",
       "HighYield"
@@ -6060,7 +5773,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -6075,7 +5787,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -6090,7 +5801,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -6105,7 +5815,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS"
     ],
@@ -6119,7 +5828,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -6134,7 +5842,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -6149,7 +5856,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -6164,7 +5870,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS"
     ],
@@ -6178,7 +5883,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS"
     ],
@@ -6192,7 +5896,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS"
     ],
@@ -6206,7 +5909,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -6221,7 +5923,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -6236,7 +5937,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -6251,7 +5951,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -6266,7 +5965,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -6281,7 +5979,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -6295,7 +5992,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT"
     ],
@@ -6309,7 +6005,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -6324,7 +6019,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -6339,7 +6033,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -6354,7 +6047,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -6369,7 +6061,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary"
     ],
@@ -6383,7 +6074,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -6398,7 +6088,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -6413,7 +6102,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Miscellaneous",
       "HighYield"
@@ -6428,7 +6116,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -6443,7 +6130,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous"
     ],
@@ -6457,7 +6143,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -6471,7 +6156,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -6485,7 +6169,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -6499,7 +6182,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -6514,7 +6196,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology"
     ],
@@ -6528,7 +6209,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK"
     ],
@@ -6542,7 +6222,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -6557,7 +6236,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK"
     ],
@@ -6571,7 +6249,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GIT",
       "HighYield"
@@ -6586,7 +6263,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "Respiratory",
       "HighYield"
@@ -6601,7 +6277,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -6616,7 +6291,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT"
     ],
@@ -6630,7 +6304,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -6645,7 +6318,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "SkinMSK",
       "HighYield"
@@ -6660,7 +6332,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -6675,7 +6346,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Bacteriology",
       "SkinMSK",
@@ -6691,7 +6361,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK"
     ],
@@ -6705,7 +6374,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -6720,7 +6388,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -6735,7 +6402,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -6750,7 +6416,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -6765,7 +6430,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -6780,7 +6444,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Genitourinary"
     ],
@@ -6794,7 +6457,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GIT",
       "HighYield"
@@ -6809,7 +6471,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -6824,7 +6485,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -6839,7 +6499,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -6854,7 +6513,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -6869,7 +6527,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -6884,7 +6541,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -6899,7 +6555,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -6914,7 +6569,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -6929,7 +6583,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -6944,7 +6597,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -6959,7 +6611,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous"
     ],
@@ -6973,7 +6624,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -6988,7 +6638,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK"
     ],
@@ -7002,7 +6651,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -7017,7 +6665,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -7032,7 +6679,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK"
     ],
@@ -7046,7 +6692,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -7061,7 +6706,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -7076,7 +6720,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK"
     ],
@@ -7090,7 +6733,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS"
     ],
@@ -7104,7 +6746,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GeneralMicrobiology",
       "HighYield"
@@ -7119,7 +6760,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GeneralMicrobiology"
     ],
@@ -7133,7 +6773,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GeneralMicrobiology",
       "HighYield"
@@ -7148,7 +6787,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GeneralMicrobiology",
       "HighYield"
@@ -7163,7 +6801,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GeneralMicrobiology"
     ],
@@ -7177,7 +6814,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology",
       "HighYield"
@@ -7192,7 +6828,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology"
     ],
@@ -7206,7 +6841,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology",
       "HighYield"
@@ -7215,13 +6849,12 @@
   },
   {
     "id": "micro_exp_ag_detection_stool",
-    "question": "Which 3 enteric viruses are routinely diagnosed by {{c1::stool Antigen detection (HAR)}}? {{c2::HBV (actually HAV/HEV?), Adenovirus, and Rotavirus}} — Marrow HAR mnemonic: {{c3::HBV, Adeno, Rota}}.",
+    "question": "Which 3 enteric viruses are routinely diagnosed by {{c1::stool Antigen detection (HAR)}}? {{c2::HBV (actually HAV/HEV?), Adenovirus, and Rotavirus}} — HAR mnemonic: {{c3::HBV, Adeno, Rota}}.",
     "answer": "<b>Ab detection (HPR-JWM):</b> Hepatitis, Herpes, HIV, Hanta, Parvo, Rubella, JE, West Nile, Measles.",
     "explanation": "",
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology"
     ],
@@ -7235,7 +6868,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology"
     ],
@@ -7249,7 +6881,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology"
     ],
@@ -7263,7 +6894,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology",
       "HighYield"
@@ -7278,7 +6908,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "Bacteriology",
       "HighYield"
@@ -7293,7 +6922,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "Bacteriology",
       "HighYield"
@@ -7308,7 +6936,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "Bacteriology",
       "HighYield"
@@ -7323,7 +6950,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -7338,7 +6964,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -7353,7 +6978,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -7368,7 +6992,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK"
     ],
@@ -7382,7 +7005,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "GeneralMicrobiology"
     ],
@@ -7396,7 +7018,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "GeneralMicrobiology",
       "HighYield"
@@ -7411,7 +7032,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -7426,7 +7046,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS"
     ],
@@ -7440,7 +7059,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -7455,7 +7073,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS"
     ],
@@ -7469,7 +7086,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS"
     ],
@@ -7483,7 +7099,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS"
     ],
@@ -7497,7 +7112,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -7512,7 +7126,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT"
     ],
@@ -7526,7 +7139,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -7541,7 +7153,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT"
     ],
@@ -7555,7 +7166,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT"
     ],
@@ -7569,7 +7179,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK"
     ],
@@ -7583,7 +7192,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK"
     ],
@@ -7597,7 +7205,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK"
     ],
@@ -7611,7 +7218,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK"
     ],
@@ -7625,7 +7231,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -7640,7 +7245,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK"
     ],
@@ -7654,7 +7258,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK"
     ],
@@ -7668,7 +7271,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK"
     ],
@@ -7682,7 +7284,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK"
     ],
@@ -7696,7 +7297,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK"
     ],
@@ -7710,7 +7310,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "SkinMSK",
       "HighYield"
@@ -7725,7 +7324,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -7740,7 +7338,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory"
     ],
@@ -7754,7 +7351,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory"
     ],
@@ -7768,7 +7364,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory"
     ],
@@ -7782,7 +7377,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -7796,7 +7390,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -7810,7 +7403,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -7824,7 +7416,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -7838,7 +7429,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -7852,7 +7442,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Respiratory"
     ],
@@ -7866,7 +7455,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory"
     ],
@@ -7880,7 +7468,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -7895,7 +7482,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory"
     ],
@@ -7909,7 +7495,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory"
     ],
@@ -7923,7 +7508,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory"
     ],
@@ -7937,7 +7521,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology"
     ],
@@ -7951,7 +7534,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology"
     ],
@@ -7965,7 +7547,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology"
     ],
@@ -7979,7 +7560,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GeneralMicrobiology"
     ],
@@ -7993,7 +7573,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS"
     ],
@@ -8007,7 +7586,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS"
     ],
@@ -8021,7 +7599,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CNS"
     ],
@@ -8035,7 +7612,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT"
     ],
@@ -8049,7 +7625,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -8062,7 +7637,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -8075,7 +7649,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -8088,7 +7661,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl"
     ],
     "is_io": false
@@ -8101,7 +7673,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -8115,7 +7686,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -8130,7 +7700,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "HighYield"
     ],
@@ -8144,7 +7713,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -8159,7 +7727,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "HospitalInfectionControl",
       "HighYield"
     ],
@@ -8173,7 +7740,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -8188,7 +7754,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -8203,7 +7768,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -8218,7 +7782,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -8233,7 +7796,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -8248,7 +7810,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -8263,7 +7824,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -8278,7 +7838,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Genitourinary",
       "HighYield"
@@ -8293,7 +7852,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CNS",
       "HighYield"
@@ -8308,7 +7866,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GIT",
       "HighYield"
@@ -8323,7 +7880,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -8338,7 +7894,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "CVS",
       "HighYield"
@@ -8353,7 +7908,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "GeneralMicrobiology"
     ],
@@ -8367,7 +7921,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -8381,7 +7934,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -8396,7 +7948,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -8410,7 +7961,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "SkinMSK",
       "HighYield"
@@ -8425,7 +7975,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory",
       "HighYield"
@@ -8440,7 +7989,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Respiratory"
     ],
@@ -8454,7 +8002,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -8469,7 +8016,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -8484,7 +8030,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous"
     ],
@@ -8498,7 +8043,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -8513,7 +8057,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Bacteriology",
       "Miscellaneous",
       "HighYield"
@@ -8528,7 +8071,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "GIT",
       "HighYield"
@@ -8543,7 +8085,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CVS",
       "HighYield"
@@ -8558,7 +8099,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "CNS",
       "HighYield"
@@ -8573,7 +8113,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Respiratory",
       "HighYield"
@@ -8588,7 +8127,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Miscellaneous",
       "HighYield"
@@ -8603,7 +8141,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Miscellaneous",
       "HighYield"
@@ -8618,7 +8155,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "Miscellaneous"
     ],
@@ -8632,7 +8168,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Virology",
       "SkinMSK",
       "HighYield"
@@ -8647,7 +8182,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -8662,7 +8196,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "CVS",
       "HighYield"
@@ -8677,7 +8210,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -8692,7 +8224,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -8707,7 +8238,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -8722,7 +8252,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -8737,7 +8266,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -8752,7 +8280,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Parasitology",
       "GIT",
       "HighYield"
@@ -8767,7 +8294,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -8782,7 +8308,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "Respiratory",
       "HighYield"
@@ -8797,7 +8322,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "CNS",
       "HighYield"
@@ -8812,7 +8336,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Mycology",
       "GeneralMicrobiology",
       "HighYield"
@@ -8827,7 +8350,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -8841,7 +8363,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -8855,7 +8376,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology"
     ],
     "is_io": false
@@ -8868,7 +8388,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "Immunology",
       "HighYield"
     ],
@@ -8882,7 +8401,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"
@@ -8897,7 +8415,6 @@
     "clinical_pearl": "",
     "tags": [
       "Microbiology",
-      "MarrowPrepLadder",
       "GeneralMicrobiology",
       "Bacteriology",
       "HighYield"

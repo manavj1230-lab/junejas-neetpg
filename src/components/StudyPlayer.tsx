@@ -59,7 +59,7 @@ interface StudyPlayerProps {
   onToggleStar?: (cardId: string) => void;
 }
 
-const ZOOM_STEPS = [90, 100, 115, 130, 150];
+const ZOOM_STEPS = [85, 100, 115, 130, 150, 175];
 
 export function StudyPlayer({
   queue,
@@ -512,21 +512,22 @@ export function StudyPlayer({
         </div>
 
         <div className="flex items-center gap-1">
-          {/* Compact Card Content Zoom Controls (- | 100% | +) */}
+          {/* Clear Text Size Controls (A− | 100% | A+) */}
           <div className="inline-flex items-center bg-slate-950/70 border border-slate-800 rounded-lg px-1 h-7 mr-1">
             <button
               type="button"
               onClick={() => stepZoom(-1)}
               disabled={cardZoom <= ZOOM_STEPS[0]}
-              title="Decrease card size (Ctrl -)"
-              className="px-1.5 text-xs font-bold text-slate-400 hover:text-white disabled:opacity-30"
+              title="Decrease text size (Ctrl -)"
+              aria-label="Decrease text size"
+              className="px-1.5 text-[11px] font-bold text-slate-300 hover:text-white disabled:opacity-30"
             >
-              −
+              A−
             </button>
             <button
               type="button"
               onClick={() => updateCardZoom(100)}
-              title="Reset card zoom to 100% (Ctrl 0)"
+              title="Reset text size to 100% (Ctrl 0)"
               className="px-1 text-[10px] font-mono font-semibold text-sky-400 hover:text-sky-300"
             >
               {cardZoom}%
@@ -535,10 +536,11 @@ export function StudyPlayer({
               type="button"
               onClick={() => stepZoom(1)}
               disabled={cardZoom >= ZOOM_STEPS[ZOOM_STEPS.length - 1]}
-              title="Increase card size (Ctrl +)"
-              className="px-1.5 text-xs font-bold text-slate-400 hover:text-white disabled:opacity-30"
+              title="Increase text size (Ctrl +)"
+              aria-label="Increase text size"
+              className="px-1.5 text-xs font-extrabold text-slate-200 hover:text-white disabled:opacity-30"
             >
-              +
+              A+
             </button>
           </div>
 
@@ -602,7 +604,7 @@ export function StudyPlayer({
         }}
         onMouseUp={captureCardSelection}
         onTouchEnd={captureCardSelection}
-        className={`flex-1 p-4 pb-36 flex flex-col justify-start overflow-y-auto ${
+        className={`flex-1 p-4 pb-48 flex flex-col justify-start overflow-y-auto ${
           !isAnswerRevealed ? 'cursor-pointer active:opacity-95' : ''
         }`}
       >
@@ -772,6 +774,40 @@ export function StudyPlayer({
                   <StickyNote className="w-3.5 h-3.5" />
                   <span>{currentCustom.note ? 'Edit My Note' : '+ Add Text Note'}</span>
                 </button>
+
+                <div
+                  onClick={(e) => e.stopPropagation()}
+                  className="inline-flex items-center bg-slate-800/80 border border-slate-700 rounded-lg overflow-hidden ml-auto"
+                >
+                  <button
+                    type="button"
+                    onClick={() => stepZoom(-1)}
+                    disabled={cardZoom <= ZOOM_STEPS[0]}
+                    title="Smaller text"
+                    aria-label="Smaller text"
+                    className="px-2 py-1 text-[11px] font-bold text-slate-300 hover:text-white hover:bg-slate-700/70 disabled:opacity-30"
+                  >
+                    A−
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => updateCardZoom(100)}
+                    title="Reset text size"
+                    className="px-1.5 py-1 text-[10px] font-mono font-semibold text-sky-400 hover:text-sky-300 border-x border-slate-700"
+                  >
+                    {cardZoom}%
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => stepZoom(1)}
+                    disabled={cardZoom >= ZOOM_STEPS[ZOOM_STEPS.length - 1]}
+                    title="Larger text"
+                    aria-label="Larger text"
+                    className="px-2 py-1 text-xs font-extrabold text-slate-200 hover:text-white hover:bg-slate-700/70 disabled:opacity-30"
+                  >
+                    A+
+                  </button>
+                </div>
               </div>
 
               {showHighlightBar && (
@@ -893,52 +929,52 @@ export function StudyPlayer({
       </div>
 
       {/* Pure Anki Bottom Bar */}
-      <div className="fixed bottom-0 left-0 right-0 max-w-md mx-auto px-3 pt-3 pb-12 bg-slate-950/95 backdrop-blur-lg border-t border-slate-800/90 z-30">
+      <div className="fixed bottom-0 left-0 right-0 max-w-md mx-auto px-3 pt-3.5 pb-[calc(env(safe-area-inset-bottom,0px)+4.5rem)] bg-slate-950/95 backdrop-blur-lg border-t border-slate-800/90 z-30">
         {!isAnswerRevealed ? (
           /* 1. Before Flip: Minimalist Anki "Show Answer" Bar */
           <button
             onClick={() => setIsAnswerRevealed(true)}
-            className="w-full h-12 bg-[#262626] hover:bg-[#303030] active:scale-[0.99] border border-[#3e3e3e] text-slate-100 font-bold text-sm rounded-xl shadow-md transition-all flex items-center justify-center tracking-wide"
+            className="w-full h-14 bg-[#262626] hover:bg-[#303030] active:scale-[0.99] border border-[#3e3e3e] text-slate-100 font-bold text-base rounded-xl shadow-md transition-all flex items-center justify-center tracking-wide"
           >
             Show Answer
           </button>
         ) : (
           /* 2. After Flip: 4 Classic Anki Rating Buttons with ts-fsrs Intervals */
-          <div className="grid grid-cols-4 gap-2">
+          <div className="grid grid-cols-4 gap-2.5">
             {/* 1. Again */}
             <button
               onClick={() => handleRate(Rating.Again)}
-              className="py-2.5 px-1 rounded-xl bg-[#262626] hover:bg-[#303030] border border-rose-500/40 text-rose-300 flex flex-col items-center justify-center transition-all active:scale-95 group shadow-sm"
+              className="min-h-[68px] py-3.5 px-1.5 rounded-xl bg-[#262626] hover:bg-[#303030] border border-rose-500/40 text-rose-300 flex flex-col items-center justify-center transition-all active:scale-95 group shadow-sm"
             >
-              <span className="text-[10px] font-mono text-rose-400 font-semibold mb-0.5">{intervals.again}</span>
-              <span className="text-xs font-bold text-rose-200 group-hover:text-white">Again</span>
+              <span className="text-[11px] font-mono text-rose-400 font-semibold mb-1">{intervals.again}</span>
+              <span className="text-sm font-bold text-rose-200 group-hover:text-white">Again</span>
             </button>
 
             {/* 2. Hard */}
             <button
               onClick={() => handleRate(Rating.Hard)}
-              className="py-2.5 px-1 rounded-xl bg-[#262626] hover:bg-[#303030] border border-amber-500/40 text-amber-300 flex flex-col items-center justify-center transition-all active:scale-95 group shadow-sm"
+              className="min-h-[68px] py-3.5 px-1.5 rounded-xl bg-[#262626] hover:bg-[#303030] border border-amber-500/40 text-amber-300 flex flex-col items-center justify-center transition-all active:scale-95 group shadow-sm"
             >
-              <span className="text-[10px] font-mono text-amber-400 font-semibold mb-0.5">{intervals.hard}</span>
-              <span className="text-xs font-bold text-amber-200 group-hover:text-white">Hard</span>
+              <span className="text-[11px] font-mono text-amber-400 font-semibold mb-1">{intervals.hard}</span>
+              <span className="text-sm font-bold text-amber-200 group-hover:text-white">Hard</span>
             </button>
 
             {/* 3. Good */}
             <button
               onClick={() => handleRate(Rating.Good)}
-              className="py-2.5 px-1 rounded-xl bg-[#262626] hover:bg-[#303030] border border-sky-500/40 text-sky-300 flex flex-col items-center justify-center transition-all active:scale-95 group shadow-sm"
+              className="min-h-[68px] py-3.5 px-1.5 rounded-xl bg-[#262626] hover:bg-[#303030] border border-sky-500/40 text-sky-300 flex flex-col items-center justify-center transition-all active:scale-95 group shadow-sm"
             >
-              <span className="text-[10px] font-mono text-sky-400 font-semibold mb-0.5">{intervals.good}</span>
-              <span className="text-xs font-bold text-sky-200 group-hover:text-white">Good</span>
+              <span className="text-[11px] font-mono text-sky-400 font-semibold mb-1">{intervals.good}</span>
+              <span className="text-sm font-bold text-sky-200 group-hover:text-white">Good</span>
             </button>
 
             {/* 4. Easy */}
             <button
               onClick={() => handleRate(Rating.Easy)}
-              className="py-2.5 px-1 rounded-xl bg-[#262626] hover:bg-[#303030] border border-emerald-500/40 text-emerald-300 flex flex-col items-center justify-center transition-all active:scale-95 group shadow-sm"
+              className="min-h-[68px] py-3.5 px-1.5 rounded-xl bg-[#262626] hover:bg-[#303030] border border-emerald-500/40 text-emerald-300 flex flex-col items-center justify-center transition-all active:scale-95 group shadow-sm"
             >
-              <span className="text-[10px] font-mono text-emerald-400 font-semibold mb-0.5">{intervals.easy}</span>
-              <span className="text-xs font-bold text-emerald-200 group-hover:text-white">Easy</span>
+              <span className="text-[11px] font-mono text-emerald-400 font-semibold mb-1">{intervals.easy}</span>
+              <span className="text-sm font-bold text-emerald-200 group-hover:text-white">Easy</span>
             </button>
           </div>
         )}

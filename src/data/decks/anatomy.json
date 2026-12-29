@@ -3380,8 +3380,7 @@
     "clinical_pearl": "",
     "tags": [
       "Anatomy",
-      "Neuroanatomy_:_Part_2",
-      "Cerebellum"
+      "Neuroanatomy_:_Part_2"
     ],
     "is_io": false
   },
@@ -3630,8 +3629,7 @@
     "clinical_pearl": "",
     "tags": [
       "Anatomy",
-      "Neuroanatomy",
-      "Cerebellum"
+      "Neuroanatomy"
     ],
     "is_io": false
   },
@@ -3643,8 +3641,7 @@
     "clinical_pearl": "",
     "tags": [
       "Anatomy",
-      "Neuroanatomy",
-      "Cerebellum"
+      "Neuroanatomy"
     ],
     "is_io": false
   },
@@ -3656,8 +3653,7 @@
     "clinical_pearl": "",
     "tags": [
       "Anatomy",
-      "Neuroanatomy",
-      "Cerebellum"
+      "Neuroanatomy"
     ],
     "is_io": false
   },
@@ -3669,8 +3665,7 @@
     "clinical_pearl": "",
     "tags": [
       "Anatomy",
-      "Neuroanatomy",
-      "Cerebellum"
+      "Neuroanatomy"
     ],
     "is_io": false
   },
@@ -7023,7 +7018,7 @@
     "id": "anatomy_1795540574295",
     "question": "<div class=\"font-semibold text-slate-200 mb-2\">Cross Section of Axilla (1/4)</div><img src=\"anat_p59_1_c1_clean_q.svg\"><div class=\"text-xs text-sky-400 mt-2 font-medium\">Identify the occluded anatomical structure <b>[ ? ]</b></div>",
     "answer": "<div class=\"font-semibold text-slate-200 mb-2\">Cross Section of Axilla (1/4)</div><img src=\"anat_p59_1_c1_clean_a.svg\">",
-    "explanation": "Remember MARrow high-yield cross-sectional relations of the axilla.",
+    "explanation": "Remember high-yield cross-sectional relations of the axilla.",
     "clinical_pearl": "The axillary sheath encloses the axillary artery, axillary vein, and the three cords of the brachial plexus (lateral, posterior, medial). Serratus anterior is innervated by the long thoracic nerve (nerve of Bell).",
     "tags": [
       "Anatomy",
@@ -7036,7 +7031,7 @@
     "id": "anatomy_1795540574297",
     "question": "<div class=\"font-semibold text-slate-200 mb-2\">Cross Section of Axilla (2/4)</div><img src=\"anat_p59_1_c2_clean_q.svg\"><div class=\"text-xs text-sky-400 mt-2 font-medium\">Identify the occluded anatomical structure <b>[ ? ]</b></div>",
     "answer": "<div class=\"font-semibold text-slate-200 mb-2\">Cross Section of Axilla (2/4)</div><img src=\"anat_p59_1_c2_clean_a.svg\">",
-    "explanation": "Remember MARrow high-yield cross-sectional relations of the axilla.",
+    "explanation": "Remember high-yield cross-sectional relations of the axilla.",
     "clinical_pearl": "The axillary sheath encloses the axillary artery, axillary vein, and the three cords of the brachial plexus (lateral, posterior, medial). Serratus anterior is innervated by the long thoracic nerve (nerve of Bell).",
     "tags": [
       "Anatomy",
@@ -7049,7 +7044,7 @@
     "id": "anatomy_1795540574299",
     "question": "<div class=\"font-semibold text-slate-200 mb-2\">Cross Section of Axilla (3/4)</div><img src=\"anat_p59_1_c3_clean_q.svg\"><div class=\"text-xs text-sky-400 mt-2 font-medium\">Identify the occluded anatomical structure <b>[ ? ]</b></div>",
     "answer": "<div class=\"font-semibold text-slate-200 mb-2\">Cross Section of Axilla (3/4)</div><img src=\"anat_p59_1_c3_clean_a.svg\">",
-    "explanation": "Remember MARrow high-yield cross-sectional relations of the axilla.",
+    "explanation": "Remember high-yield cross-sectional relations of the axilla.",
     "clinical_pearl": "The axillary sheath encloses the axillary artery, axillary vein, and the three cords of the brachial plexus (lateral, posterior, medial). Serratus anterior is innervated by the long thoracic nerve (nerve of Bell).",
     "tags": [
       "Anatomy",
@@ -7062,7 +7057,7 @@
     "id": "anatomy_1795540574301",
     "question": "<div class=\"font-semibold text-slate-200 mb-2\">Cross Section of Axilla (4/4)</div><img src=\"anat_p59_1_c4_clean_q.svg\"><div class=\"text-xs text-sky-400 mt-2 font-medium\">Identify the occluded anatomical structure <b>[ ? ]</b></div>",
     "answer": "<div class=\"font-semibold text-slate-200 mb-2\">Cross Section of Axilla (4/4)</div><img src=\"anat_p59_1_c4_clean_a.svg\">",
-    "explanation": "Remember MARrow high-yield cross-sectional relations of the axilla.",
+    "explanation": "Remember high-yield cross-sectional relations of the axilla.",
     "clinical_pearl": "The axillary sheath encloses the axillary artery, axillary vein, and the three cords of the brachial plexus (lateral, posterior, medial). Serratus anterior is innervated by the long thoracic nerve (nerve of Bell).",
     "tags": [
       "Anatomy",

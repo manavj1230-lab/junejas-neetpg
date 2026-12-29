@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import './globals.css';
 import { AuthProvider } from '@/context/AuthContext';
+import { AnalyticsTracker } from '@/components/AnalyticsTracker';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -54,10 +55,10 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/icons/icon-512x512.png',
-        width: 512,
-        height: 512,
-        alt: 'RootPrep NEET PG Flashcards',
+        url: '/og-rootprep.png',
+        width: 1200,
+        height: 630,
+        alt: 'RootPrep — NEET PG & INI-CET FSRS Flashcards',
       },
     ],
   },
@@ -65,8 +66,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'RootPrep — NEET PG & INI-CET Flashcards',
     description:
-      'High-yield FSRS spaced repetition flashcards and image occlusion for NEET PG, INI-CET & MBBS exams.',
-    images: ['/icons/icon-512x512.png'],
+      'High-yield FSRS spaced repetition flashcards, comparison tables, and image occlusion for NEET PG, INI-CET & MBBS exams.',
+    images: ['/og-rootprep.png'],
   },
   appleWebApp: {
     capable: true,
@@ -101,7 +102,7 @@ const STRUCTURED_DATA = {
       operatingSystem: 'Web, Android, iOS',
       url: 'https://rootprep.space',
       description:
-        'Active recall flashcards powered by the FSRS spaced repetition algorithm for Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Forensic Medicine, Orthopedics, and Dermatology.',
+        'Active recall flashcards powered by the FSRS spaced repetition algorithm for Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Forensic Medicine, General Surgery, Orthopedics, and Dermatology.',
       offers: [
         {
           '@type': 'Offer',
@@ -139,7 +140,7 @@ const STRUCTURED_DATA = {
           name: 'Which MBBS subjects are included on RootPrep?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'RootPrep includes Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Forensic Medicine, Orthopedics, and Dermatology, organized by MBBS Prof year and topic subdecks.',
+            text: 'RootPrep includes 9 live subjects: Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Forensic Medicine, General Surgery, Orthopedics, and Dermatology, organized by MBBS Prof year and topic subdecks.',
           },
         },
         {
@@ -182,6 +183,7 @@ export default function RootLayout({
         />
       </head>
       <body className={`${inter.className} min-h-full overflow-x-clip bg-[#f4f5f7] text-[#111827] dark:bg-[#0f131a] dark:text-[#eef2f6] antialiased flex flex-col`}>
+        <AnalyticsTracker />
         <AuthProvider>{children}</AuthProvider>
       </body>
     </html>

@@ -1510,8 +1510,7 @@
     "clinical_pearl": "",
     "tags": [
       "Physiology",
-      "Neurophysiology",
-      "Cerebellum"
+      "Neurophysiology"
     ],
     "is_io": false
   },
@@ -1523,8 +1522,7 @@
     "clinical_pearl": "",
     "tags": [
       "Physiology",
-      "Neurophysiology",
-      "Cerebellum"
+      "Neurophysiology"
     ],
     "is_io": false
   },
@@ -1537,7 +1535,6 @@
     "tags": [
       "Physiology",
       "Neurophysiology",
-      "Cerebellum",
       "Clinical"
     ],
     "is_io": false

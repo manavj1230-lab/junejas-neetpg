@@ -11,7 +11,7 @@
 - **1st Prof:** Anatomy, Physiology, Biochemistry
 - **2nd Prof:** Pharmacology, Microbiology
 - **3rd Prof Part 1:** Forensic Medicine
-- **Final Prof:** Orthopedics (X-ray fractures + clinical orthopedics), Dermatology
+- **Final Prof:** General Surgery (ATLS, Trauma, GI, Urology, Breast, Endocrine & Vascular), Orthopedics (X-ray fractures + clinical orthopedics), Dermatology
 
 ## Pricing & Free Trial
 - **7-Day Free Trial:** Full access to all decks for 7 days upon sign-in (no automatic charge).

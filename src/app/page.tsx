@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useMemo } from 'react';
 import { useAuth } from '@/context/AuthContext';
-import { OnboardingCarousel } from '@/components/OnboardingCarousel';
+import { DemoPreviewDeck } from '@/components/DemoPreviewDeck';
 import { LoginModal } from '@/components/LoginModal';
 import { TrialWelcomeModal } from '@/components/TrialWelcomeModal';
 import { SubscriptionUpgradeModal } from '@/components/SubscriptionUpgradeModal';
@@ -279,23 +279,6 @@ export default function Home() {
 
   const handleFinishOnboarding = () => {
     setHasCompletedOnboarding(true);
-  };
-
-  const resetDemoUser = async () => {
-    Object.keys(localStorage).forEach((key) => {
-      if (key.startsWith('neetpg_') || key.startsWith('rootprep_') || key.startsWith('junejas_')) {
-        localStorage.removeItem(key);
-      }
-    });
-    setCardProgressMap({});
-    setStudiedTodayCount(0);
-    setStudiedTodayNewCount(0);
-    setStudiedTodaySeconds(0);
-    setDeckLimits({});
-    setDailyActivity({ date: getTodayDateKey(), byDeck: {} });
-    setSelectedDeckIds(DEFAULT_REAL_DECK_IDS);
-    setHasCompletedOnboarding(false);
-    await signOut();
   };
 
   const handleToggleDeck = (deckId: string) => {
@@ -880,18 +863,18 @@ export default function Home() {
     );
   }
 
-  // Not logged in -> Show Onboarding Carousel first, then Login View
+  // Not logged in -> Show 4-Card Live Interactive Preview first, then Login View
   if (!user && !hasCompletedOnboarding) {
     return (
-      <main className="min-h-screen bg-[#f4f5f7] dark:bg-[#0f131a] flex flex-col justify-center items-center p-0 sm:p-4">
-        <div className="w-full max-w-md h-screen sm:h-[680px] bg-white dark:bg-[#181e28] sm:rounded-3xl border-0 sm:border border-slate-200/80 dark:border-[#2a3241] shadow-[0_8px_30px_rgba(15,23,42,0.06)] dark:shadow-none overflow-hidden flex flex-col">
-          <OnboardingCarousel onComplete={handleFinishOnboarding} />
+      <main className="min-h-screen bg-[#0f131a] flex flex-col justify-center items-center p-0 sm:p-4">
+        <div className="w-full max-w-md h-screen sm:h-[720px] bg-[#0f131a] sm:rounded-3xl border-0 sm:border border-slate-800 shadow-2xl overflow-hidden flex flex-col">
+          <DemoPreviewDeck onComplete={handleFinishOnboarding} />
         </div>
       </main>
     );
   }
 
-  // After Onboarding (or Skip) -> Show Login View
+  // After Live Preview (or Skip) -> Show Login View
   if (!user) {
     return (
       <main className="min-h-screen bg-[#f4f5f7] dark:bg-[#0f131a] flex flex-col justify-center items-center p-4">
@@ -899,10 +882,10 @@ export default function Home() {
           <LoginModal />
           <div className="text-center mt-4">
             <button
-              onClick={resetDemoUser}
-              className="text-[11px] text-slate-500 dark:text-slate-400 hover:text-[#111827] dark:hover:text-[#eef2f6] transition-colors"
+              onClick={() => setHasCompletedOnboarding(false)}
+              className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 hover:text-[#111827] dark:hover:text-[#eef2f6] transition-colors"
             >
-              ← Replay Onboarding Carousel
+              ← Try 4 Sample Cards Again
             </button>
           </div>
           {/* Crawlable SEO & GEO Overview for Google Search & AI Answer Engines */}
@@ -914,7 +897,7 @@ export default function Home() {
               RootPrep — FSRS Spaced Repetition for NEET PG &amp; INI-CET
             </h1>
             <p className="leading-relaxed">
-              High-yield Anki FSRS flashcards across Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Forensic Medicine, Orthopedics, and Dermatology — with image occlusion diagrams, clinical pearls, and comparison tables.
+              High-yield Anki FSRS flashcards across 9 live subjects — Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Forensic Medicine, General Surgery, Orthopedics, and Dermatology — with image occlusion diagrams, clinical pearls, and comparison tables.
             </p>
             <p className="text-[11px] text-slate-500 dark:text-slate-400">
               Includes a 7-day full free trial (₹99/mo, ₹799/yr, or ₹1,499 lifetime).
@@ -996,31 +979,13 @@ export default function Home() {
         {/* 1. Left Tab: Today's Study (Dashboard Overview) */}
         {activeTab === 'home' && (
           <main className="flex-1 p-4 space-y-4 animate-in fade-in duration-200">
-            {/* Prominent Dev Action Bar: Simulate Days 2-4 / Undo Simulation */}
-            <div className="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl bg-white dark:bg-[#181e28] border border-slate-200/80 dark:border-[#2a3241] shadow-[0_2px_10px_rgba(15,23,42,0.03)] dark:shadow-none text-xs">
-              <span className="text-slate-600 dark:text-slate-300 text-[11px] font-medium">
-                {isSimulated
-                  ? 'Simulation active (auto-reverts on next visit):'
-                  : 'Test multi-day streak, Due queue & Trend Graph:'}
-              </span>
-              {isSimulated ? (
-                <button
-                  type="button"
-                  onClick={revertSimulation}
-                  className="px-3 py-1 rounded-full bg-rose-600 hover:bg-rose-700 text-white font-semibold text-[11px] shrink-0 transition-colors"
-                >
-                  Undo Simulation
-                </button>
-              ) : (
-                <button
-                  type="button"
-                  onClick={simulateDays2To4}
-                  className="px-3 py-1 rounded-full bg-[#111827] dark:bg-[#eef2f6] hover:bg-slate-800 dark:hover:bg-white text-white dark:text-[#111827] font-semibold text-[11px] shrink-0 transition-colors"
-                >
-                  Simulate Days 2–4
-                </button>
-              )}
-            </div>
+            {/* 1. Study Streak & Activity Heatmap Card (at top, 90D default) */}
+            <StudyStreakHeatmap
+              todayReviewedCount={studiedTodayCount}
+              todayNewCount={studiedTodayNewCount}
+              onSelectDay={setSelectedDaySummary}
+              selectedDateStr={selectedDaySummary.dateStr}
+            />
 
             {/* Full-Breadth Appearance Switcher (Today Tab Only) */}
             <div
@@ -1056,16 +1021,8 @@ export default function Home() {
               </button>
             </div>
 
-            {/* 1. Daily "Cards Reviewed" Summary Card */}
+            {/* 2. Daily "Cards Reviewed" Summary Card */}
             <DailyCardsSummaryCard data={selectedDaySummary} />
-
-            {/* 2. Study Streak & Activity Heatmap Card (300 Goal, New Cards Toggle & Trend Graph) */}
-            <StudyStreakHeatmap
-              todayReviewedCount={studiedTodayCount}
-              todayNewCount={studiedTodayNewCount}
-              onSelectDay={setSelectedDaySummary}
-              selectedDateStr={selectedDaySummary.dateStr}
-            />
 
             {/* 3. Active Decks in Queue */}
             <Card className="rounded-3xl border-slate-200/80 dark:border-[#2a3241] bg-white dark:bg-[#181e28] text-[#111827] dark:text-[#eef2f6] shadow-[0_2px_12px_rgba(15,23,42,0.04)] dark:shadow-none">
@@ -1153,32 +1110,6 @@ export default function Home() {
                 )}
               </CardContent>
             </Card>
-
-            {/* Quick Developer Actions: Simulate 4-Day Streak & Reset Demo User */}
-            <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
-              {isSimulated ? (
-                <button
-                  onClick={revertSimulation}
-                  className="text-[11px] text-rose-600 dark:text-rose-400 hover:text-rose-700 font-semibold transition-colors"
-                >
-                  Undo Simulation
-                </button>
-              ) : (
-                <button
-                  onClick={simulateDays2To4}
-                  className="text-[11px] text-[#111827] dark:text-[#eef2f6] hover:text-slate-600 dark:hover:text-slate-300 font-semibold transition-colors"
-                >
-                  Simulate Days 2–4 (+30 cards/subject/day)
-                </button>
-              )}
-              <span className="text-slate-300 dark:text-slate-700">•</span>
-              <button
-                onClick={resetDemoUser}
-                className="text-[11px] text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 transition-colors"
-              >
-                Reset Demo User
-              </button>
-            </div>
 
             <LegalFooter />
           </main>

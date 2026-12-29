@@ -34,7 +34,7 @@ export function StudyStreakHeatmap({
   onSelectDay,
   selectedDateStr,
 }: StudyStreakHeatmapProps) {
-  const [activeRange, setActiveRange] = useState<RangeFilter>('30D');
+  const [activeRange, setActiveRange] = useState<RangeFilter>('90D');
   const [metricFilter, setMetricFilter] = useState<MetricFilter>('all');
   const [viewMode, setViewMode] = useState<ViewMode>('grid');
   const [hoveredDay, setHoveredDay] = useState<HeatmapDay | null>(null);
@@ -281,33 +281,74 @@ export function StudyStreakHeatmap({
 
   return (
     <div className="w-full bg-white dark:bg-[#181e28] border border-slate-200/80 dark:border-[#2a3241] rounded-3xl p-4 sm:p-5 shadow-[0_2px_12px_rgba(15,23,42,0.04)] dark:shadow-none select-none space-y-4 animate-in fade-in duration-200">
-      {/* 1. TOP ROW: Streak (Left), Progress Bar (Center), Countdown & Buttons (Right) */}
-      <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
-        {/* Left: Streak Box */}
-        <div className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200/70 dark:border-[#2a3241] shrink-0 w-full sm:w-auto justify-center sm:justify-start">
-          <span className="text-xl">🔥</span>
-          <div>
-            <div className="text-2xl font-extrabold tracking-tight text-[#111827] dark:text-[#eef2f6] leading-none tabular-nums">
-              {streakDays}
+      {/* 1. TOP SECTION: Clean 2-row layout (fits max-w-md without overflow) */}
+      <div className="space-y-3">
+        {/* Row 1: Streak (Left) + Countdown & Action Buttons (Right) */}
+        <div className="flex items-center justify-between gap-2">
+          {/* Left: Streak Box */}
+          <div className="flex items-center gap-2.5 px-3 py-2 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200/70 dark:border-[#2a3241] shrink-0">
+            <span className="text-xl">🔥</span>
+            <div>
+              <div className="text-2xl font-extrabold tracking-tight text-[#111827] dark:text-[#eef2f6] leading-none tabular-nums">
+                {streakDays}
+              </div>
+              <div className="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-0.5">
+                Day Streak
+              </div>
             </div>
-            <div className="text-[10px] font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-1">
-              Day Streak
+          </div>
+
+          {/* Right: Countdown Timer & Action Buttons */}
+          <div className="flex items-center gap-2 shrink-0">
+            <div className="flex items-center gap-1.5 px-2.5 py-2 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200/70 dark:border-[#2a3241]">
+              <Hourglass className="w-3.5 h-3.5 text-amber-500 shrink-0" />
+              <div>
+                <div className="text-xs font-bold text-[#111827] dark:text-[#eef2f6] font-mono leading-none tabular-nums">
+                  {timeLeftStr}
+                </div>
+                <div className="text-[9px] font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-0.5">
+                  Until 4:00
+                </div>
+              </div>
+            </div>
+
+            <div className="flex flex-col gap-1">
+              <button
+                onClick={() => setIsSettingsOpen(true)}
+                className="px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:text-slate-200 bg-[#f4f5f7] dark:bg-[#202734] hover:bg-slate-200/70 dark:hover:bg-[#2a3241] border border-slate-200/80 dark:border-[#2a3241] rounded-xl transition-colors flex items-center gap-1 whitespace-nowrap"
+              >
+                <Settings className="w-3 h-3 text-slate-500 dark:text-slate-400" />
+                Settings
+              </button>
+              <button
+                onClick={() => setIsDayOff(!isDayOff)}
+                className={`px-2.5 py-1 text-[11px] font-medium rounded-xl border transition-colors flex items-center gap-1 whitespace-nowrap ${
+                  isDayOff
+                    ? 'bg-[#111827] dark:bg-[#eef2f6] text-white dark:text-[#111827] border-[#111827] dark:border-[#eef2f6]'
+                    : 'text-slate-700 dark:text-slate-200 bg-[#f4f5f7] dark:bg-[#202734] hover:bg-slate-200/70 dark:hover:bg-[#2a3241] border-slate-200/80 dark:border-[#2a3241]'
+                }`}
+              >
+                <span>🏖</span>
+                {isDayOff ? 'Resting' : 'Day Off'}
+              </button>
             </div>
           </div>
         </div>
 
-        {/* Center: Daily Goal Progress Bar */}
-        <div className="flex-1 w-full space-y-1.5 px-1">
+        {/* Row 2: Full-width Daily Goal Progress Bar */}
+        <div className="w-full space-y-1.5 px-0.5">
           <div className="flex justify-between items-baseline text-xs font-bold">
             <span className="text-[#111827] dark:text-[#eef2f6] font-mono text-sm tabular-nums">
-              {currentTotalToday} <span className="text-slate-400 dark:text-slate-500 font-sans font-normal text-xs">/ {dailyGoal}</span>
+              {currentTotalToday}{' '}
+              <span className="text-slate-400 dark:text-slate-500 font-sans font-normal text-xs">
+                / {dailyGoal}
+              </span>
             </span>
             <span className="text-xs font-semibold text-amber-600 dark:text-amber-400">
               {remainingCards} left
             </span>
           </div>
 
-          {/* Crisp Emerald Progress Fill */}
           <div className="w-full h-2.5 rounded-full bg-[#eceef2] dark:bg-[#202734] overflow-hidden">
             <div
               className="h-full bg-[#10b981] transition-colors duration-300 rounded-full"
@@ -319,44 +360,6 @@ export function StudyStreakHeatmap({
             <span className="text-[11px] font-semibold text-slate-500 dark:text-slate-400 tracking-wide">
               {remainingCards} cards to lock in today
             </span>
-          </div>
-        </div>
-
-        {/* Right: Countdown Timer & Buttons */}
-        <div className="flex items-center gap-2 shrink-0 w-full sm:w-auto justify-end">
-          {/* Countdown Card */}
-          <div className="flex items-center gap-2 px-3 py-2 rounded-2xl bg-[#f4f5f7] dark:bg-[#202734] border border-slate-200/70 dark:border-[#2a3241]">
-            <Hourglass className="w-4 h-4 text-amber-500 shrink-0" />
-            <div>
-              <div className="text-xs font-bold text-[#111827] dark:text-[#eef2f6] font-mono leading-none tabular-nums">
-                {timeLeftStr}
-              </div>
-              <div className="text-[9px] font-semibold text-slate-500 dark:text-slate-400 uppercase tracking-wider mt-0.5">
-                Until 4:00
-              </div>
-            </div>
-          </div>
-
-          {/* Action Buttons */}
-          <div className="flex flex-col gap-1">
-            <button
-              onClick={() => setIsSettingsOpen(true)}
-              className="px-2.5 py-1 text-[11px] font-medium text-slate-700 dark:text-slate-200 bg-[#f4f5f7] dark:bg-[#202734] hover:bg-slate-200/70 dark:hover:bg-[#2a3241] border border-slate-200/80 dark:border-[#2a3241] rounded-xl transition-colors flex items-center gap-1"
-            >
-              <Settings className="w-3 h-3 text-slate-500 dark:text-slate-400" />
-              Settings
-            </button>
-            <button
-              onClick={() => setIsDayOff(!isDayOff)}
-              className={`px-2.5 py-1 text-[11px] font-medium rounded-xl border transition-colors flex items-center gap-1 ${
-                isDayOff 
-                  ? 'bg-[#111827] dark:bg-[#eef2f6] text-white dark:text-[#111827] border-[#111827] dark:border-[#eef2f6]' 
-                  : 'text-slate-700 dark:text-slate-200 bg-[#f4f5f7] dark:bg-[#202734] hover:bg-slate-200/70 dark:hover:bg-[#2a3241] border-slate-200/80 dark:border-[#2a3241]'
-              }`}
-            >
-              <span>🏖</span>
-              {isDayOff ? 'Resting' : 'Day Off'}
-            </button>
           </div>
         </div>
       </div>
@@ -559,12 +562,12 @@ export function StudyStreakHeatmap({
         <div className="overflow-x-auto pb-2 scrollbar-thin scrollbar-thumb-slate-300">
           <div className="inline-block min-w-full">
             {/* Month Headers */}
-            <div className="flex text-[9px] font-medium text-slate-400 pl-4 mb-1 h-3.5 relative">
+            <div className="flex text-[10px] font-medium text-slate-400 pl-5 mb-1.5 h-4 relative">
               {monthLabels.map((m, idx) => (
                 <span
                   key={idx}
-                  style={{ left: `${m.weekIndex * 13}px` }}
-                  className="absolute transform -translate-x-1"
+                  style={{ left: `${m.weekIndex * 17}px` }}
+                  className="absolute"
                 >
                   {m.label}
                 </span>
@@ -574,20 +577,20 @@ export function StudyStreakHeatmap({
             {/* Grid with Day of Week labels (M, W, F) */}
             <div className="flex gap-1.5 items-start">
               {/* Day labels */}
-              <div className="flex flex-col gap-1 text-[8px] font-mono text-slate-400 pt-0.5 select-none w-3">
-                <span className="h-[9px] leading-[9px]">M</span>
-                <span className="h-[9px] leading-[9px] opacity-0">-</span>
-                <span className="h-[9px] leading-[9px]">W</span>
-                <span className="h-[9px] leading-[9px] opacity-0">-</span>
-                <span className="h-[9px] leading-[9px]">F</span>
-                <span className="h-[9px] leading-[9px] opacity-0">-</span>
-                <span className="h-[9px] leading-[9px] opacity-0">-</span>
+              <div className="flex flex-col gap-[4px] text-[9px] font-mono text-slate-400 select-none w-3.5">
+                <span className="h-[13px] leading-[13px]">M</span>
+                <span className="h-[13px] leading-[13px] opacity-0">-</span>
+                <span className="h-[13px] leading-[13px]">W</span>
+                <span className="h-[13px] leading-[13px] opacity-0">-</span>
+                <span className="h-[13px] leading-[13px]">F</span>
+                <span className="h-[13px] leading-[13px] opacity-0">-</span>
+                <span className="h-[13px] leading-[13px] opacity-0">-</span>
               </div>
 
-              {/* Day cells (52 weeks x 7 days) */}
-              <div className="flex gap-[3px]">
+              {/* Day cells */}
+              <div className="flex gap-[4px]">
                 {weeks.map((week, wIdx) => (
-                  <div key={wIdx} className="flex flex-col gap-[3px]">
+                  <div key={wIdx} className="flex flex-col gap-[4px]">
                     {week.map((day, dIdx) => {
                       const isSelected = day.dateDisplay === selectedDateStr;
 
@@ -603,11 +606,11 @@ export function StudyStreakHeatmap({
                           key={dIdx}
                           onClick={() => handleCellClick(day)}
                           title={`${day.dateDisplay}: ${day.count} cards reviewed`}
-                          className={`w-[9px] h-[9px] rounded-[2px] transition-colors cursor-pointer ${bgClass} ${
-                            day.isToday 
-                              ? 'border-2 border-amber-500 scale-110 z-10' 
+                          className={`w-[13px] h-[13px] rounded-[3px] transition-colors cursor-pointer ${bgClass} ${
+                            day.isToday
+                              ? 'border-2 border-amber-500 scale-105 z-10'
                               : isSelected
-                              ? 'ring-2 ring-[#111827] dark:ring-[#eef2f6] scale-110 z-10'
+                              ? 'ring-2 ring-[#111827] dark:ring-[#eef2f6] scale-105 z-10'
                               : 'hover:ring-1 hover:ring-slate-400'
                           }`}
                         />
